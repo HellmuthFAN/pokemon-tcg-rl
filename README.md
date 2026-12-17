@@ -528,5 +528,5 @@ good competition we'll do well, and not get disqualified, obviously.
 <br>
 
 <sub>Pokémon card names, art and game data © Pokémon / Nintendo / Creatures / GAME FREAK, used under the
-competition's rules. The GIFs and videos show card art from the competition visualizer and must be
-regenerated without art if this repository is ever made public. The MIT license covers our code only.</sub>
+competition's rules. The GIFs and videos show card art from the competition visualizer. The MIT license
+covers our code only.</sub>
