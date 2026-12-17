@@ -93,7 +93,8 @@ Details: [docs/semantics-and-lookahead.md](docs/semantics-and-lookahead.md).
 ## Training
 
 ```
-ladder replays ─► 88 per-deck copy-bots (BC) ─► crossplay PPO ─► league PPO (learner + 87 training opponents)
+ladder replays ─► 88 copy-bots (BC) ─► crossplay PPO ─► league PPO
+                                                     (learner + 87 training opponents)
 ```
 
 - **Imitation:** 4.34M (board, legal moves, pilot's move) pairs from ladder pilots rated ≥1100, one copy-bot
