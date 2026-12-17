@@ -31,8 +31,8 @@ it as we went, and we still pulled it off in the end.
 | **Arnav** | all the training and all the parameters. We depended on him completely; he even borrowed a GPU from his college to train on |
 | **Arihan** | the league |
 
-**Everybody did everything.** The boxes above are just for fun (Riyan just has to ragebait the rest of the
-team at this point). We all worked very hard till the end, missing classes and all, to get our submission
+**Everybody did everything.** The boxes above are just for fun (I (Riyan) have to ragebait the team at
+this point). We all worked very hard till the end, missing classes and all, to get our submission
 in. Sad it had to end this way T_T
 
 <sub>PS from Riyan: managing the team was very hard ;)</sub>

@@ -504,8 +504,8 @@ We were four: **Riyan, Krishna, Arnav and Arihan**, team Phil_Hellmuth
 
 <br>
 
-**Everybody did everything.** The boxes above are just for fun (Riyan just has to ragebait the rest of the
-team at this point). We all worked very hard till the end, missing classes and all, to get our submission
+**Everybody did everything.** The boxes above are just for fun (I (Riyan) have to ragebait the team at
+this point). We all worked very hard till the end, missing classes and all, to get our submission
 in. Sad it had to end this way T_T
 
 None of us knew deep RL, and none of us knew deep learning to this depth
