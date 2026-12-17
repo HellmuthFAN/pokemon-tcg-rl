@@ -80,6 +80,12 @@ Left: the game in the PTCG visualizer. Right: what the network computed at every
 <sub>Where things live, and how to run them</sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<h3><a href="#the-team-and-how-it-ended">♥ The team, and how it ended</a></h3>
+<sub>Who did what, what it cost, and the disqualification</sub>
+</td>
+</tr>
 </table>
 
 <br>
@@ -106,16 +112,21 @@ BC-trained bots of the top decks of the best ladder players, and it got much bet
 
 **4 · Features.** Our encoder and decoder were nearly blind, so we added everything relevant: card meanings,
 a deck tracker, engine lookahead (**[the encoder / decoder architecture](docs/architecture.md)**).
+Riyan came up with the card semantics and the encoder / decoder tokens.
 
 **5 · Tweaks.** Attention layers, d_model, and a long list of coefficients. Some helped, some hurt; we kept the winners.
 
 **6 · History.** We tried giving the bot a memory of what the opponent had played. It didn't work.
 
-**7 · League crossplay.** The biggest step: round after round against the meta, with Elo ratings for every
-opponent, opponents that train too, and more games against whoever beats us.
+**7 · League crossplay.** The biggest step, and Arihan's idea, when we were hard stuck: round after round
+against the meta, with Elo ratings for every opponent, opponents that train too, and more games against
+whoever beats us. It kept the value function in good shape.
 
 **8 · The final bot.** Heuristics where the bot still failed, and a search that finds the move that ends the
-game: **Marnie's Grimmsnarl ex, v88, with fixed heuristics**.
+game, both thought up by Krishna: **Marnie's Grimmsnarl ex, v88, with fixed heuristics**.
+
+**Where we failed: MCTS.** Tree search, rollouts and more never beat the plain policy, because our value
+function wasn't good enough to guide a search.
 
 <br>
 
@@ -126,8 +137,12 @@ game: **Marnie's Grimmsnarl ex, v88, with fixed heuristics**.
 **Trained on**
 
 - a laptop with an **RTX 4060**
+- a GPU Arnav borrowed from his college
 - rented **vast.ai** GPUs (RTX 3090, up to 64 cores) for the long league runs
 - Kaggle notebooks, at the very start
+
+**It cost** about $30 of vast.ai, our Claude Pro limits (gone within 2–3 days at the start T_T), and one
+week of Claude Max borrowed from a friend.
 
 </td>
 <td width="50%" valign="top">
@@ -159,20 +174,19 @@ of two meta decks, recorded in the hosted PTCG visualizer.
 
 <br>
 
-<table>
-<tr>
-<th width="50%">vs Dragapult ex · win on turn 11, 6-3</th>
-<th width="50%">vs Cynthia's Garchomp ex · win on turn 13, 6-2</th>
-</tr>
-<tr>
-<td><img src="assets/gifs/visualizer_highlight_vs_dragapult.gif" alt="vs Dragapult"></td>
-<td><img src="assets/gifs/visualizer_highlight_vs_garchomp.gif" alt="vs Garchomp"></td>
-</tr>
-<tr>
-<td align="center"><h3><a href="assets/videos/final_bot_vs_dragapult_ex.mp4">▶ Full video (2:24)</a></h3></td>
-<td align="center"><h3><a href="assets/videos/final_bot_vs_cynthias_garchomp_ex.mp4">▶ Full video (2:20)</a></h3></td>
-</tr>
-</table>
+### vs Dragapult ex · win on turn 11, 6-3
+
+https://github.com/user-attachments/assets/e6edbc42-9405-4ac1-aa0d-b0228150dcd2
+
+<br>
+
+### vs Cynthia's Garchomp ex · win on turn 13, 6-2
+
+https://github.com/user-attachments/assets/fa468f66-ead5-42cb-a17e-cc00c3040219
+
+<br>
+
+<sub>Can't play them here? Download the MP4s from <a href="assets/videos/">assets/videos/</a>.</sub>
 
 <br>
 
@@ -472,9 +486,42 @@ python src/ptcg_rl/tools/record_viewer.py replay.json out.mp4 speed1
 
 <br>
 
-## Team and credits
+## The team, and how it ended
 
-Team Phil_Hellmuth: HellmuthFAN, Krishna18Vk, Ajain2036, kags1511.
+We were four: **Riyan, Krishna, Arnav and Arihan**, team Phil_Hellmuth
+(GitHub / Kaggle: HellmuthFAN, Krishna18Vk, Ajain2036, kags1511).
+
+<br>
+
+<table>
+<tr>
+<td width="25%" valign="top" align="center"><h3>Riyan</h3><sub>The card semantics and the encoder / decoder tokens (and a lot more than that, btw)</sub></td>
+<td width="25%" valign="top" align="center"><h3>Krishna</h3><sub>The heuristics and the search, thought up entirely on his own</sub></td>
+<td width="25%" valign="top" align="center"><h3>Arnav</h3><sub>All the training and the parameters. We depended on him; he even borrowed a GPU from his college</sub></td>
+<td width="25%" valign="top" align="center"><h3>Arihan</h3><sub>The league, when we were hard stuck. (His only contribution, some of us would say ;))</sub></td>
+</tr>
+</table>
+
+<br>
+
+Everybody worked very hard on it. None of us knew deep RL, and none of us knew deep learning to this depth
+either, but we still pulled it off in the end.
+
+<sub>PS from Riyan: managing the team was very hard ;)</sub>
+
+<br>
+
+**How it ended.** We got disqualified. We had another account we used for testing, and Kaggle allows one
+account per person; we honestly didn't know that was a rule. For reference, we would have placed in the
+top 30, but it's fine.
+
+So many sleepless nights, and in the end we had to face the consequences. Still, we had so much fun, and we
+don't regret taking part (we obviously regret getting DQ'd). We learnt a lot, and maybe next time there's a
+good competition we'll do well, and not get disqualified, obviously.
+
+#### [→ The full story, with what we'd do differently](docs/story.md#what-wed-do-differently)
+
+<br>
 
 <sub>Pokémon card names, art and game data © Pokémon / Nintendo / Creatures / GAME FREAK, used under the
 competition's rules. The GIFs and videos show card art from the competition visualizer and must be
