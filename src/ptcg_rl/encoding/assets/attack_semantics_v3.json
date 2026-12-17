@@ -1,0 +1,6311 @@
+{
+ "_schema": {
+  "note": "v3, keyed by ATTACK id. 0..62 inherited from v2 unchanged; 63..69 new. Emit on OptionType.ATTACK.",
+  "slots": {
+   "0": "bench_damage",
+   "1": "bench_damage_amount",
+   "2": "hits_any_pokemon",
+   "3": "scales_per_energy",
+   "4": "scales_per_dmg_counter",
+   "5": "scales_per_hand_card",
+   "6": "scales_per_bench",
+   "7": "scales_per_discard",
+   "8": "scales_per_coin",
+   "9": "scale_amount",
+   "10": "ignores_effects",
+   "11": "ignores_weak_resist",
+   "12": "applies_status",
+   "13": "blocks_retreat",
+   "14": "blocks_items",
+   "15": "self_damage",
+   "16": "discards_own_energy",
+   "17": "self_lock_next_turn",
+   "18": "switches_self",
+   "19": "draws_or_searches",
+   "20": "places_counters",
+   "21": "moves_counters",
+   "22": "copies_attack",
+   "23": "fizzles_if_unmet",
+   "24": "prevents_next_turn",
+   "25": "locks_opponent_attack",
+   "26": "bench_from_discard",
+   "27": "both_players_effect",
+   "28": "cond_coin_flip",
+   "29": "cond_energy_attached",
+   "30": "cond_moved_this_turn",
+   "31": "cond_target_is_ex",
+   "32": "cond_ko_last_turn",
+   "33": "cond_stadium_in_play",
+   "34": "cond_target_damaged",
+   "35": "cond_self_damaged",
+   "36": "basis_opp_hand",
+   "37": "basis_prizes_taken",
+   "38": "basis_discard_pile",
+   "39": "counter_count",
+   "40": "cond_other",
+   "41": "mills_deck",
+   "42": "disrupts_opp_hand",
+   "43": "recovers_to_hand",
+   "44": "force_switch_enemy",
+   "45": "heals",
+   "46": "guaranteed_ko",
+   "47": "damage_reduction",
+   "48": "effect_damage",
+   "49": "scope_self",
+   "50": "scope_all_mine",
+   "51": "scope_opponent",
+   "52": "scope_both",
+   "53": "gate_tribal_atk",
+   "54": "basis_energy_type",
+   "55": "self_damage_amount",
+   "56": "coin_count",
+   "57": "attaches_energy",
+   "58": "moves_energy",
+   "59": "self_bench_damage",
+   "60": "hits_all_benched",
+   "61": "lock_until_leaves",
+   "62": "discards_stadium",
+   "63": "moves_counters_free",
+   "64": "blocks_opponent_attack",
+   "65": "damage_debuff_next",
+   "66": "damage_amp_next",
+   "67": "energy_lock",
+   "68": "ignores_attack_cost",
+   "69": "discards_from_deck_self",
+   "70": "target_count",
+   "71": "shuffle_energy_cost",
+   "72": "cond_played_card_turn",
+   "73": "attack_cost_debuff",
+   "74": "retreat_cost_debuff",
+   "75": "discards_own_hand",
+   "76": "repeat_count",
+   "77": "clears_status",
+   "78": "looks_at_top",
+   "79": "reveals_hand",
+   "80": "self_removes",
+   "81": "removes_tools",
+   "82": "switches_opponent",
+   "83": "win_condition",
+   "84": "instant_ko",
+   "85": "shuffles_opp_to_deck",
+   "86": "blocks_evolution",
+   "87": "flip_to_attack",
+   "88": "damage_to_hp_threshold",
+   "89": "shuffles_own_hand",
+   "90": "optional_extra_damage",
+   "91": "first_turn_lock",
+   "92": "discards_opp_pokemon",
+   "93": "looks_at_opp_deck",
+   "94": "looks_at_prizes",
+   "95": "devolves",
+   "96": "bench_fill",
+   "97": "drain_heal",
+   "98": "own_bench_to_hand",
+   "99": "copies_attack",
+   "100": "retaliate_trigger",
+   "101": "no_repeat_attack",
+   "102": "copies_supporter",
+   "103": "blocks_stadium",
+   "104": "targets_lowest_hp",
+   "105": "cond_damaged_last_turn",
+   "106": "doubles_counters",
+   "107": "first_turn_only",
+   "108": "blocks_supporter",
+   "109": "hp_threshold_target",
+   "110": "attaches_from_discard",
+   "111": "status_damage_modifier",
+   "112": "delayed_effect",
+   "113": "triggered_recurring",
+   "114": "self_retreat_lock",
+   "115": "cond_target_status",
+   "116": "cond_self_status",
+   "117": "cond_target_type",
+   "118": "cond_target_stage",
+   "119": "cond_named_on_bench",
+   "120": "cond_energy_in_play",
+   "121": "cond_energy_parity",
+   "122": "cond_prize_count",
+   "123": "cond_hand_size",
+   "124": "cond_self_tool",
+   "125": "cond_opp_bench_count",
+   "126": "cond_self_undamaged",
+   "127": "cond_bench_damaged",
+   "128": "cond_self_hp_low",
+   "129": "cond_type_match",
+   "130": "cond_evolved_this_turn",
+   "131": "cond_healed_this_turn",
+   "132": "cond_attacked_last_turn",
+   "133": "cond_optional_cost"
+  }
+ },
+ "1": {
+  "19": 1.0,
+  "name": "Scrafty :: Nab ’n’ Dash",
+  "decks": 0
+ },
+ "3": {
+  "44": 1.0,
+  "name": "Hippopotas :: Push Down",
+  "decks": 0
+ },
+ "5": {
+  "60": 1.0,
+  "name": "Hippowdon :: Super Sandstorm",
+  "decks": 0
+ },
+ "6": {
+  "8": 1.0,
+  "9": 0.3,
+  "56": 1.0,
+  "48": 0.1,
+  "name": "Team Rocket's Kangaskhan ex :: Comet Punch",
+  "decks": 7
+ },
+ "7": {
+  "9": 1.0,
+  "40": 1.0,
+  "72": 1.0,
+  "name": "Team Rocket's Kangaskhan ex :: Wicked Impact",
+  "decks": 7
+ },
+ "8": {
+  "16": 1.0,
+  "46": 1.0,
+  "112": 1.0,
+  "name": "Pinsir :: Slow Crunch",
+  "decks": 0
+ },
+ "10": {
+  "45": 1.0,
+  "57": 1.0,
+  "name": "Leafeon :: Leaflet Blessings",
+  "decks": 0
+ },
+ "12": {
+  "43": 1.0,
+  "name": "Iron Leaves :: Recovery Net",
+  "decks": 0
+ },
+ "13": {
+  "9": 0.6,
+  "32": 1.0,
+  "name": "Iron Leaves :: Avenging Edge",
+  "decks": 0
+ },
+ "15": {
+  "20": 1.0,
+  "39": 0.2,
+  "38": 1.0,
+  "71": 1.0,
+  "name": "Sinistcha ex :: Re-Brew",
+  "decks": 0
+ },
+ "16": {
+  "45": 1.0,
+  "name": "Sinistcha ex :: Matcha Splash",
+  "decks": 0
+ },
+ "17": {
+  "12": 1.0,
+  "name": "Magcargo ex :: Hot Magma",
+  "decks": 0
+ },
+ "18": {
+  "9": 1.4,
+  "27": 1.0,
+  "name": "Magcargo ex :: Ground Burn",
+  "decks": 0
+ },
+ "19": {
+  "19": 1.0,
+  "name": "Chi-Yu :: Allure",
+  "decks": 655
+ },
+ "20": {
+  "9": 0.6,
+  "33": 1.0,
+  "62": 1.0,
+  "name": "Chi-Yu :: Ground Melter",
+  "decks": 655
+ },
+ "21": {
+  "20": 1.0,
+  "39": 0.9,
+  "112": 1.0,
+  "name": "Glaceon :: Permeating Chill",
+  "decks": 0
+ },
+ "23": {
+  "19": 1.0,
+  "name": "Froakie :: Flock",
+  "decks": 0
+ },
+ "25": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Frogadier :: Numbing Water",
+  "decks": 0
+ },
+ "26": {
+  "45": 1.0,
+  "name": "Walking Wake :: Aurora Gain",
+  "decks": 0
+ },
+ "27": {
+  "4": 1.0,
+  "9": 0.2,
+  "20": 1.0,
+  "39": 0.9,
+  "48": 0.06666666666666667,
+  "name": "Walking Wake :: Undulating Slice",
+  "decks": 0
+ },
+ "28": {
+  "57": 1.0,
+  "name": "Morpeko :: Pick and Stick",
+  "decks": 0
+ },
+ "29": {
+  "58": 1.0,
+  "name": "Iron Thorns ex :: Volt Cyclone",
+  "decks": 0
+ },
+ "30": {
+  "59": 1.0,
+  "name": "Girafarig :: Dual Headbutt",
+  "decks": 0
+ },
+ "32": {
+  "9": 1.2,
+  "40": 1.0,
+  "129": 1.0,
+  "name": "Enamorus :: Love Resonance",
+  "decks": 0
+ },
+ "33": {
+  "19": 1.0,
+  "name": "Greninja ex :: Shinobi Blade",
+  "decks": 0
+ },
+ "34": {
+  "16": 1.0,
+  "48": 0.4,
+  "2": 1.0,
+  "70": 0.6666666666666666,
+  "name": "Greninja ex :: Mirage Barrage",
+  "decks": 0
+ },
+ "35": {
+  "33": 1.0,
+  "60": 1.0,
+  "62": 1.0,
+  "name": "Ting-Lu :: Ground Crasher",
+  "decks": 0
+ },
+ "37": {
+  "19": 1.0,
+  "name": "Applin :: Find a Friend",
+  "decks": 433
+ },
+ "39": {
+  "19": 1.0,
+  "name": "Eevee :: Ascension",
+  "decks": 0
+ },
+ "40": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Eevee :: Quick Attack",
+  "decks": 0
+ },
+ "41": {
+  "17": 1.0,
+  "name": "Bloodmoon Ursaluna ex :: Blood Moon",
+  "decks": 1
+ },
+ "42": {
+  "0": 1.0,
+  "1": 0.6,
+  "48": 0.2,
+  "70": 0.3333333333333333,
+  "name": "Shaymin :: Pinpoint Dive",
+  "decks": 314
+ },
+ "45": {
+  "61": 1.0,
+  "name": "Gouging Fire ex :: Blaze Blitz",
+  "decks": 0
+ },
+ "46": {
+  "13": 1.0,
+  "name": "Totodile :: Big Bite",
+  "decks": 19
+ },
+ "47": {
+  "18": 1.0,
+  "name": "Croconaw :: Reverse Thrust",
+  "decks": 0
+ },
+ "48": {
+  "17": 1.0,
+  "name": "Feraligatr :: Giant Wave",
+  "decks": 0
+ },
+ "49": {
+  "19": 1.0,
+  "name": "Wiglett :: Lucky Find",
+  "decks": 0
+ },
+ "50": {
+  "15": 1.0,
+  "55": 0.06666666666666667,
+  "name": "Wiglett :: Aqua Bomb",
+  "decks": 0
+ },
+ "51": {
+  "4": 1.0,
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Palafin :: Vanguard Punch",
+  "decks": 0
+ },
+ "52": {
+  "8": 1.0,
+  "9": 0.9,
+  "56": 0.5,
+  "48": 0.3,
+  "name": "Palafin :: Double Hit",
+  "decks": 0
+ },
+ "53": {
+  "2": 1.0,
+  "48": 0.2,
+  "75": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Wugtrio ex :: Tricolor Pump",
+  "decks": 0
+ },
+ "54": {
+  "13": 1.0,
+  "name": "Wugtrio ex :: Numbing Hold",
+  "decks": 0
+ },
+ "55": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.25,
+  "48": 0.03333333333333333,
+  "name": "Marill :: Ball Roll",
+  "decks": 0
+ },
+ "57": {
+  "9": 0.3,
+  "40": 1.0,
+  "117": 1.0,
+  "name": "Bronzor :: Mirror Attack",
+  "decks": 0
+ },
+ "58": {
+  "86": 1.0,
+  "name": "Bronzong :: Evolution Jammer",
+  "decks": 0
+ },
+ "60": {
+  "20": 1.0,
+  "39": 0.2,
+  "name": "Flutter Mane :: Hex Hurl",
+  "decks": 12
+ },
+ "62": {
+  "41": 1.0,
+  "72": 1.0,
+  "name": "Great Tusk :: Land Collapse",
+  "decks": 1350
+ },
+ "64": {
+  "16": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Gastly :: Mysterious Beam",
+  "decks": 0
+ },
+ "66": {
+  "12": 1.0,
+  "name": "Haunter :: Super Poison Breath",
+  "decks": 0
+ },
+ "67": {
+  "9": 0.1,
+  "38": 1.0,
+  "name": "Roaring Moon :: Vengeance Fletching",
+  "decks": 0
+ },
+ "69": {
+  "6": 1.0,
+  "9": 0.3,
+  "50": 1.0,
+  "48": 0.1,
+  "name": "Koraidon :: Primordial Beatdown",
+  "decks": 0
+ },
+ "70": {
+  "10": 1.0,
+  "name": "Koraidon :: Shred",
+  "decks": 0
+ },
+ "71": {
+  "19": 1.0,
+  "name": "Raging Bolt ex :: Burst Roar",
+  "decks": 5159
+ },
+ "72": {
+  "7": 1.0,
+  "9": 0.7,
+  "16": 1.0,
+  "48": 0.23333333333333334,
+  "name": "Raging Bolt ex :: Bellowing Thunder",
+  "decks": 5159
+ },
+ "73": {
+  "79": 1.0,
+  "name": "Hoothoot :: Silent Wing",
+  "decks": 0
+ },
+ "75": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Dunsparce :: Dig",
+  "decks": 6713
+ },
+ "78": {
+  "47": 1.0,
+  "name": "Seedot :: Rigidify",
+  "decks": 0
+ },
+ "81": {
+  "8": 1.0,
+  "9": 0.3,
+  "56": 0.75,
+  "48": 0.1,
+  "name": "Nuzleaf :: Comet Slap",
+  "decks": 0
+ },
+ "82": {
+  "85": 1.0,
+  "70": 1.0,
+  "name": "Shiftry :: Expelling Tornado",
+  "decks": 0
+ },
+ "83": {
+  "43": 1.0,
+  "name": "Shiftry :: Energy Loop",
+  "decks": 0
+ },
+ "85": {
+  "16": 1.0,
+  "name": "Deerling :: Leaf Litter Tackle",
+  "decks": 0
+ },
+ "87": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Rellor :: Slight Intrusion",
+  "decks": 1636
+ },
+ "88": {
+  "3": 1.0,
+  "9": 0.3,
+  "51": 1.0,
+  "name": "Rabsca :: Psychic",
+  "decks": 1636
+ },
+ "89": {
+  "17": 1.0,
+  "name": "Iron Leaves ex :: Prism Edge",
+  "decks": 0
+ },
+ "90": {
+  "9": 0.4,
+  "40": 1.0,
+  "115": 1.0,
+  "name": "Slugma :: Roasting Heat",
+  "decks": 0
+ },
+ "91": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Litten :: Fake Out",
+  "decks": 0
+ },
+ "93": {
+  "17": 1.0,
+  "name": "Torracat :: Flare Strike",
+  "decks": 0
+ },
+ "94": {
+  "12": 1.0,
+  "name": "Incineroar ex :: Blaze Blast",
+  "decks": 0
+ },
+ "95": {
+  "11": 1.0,
+  "48": 0.16666666666666666,
+  "2": 1.0,
+  "70": 0.6666666666666666,
+  "name": "Iron Crown ex :: Twin Shotels",
+  "decks": 0
+ },
+ "98": {
+  "15": 1.0,
+  "55": 0.16666666666666666,
+  "name": "Excadrill :: Wild Tackle",
+  "decks": 0
+ },
+ "99": {
+  "0": 1.0,
+  "1": 0.3,
+  "70": 0.3333333333333333,
+  "name": "Farigiraf ex :: Dirty Beam",
+  "decks": 0
+ },
+ "100": {
+  "47": 1.0,
+  "name": "Scizor ex :: Steel Wing",
+  "decks": 0
+ },
+ "101": {
+  "7": 1.0,
+  "9": 1.2,
+  "16": 1.0,
+  "48": 0.4,
+  "name": "Scizor ex :: Cross Breaker",
+  "decks": 0
+ },
+ "103": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Beldum :: Iron Tackle",
+  "decks": 0
+ },
+ "105": {
+  "19": 1.0,
+  "name": "Miraidon :: Peak Acceleration",
+  "decks": 0
+ },
+ "107": {
+  "19": 1.0,
+  "name": "Volbeat :: Quick Sign",
+  "decks": 0
+ },
+ "108": {
+  "9": 0.6,
+  "40": 1.0,
+  "119": 1.0,
+  "name": "Volbeat :: Coordinated Strike",
+  "decks": 0
+ },
+ "112": {
+  "73": 1.0,
+  "74": 1.0,
+  "name": "Rillaboom :: Drum Beating",
+  "decks": 45
+ },
+ "113": {
+  "15": 1.0,
+  "55": 0.16666666666666666,
+  "name": "Rillaboom :: Wood Hammer",
+  "decks": 45
+ },
+ "114": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Applin :: Tumbling Attack",
+  "decks": 4006
+ },
+ "115": {
+  "6": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Dipplin :: Do the Wave",
+  "decks": 4133
+ },
+ "116": {
+  "20": 1.0,
+  "39": 0.4,
+  "name": "Sinistcha :: Cursed Drop",
+  "decks": 0
+ },
+ "117": {
+  "7": 1.0,
+  "9": 0.7,
+  "48": 0.23333333333333334,
+  "16": 1.0,
+  "name": "Sinistcha :: Spill the Tea",
+  "decks": 0
+ },
+ "118": {
+  "19": 1.0,
+  "name": "Teal Mask Ogerpon :: Mountain Stroll",
+  "decks": 0
+ },
+ "119": {
+  "6": 1.0,
+  "9": 0.2,
+  "51": 1.0,
+  "name": "Teal Mask Ogerpon :: Ogre Comeback",
+  "decks": 0
+ },
+ "120": {
+  "3": 1.0,
+  "9": 0.3,
+  "52": 1.0,
+  "name": "Teal Mask Ogerpon ex :: Myriad Leaf Shower",
+  "decks": 7246
+ },
+ "121": {
+  "19": 1.0,
+  "name": "Litwick :: Call for Family",
+  "decks": 2271
+ },
+ "123": {
+  "9": 0.3,
+  "36": 1.0,
+  "51": 1.0,
+  "48": 0.1,
+  "name": "Chandelure :: Mind Ruler",
+  "decks": 2272
+ },
+ "124": {
+  "4": 1.0,
+  "9": 0.2,
+  "49": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Hearthflame Mask Ogerpon ex :: Wrathful Hearth",
+  "decks": 0
+ },
+ "125": {
+  "9": 1.4,
+  "16": 1.0,
+  "40": 1.0,
+  "118": 1.0,
+  "name": "Hearthflame Mask Ogerpon ex :: Dynamic Blaze",
+  "decks": 0
+ },
+ "126": {
+  "16": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Goldeen :: Whirlpool",
+  "decks": 78
+ },
+ "127": {
+  "19": 1.0,
+  "58": 1.0,
+  "name": "Jynx :: Inviting Kiss",
+  "decks": 0
+ },
+ "130": {
+  "42": 1.0,
+  "name": "Snorunt :: Astonish",
+  "decks": 390
+ },
+ "132": {
+  "17": 1.0,
+  "name": "Finizen :: Aqua Slash",
+  "decks": 0
+ },
+ "134": {
+  "17": 1.0,
+  "name": "Palafin ex :: Giga Impact",
+  "decks": 0
+ },
+ "135": {
+  "13": 1.0,
+  "name": "Wellspring Mask Ogerpon ex :: Sob",
+  "decks": 6639
+ },
+ "136": {
+  "0": 1.0,
+  "1": 1.2,
+  "71": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Wellspring Mask Ogerpon ex :: Torrential Pump",
+  "decks": 6639
+ },
+ "138": {
+  "8": 1.0,
+  "9": 0.9,
+  "12": 1.0,
+  "56": 0.5,
+  "48": 0.3,
+  "name": "Slurpuff :: Slurp Slurp",
+  "decks": 0
+ },
+ "139": {
+  "87": 1.0,
+  "name": "Sandygast :: Sand Attack",
+  "decks": 0
+ },
+ "141": {
+  "12": 1.0,
+  "name": "Munkidori :: Mind Bend",
+  "decks": 100545
+ },
+ "142": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Timburr :: Best Punch",
+  "decks": 0
+ },
+ "144": {
+  "15": 1.0,
+  "55": 0.1,
+  "90": 1.0,
+  "name": "Gurdurr :: Superpower",
+  "decks": 0
+ },
+ "145": {
+  "12": 1.0,
+  "name": "Conkeldurr :: Tantrum",
+  "decks": 330
+ },
+ "146": {
+  "68": 1.0,
+  "name": "Conkeldurr :: Gutsy Swing",
+  "decks": 330
+ },
+ "148": {
+  "10": 1.0,
+  "11": 1.0,
+  "name": "Cornerstone Mask Ogerpon ex :: Demolish",
+  "decks": 14887
+ },
+ "149": {
+  "7": 1.0,
+  "9": 0.5,
+  "16": 1.0,
+  "48": 0.16666666666666666,
+  "name": "Heatran :: Steel Burst",
+  "decks": 0
+ },
+ "154": {
+  "20": 1.0,
+  "39": 0.6,
+  "name": "Dragapult ex :: Phantom Dive",
+  "decks": 7442
+ },
+ "156": {
+  "16": 1.0,
+  "name": "Farfetch'd :: Mach Cut",
+  "decks": 0
+ },
+ "157": {
+  "57": 1.0,
+  "name": "Chansey :: Lucky Attachment",
+  "decks": 0
+ },
+ "158": {
+  "17": 1.0,
+  "name": "Chansey :: Boundless Power",
+  "decks": 0
+ },
+ "159": {
+  "19": 1.0,
+  "name": "Blissey ex :: Return",
+  "decks": 0
+ },
+ "160": {
+  "9": 0.8,
+  "29": 1.0,
+  "name": "Galvantula :: Shocking Web",
+  "decks": 0
+ },
+ "161": {
+  "19": 1.0,
+  "name": "Rowlet :: Add On",
+  "decks": 0
+ },
+ "163": {
+  "9": 0.2,
+  "38": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Dartrix :: United Wings",
+  "decks": 0
+ },
+ "165": {
+  "19": 1.0,
+  "name": "Decidueye :: Stock Up on Feathers",
+  "decks": 0
+ },
+ "166": {
+  "23": 1.0,
+  "75": 1.0,
+  "name": "Decidueye :: Power Shot",
+  "decks": 0
+ },
+ "167": {
+  "9": 1.2,
+  "30": 1.0,
+  "name": "Revavroom ex :: Accelerator Flash",
+  "decks": 0
+ },
+ "168": {
+  "80": 1.0,
+  "name": "Revavroom ex :: Shattering Speed",
+  "decks": 0
+ },
+ "169": {
+  "26": 1.0,
+  "name": "Duskull :: Come and Get You",
+  "decks": 6430
+ },
+ "172": {
+  "13": 1.0,
+  "name": "Dusknoir :: Shadow Bind",
+  "decks": 6430
+ },
+ "173": {
+  "28": 1.0,
+  "56": 0.25,
+  "85": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Sylveon :: Mystical Return",
+  "decks": 0
+ },
+ "174": {
+  "12": 1.0,
+  "name": "Sylveon :: Disarming Voice",
+  "decks": 0
+ },
+ "175": {
+  "4": 1.0,
+  "9": 0.3,
+  "51": 1.0,
+  "name": "Bloodmoon Ursaluna :: Mad Bite",
+  "decks": 984
+ },
+ "177": {
+  "8": 1.0,
+  "9": 0.2,
+  "56": 0.5,
+  "48": 0.06666666666666667,
+  "name": "Zorua :: Double Scratch",
+  "decks": 0
+ },
+ "178": {
+  "6": 1.0,
+  "9": 0.6,
+  "51": 1.0,
+  "48": 0.2,
+  "name": "Zoroark :: Illusory Hijacking",
+  "decks": 0
+ },
+ "180": {
+  "12": 1.0,
+  "19": 1.0,
+  "name": "Okidogi ex :: Poisonous Musculature",
+  "decks": 0
+ },
+ "181": {
+  "9": 1.3,
+  "40": 1.0,
+  "116": 1.0,
+  "name": "Okidogi ex :: Chain-Crazed",
+  "decks": 0
+ },
+ "182": {
+  "17": 1.0,
+  "name": "Munkidori ex :: Dirty Headbutt",
+  "decks": 0
+ },
+ "183": {
+  "2": 1.0,
+  "48": 0.3333333333333333,
+  "70": 0.3333333333333333,
+  "name": "Fezandipiti ex :: Cruel Arrow",
+  "decks": 79756
+ },
+ "184": {
+  "9": 0.6,
+  "37": 1.0,
+  "48": 0.2,
+  "name": "Pecharunt ex :: Irritated Outburst",
+  "decks": 181
+ },
+ "186": {
+  "47": 1.0,
+  "name": "Varoom :: Rigidify",
+  "decks": 0
+ },
+ "188": {
+  "16": 1.0,
+  "48": 0.36666666666666664,
+  "2": 1.0,
+  "70": 1.0,
+  "name": "Kyurem :: Trifrost",
+  "decks": 330
+ },
+ "189": {
+  "19": 1.0,
+  "name": "Eevee :: Colorful Catch",
+  "decks": 0
+ },
+ "191": {
+  "13": 1.0,
+  "name": "Lileep :: Bind Down",
+  "decks": 0
+ },
+ "192": {
+  "9": 1.0,
+  "48": 0.3333333333333333,
+  "name": "Cradily :: Miasma Wind",
+  "decks": 0
+ },
+ "193": {
+  "16": 1.0,
+  "name": "Mow Rotom :: Reaping Dash",
+  "decks": 0
+ },
+ "195": {
+  "3": 1.0,
+  "9": 0.3,
+  "50": 1.0,
+  "54": 0.16666666666666666,
+  "name": "Hydrapple ex :: Syrup Storm",
+  "decks": 68
+ },
+ "196": {
+  "9": 0.1,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Scorbunny :: Quick Attack",
+  "decks": 0
+ },
+ "199": {
+  "17": 1.0,
+  "name": "Cinderace ex :: Flare Strike",
+  "decks": 0
+ },
+ "200": {
+  "2": 1.0,
+  "48": 0.6,
+  "70": 0.3333333333333333,
+  "name": "Cinderace ex :: Garnet Volley",
+  "decks": 0
+ },
+ "201": {
+  "3": 1.0,
+  "9": 0.4,
+  "49": 1.0,
+  "48": 0.13333333333333333,
+  "name": "Lapras ex :: Power Splash",
+  "decks": 0
+ },
+ "202": {
+  "78": 1.0,
+  "name": "Lapras ex :: Larimar Rain",
+  "decks": 0
+ },
+ "204": {
+  "17": 1.0,
+  "name": "Crabominable :: Haymaker",
+  "decks": 0
+ },
+ "206": {
+  "9": 0.8,
+  "34": 1.0,
+  "name": "Drednaw :: Hard Crunch",
+  "decks": 217
+ },
+ "207": {
+  "10": 1.0,
+  "name": "Veluza :: Sonic Edge",
+  "decks": 0
+ },
+ "208": {
+  "19": 1.0,
+  "name": "Joltik :: Jolting Charge",
+  "decks": 0
+ },
+ "209": {
+  "9": 1.1,
+  "31": 1.0,
+  "name": "Galvantula ex :: Charged Web",
+  "decks": 0
+ },
+ "210": {
+  "14": 1.0,
+  "16": 1.0,
+  "name": "Galvantula ex :: Fulgurite",
+  "decks": 0
+ },
+ "211": {
+  "43": 1.0,
+  "name": "Slowpoke :: Dangle Tail",
+  "decks": 330
+ },
+ "213": {
+  "22": 1.0,
+  "69": 1.0,
+  "name": "Slowking :: Seek Inspiration",
+  "decks": 330
+ },
+ "215": {
+  "27": 1.0,
+  "name": "Comfey :: Flower Shower",
+  "decks": 4402
+ },
+ "216": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Comfey :: Play Rough",
+  "decks": 4402
+ },
+ "217": {
+  "19": 1.0,
+  "name": "Klink :: Allure",
+  "decks": 0
+ },
+ "219": {
+  "15": 1.0,
+  "55": 0.06666666666666667,
+  "name": "Klang :: Iron Tackle",
+  "decks": 0
+ },
+ "220": {
+  "16": 1.0,
+  "name": "Klinklang :: Hyper Ray",
+  "decks": 0
+ },
+ "221": {
+  "19": 1.0,
+  "name": "Meltan :: Knickknack Carrying",
+  "decks": 0
+ },
+ "224": {
+  "4": 1.0,
+  "9": 0.1,
+  "49": 1.0,
+  "name": "Duraludon :: Raging Hammer",
+  "decks": 6622
+ },
+ "225": {
+  "17": 1.0,
+  "name": "Archaludon :: Iron Blaster",
+  "decks": 3
+ },
+ "226": {
+  "2": 1.0,
+  "3": 1.0,
+  "49": 1.0,
+  "48": 0.1,
+  "70": 0.3333333333333333,
+  "name": "Raging Bolt :: Thunderburst Storm",
+  "decks": 0
+ },
+ "228": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.75,
+  "48": 0.03333333333333333,
+  "name": "Hoothoot :: Triple Stab",
+  "decks": 0
+ },
+ "230": {
+  "23": 1.0,
+  "33": 1.0,
+  "name": "Fan Rotom :: Assault Landing",
+  "decks": 3970
+ },
+ "231": {
+  "17": 1.0,
+  "name": "Bouffalant :: Boundless Power",
+  "decks": 0
+ },
+ "232": {
+  "6": 1.0,
+  "9": 0.3,
+  "50": 1.0,
+  "48": 0.1,
+  "91": 1.0,
+  "name": "Terapagos ex :: Unified Beatdown",
+  "decks": 0
+ },
+ "233": {
+  "24": 1.0,
+  "name": "Terapagos ex :: Crown Opal",
+  "decks": 0
+ },
+ "234": {
+  "19": 1.0,
+  "name": "Exeggcute :: Precocious Evolution",
+  "decks": 0
+ },
+ "235": {
+  "45": 1.0,
+  "name": "Zarude :: Leaf Drain",
+  "decks": 0
+ },
+ "236": {
+  "43": 1.0,
+  "90": 1.0,
+  "name": "Zarude :: Jungle Whip",
+  "decks": 0
+ },
+ "237": {
+  "12": 1.0,
+  "117": 1.0,
+  "name": "Black Kyurem ex :: Ice Age",
+  "decks": 0
+ },
+ "238": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Black Kyurem ex :: Black Frost",
+  "decks": 0
+ },
+ "239": {
+  "13": 1.0,
+  "name": "Bruxish :: Big Bite",
+  "decks": 0
+ },
+ "242": {
+  "19": 1.0,
+  "name": "Smoochum :: Delightful Kiss",
+  "decks": 389
+ },
+ "243": {
+  "17": 1.0,
+  "name": "Latias ex :: Eon Blade",
+  "decks": 8686
+ },
+ "244": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Flittle :: Splashing Dodge",
+  "decks": 0
+ },
+ "245": {
+  "19": 1.0,
+  "name": "Gimmighoul :: Minor Errand-Running",
+  "decks": 0
+ },
+ "247": {
+  "19": 1.0,
+  "name": "Trapinch :: Call for Family",
+  "decks": 0
+ },
+ "249": {
+  "66": 0.5,
+  "name": "Vibrava :: Screech",
+  "decks": 0
+ },
+ "251": {
+  "18": 1.0,
+  "name": "Flygon ex :: Reversing Storm",
+  "decks": 0
+ },
+ "252": {
+  "11": 1.0,
+  "48": 0.3333333333333333,
+  "name": "Flygon ex :: Sonic Peridot",
+  "decks": 0
+ },
+ "253": {
+  "24": 1.0,
+  "name": "Archaludon ex :: Metal Defender",
+  "decks": 6622
+ },
+ "254": {
+  "9": 0.9,
+  "40": 1.0,
+  "130": 1.0,
+  "name": "Gholdengo :: Strike It Rich",
+  "decks": 0
+ },
+ "255": {
+  "80": 1.0,
+  "name": "Gholdengo :: Surf Back",
+  "decks": 0
+ },
+ "256": {
+  "9": 0.8,
+  "40": 1.0,
+  "125": 0.6,
+  "name": "Iron Crown :: Deleting Slash",
+  "decks": 0
+ },
+ "258": {
+  "57": 1.0,
+  "name": "Alolan Exeggutor ex :: Tropical Frenzy",
+  "decks": 0
+ },
+ "259": {
+  "28": 1.0,
+  "56": 0.25,
+  "84": 1.0,
+  "name": "Alolan Exeggutor ex :: Swinging Sphene",
+  "decks": 0
+ },
+ "260": {
+  "19": 1.0,
+  "name": "Altaria :: Humming Charge",
+  "decks": 0
+ },
+ "261": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Altaria :: Cotton Wings",
+  "decks": 0
+ },
+ "262": {
+  "19": 1.0,
+  "name": "Dialga :: Time Manipulation",
+  "decks": 0
+ },
+ "264": {
+  "16": 1.0,
+  "name": "Turtonator :: Fully Singe",
+  "decks": 0
+ },
+ "266": {
+  "12": 1.0,
+  "name": "Swablu :: Disarming Voice",
+  "decks": 0
+ },
+ "267": {
+  "9": 0.3,
+  "37": 1.0,
+  "name": "Durant ex :: Vengeful Crush",
+  "decks": 0
+ },
+ "268": {
+  "19": 1.0,
+  "name": "Scatterbug :: Call for Family",
+  "decks": 0
+ },
+ "269": {
+  "18": 1.0,
+  "name": "Spewpa :: Wander About",
+  "decks": 0
+ },
+ "271": {
+  "0": 1.0,
+  "1": 1.2,
+  "70": 0.6666666666666666,
+  "name": "Wo-Chien :: Hazardous Greed",
+  "decks": 0
+ },
+ "272": {
+  "69": 1.0,
+  "name": "Wo-Chien :: Entangling Whip",
+  "decks": 0
+ },
+ "274": {
+  "6": 1.0,
+  "9": 0.2,
+  "52": 1.0,
+  "name": "Skeledirge :: Torcherto",
+  "decks": 0
+ },
+ "276": {
+  "16": 1.0,
+  "name": "Charcadet :: Flamethrower",
+  "decks": 0
+ },
+ "277": {
+  "4": 1.0,
+  "9": 0.7,
+  "49": 1.0,
+  "name": "Scovillain ex :: Spicy Rage",
+  "decks": 0
+ },
+ "278": {
+  "18": 1.0,
+  "name": "Feebas :: Leap Out",
+  "decks": 0
+ },
+ "279": {
+  "12": 1.0,
+  "name": "Milotic ex :: Hypno Splash",
+  "decks": 0
+ },
+ "281": {
+  "43": 1.0,
+  "name": "Chien-Pao :: Icicle Loop",
+  "decks": 84
+ },
+ "282": {
+  "16": 1.0,
+  "name": "Pikachu ex :: Topaz Bolt",
+  "decks": 0
+ },
+ "284": {
+  "79": 1.0,
+  "42": 1.0,
+  "name": "Rotom :: Crushing Pulse",
+  "decks": 0
+ },
+ "285": {
+  "3": 1.0,
+  "9": 0.2,
+  "51": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Rotom :: Energy Short",
+  "decks": 0
+ },
+ "286": {
+  "19": 1.0,
+  "name": "Tapu Koko :: Summon Lightning",
+  "decks": 0
+ },
+ "287": {
+  "9": 0.9,
+  "40": 1.0,
+  "122": 1.0,
+  "name": "Tapu Koko :: Prize Count",
+  "decks": 0
+ },
+ "289": {
+  "20": 1.0,
+  "39": 0.2,
+  "name": "Uxie :: Painful Memories",
+  "decks": 0
+ },
+ "290": {
+  "57": 1.0,
+  "name": "Mesprit :: Full Heart",
+  "decks": 0
+ },
+ "291": {
+  "23": 1.0,
+  "name": "Mesprit :: Guardian Burst",
+  "decks": 0
+ },
+ "292": {
+  "4": 1.0,
+  "9": 0.1,
+  "51": 1.0,
+  "name": "Azelf :: Neurokinesis",
+  "decks": 0
+ },
+ "295": {
+  "20": 1.0,
+  "39": 0.6,
+  "name": "Cofagrigus :: Law of the Underworld",
+  "decks": 0
+ },
+ "297": {
+  "79": 1.0,
+  "name": "Espurr :: See Through",
+  "decks": 0
+ },
+ "300": {
+  "43": 1.0,
+  "name": "Dedenne :: Electromagnetic Sonar",
+  "decks": 15
+ },
+ "302": {
+  "13": 1.0,
+  "name": "PalossandEX :: Sand Tomb",
+  "decks": 0
+ },
+ "303": {
+  "88": 1.0,
+  "name": "PalossandEX :: Barite Jail",
+  "decks": 0
+ },
+ "304": {
+  "12": 1.0,
+  "name": "Annihilape :: Tantrum",
+  "decks": 330
+ },
+ "305": {
+  "46": 1.0,
+  "name": "Annihilape :: Destined Fight",
+  "decks": 330
+ },
+ "307": {
+  "9": 1.5,
+  "40": 1.0,
+  "132": 1.0,
+  "name": "Koraidon :: Unrelenting Onslaught",
+  "decks": 0
+ },
+ "309": {
+  "41": 1.0,
+  "name": "Deino :: Stomp Off",
+  "decks": 0
+ },
+ "311": {
+  "41": 1.0,
+  "name": "Zweilous :: Stomp Off",
+  "decks": 0
+ },
+ "313": {
+  "41": 1.0,
+  "name": "Hydreigon ex :: Crashing Headbutt",
+  "decks": 0
+ },
+ "314": {
+  "0": 1.0,
+  "1": 1.3,
+  "70": 0.6666666666666666,
+  "name": "Hydreigon ex :: Obsidian",
+  "decks": 0
+ },
+ "315": {
+  "12": 1.0,
+  "13": 1.0,
+  "name": "Pecharunt :: Poison Chain",
+  "decks": 0
+ },
+ "316": {
+  "10": 1.0,
+  "name": "Tatsugiri ex :: Surprise Pump",
+  "decks": 0
+ },
+ "317": {
+  "78": 1.0,
+  "96": 1.0,
+  "name": "Tatsugiri ex :: Cinnabar Lure",
+  "decks": 0
+ },
+ "318": {
+  "16": 1.0,
+  "name": "Slaking ex :: Great Swing",
+  "decks": 0
+ },
+ "319": {
+  "20": 1.0,
+  "39": 0.6,
+  "100": 1.0,
+  "name": "Bouffalant :: Ready to Ram",
+  "decks": 0
+ },
+ "320": {
+  "16": 1.0,
+  "name": "Bouffalant :: Smashing Headbutt",
+  "decks": 0
+ },
+ "321": {
+  "19": 1.0,
+  "name": "Terapagos :: Prism Charge",
+  "decks": 0
+ },
+ "323": {
+  "14": 1.0,
+  "name": "Budew :: Itchy Pollen",
+  "decks": 17321
+ },
+ "324": {
+  "3": 1.0,
+  "9": 0.6,
+  "51": 1.0,
+  "48": 0.2,
+  "name": "Leafeon ex :: Verdant Storm",
+  "decks": 0
+ },
+ "325": {
+  "45": 1.0,
+  "name": "Leafeon ex :: Moss Agate",
+  "decks": 0
+ },
+ "326": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.75,
+  "48": 0.03333333333333333,
+  "name": "Cottonee :: Triple Spin",
+  "decks": 0
+ },
+ "328": {
+  "19": 1.0,
+  "name": "Flareon ex :: Burning Charge",
+  "decks": 0
+ },
+ "329": {
+  "17": 1.0,
+  "name": "Flareon ex :: Carnelian",
+  "decks": 0
+ },
+ "330": {
+  "19": 1.0,
+  "name": "Seaking :: Rapid Draw",
+  "decks": 78
+ },
+ "331": {
+  "11": 1.0,
+  "48": 0.2,
+  "name": "Vaporeon ex :: Severe Squall",
+  "decks": 0
+ },
+ "332": {
+  "17": 1.0,
+  "name": "Vaporeon ex :: Aquamarine",
+  "decks": 0
+ },
+ "333": {
+  "4": 1.0,
+  "9": 0.1,
+  "49": 1.0,
+  "48": 0.03333333333333333,
+  "name": "Feebas :: Flail",
+  "decks": 0
+ },
+ "334": {
+  "0": 1.0,
+  "1": 0.3,
+  "70": 0.3333333333333333,
+  "name": "Glaceon ex :: Frost Bullet",
+  "decks": 0
+ },
+ "335": {
+  "84": 1.0,
+  "name": "Glaceon ex :: Euclase",
+  "decks": 0
+ },
+ "336": {
+  "7": 1.0,
+  "9": 0.9,
+  "16": 1.0,
+  "name": "Jolteon ex :: Flashing Spear",
+  "decks": 0
+ },
+ "337": {
+  "17": 1.0,
+  "name": "Jolteon ex :: Dravite",
+  "decks": 0
+ },
+ "338": {
+  "12": 1.0,
+  "63": 1.0,
+  "name": "Alakazam :: Strange Hacking",
+  "decks": 1777
+ },
+ "339": {
+  "3": 1.0,
+  "9": 0.5,
+  "51": 1.0,
+  "name": "Alakazam :: Psychic",
+  "decks": 1777
+ },
+ "340": {
+  "42": 1.0,
+  "name": "Espeon ex :: Psych Out",
+  "decks": 0
+ },
+ "341": {
+  "95": 1.0,
+  "name": "Espeon ex :: Amazez",
+  "decks": 0
+ },
+ "342": {
+  "20": 1.0,
+  "39": 0.2,
+  "name": "Swirlix :: Sneaky Placement",
+  "decks": 952
+ },
+ "343": {
+  "12": 1.0,
+  "name": "Umbreon ex :: Moon Mirage",
+  "decks": 0
+ },
+ "344": {
+  "16": 1.0,
+  "name": "Umbreon ex :: Onyx",
+  "decks": 0
+ },
+ "347": {
+  "9": 2.3,
+  "40": 1.0,
+  "118": 1.0,
+  "name": "Regigigas :: Jewel Breaker",
+  "decks": 0
+ },
+ "349": {
+  "24": 1.0,
+  "name": "Metapod :: Harden",
+  "decks": 0
+ },
+ "350": {
+  "8": 1.0,
+  "9": 0.6,
+  "12": 1.0,
+  "56": 1.0,
+  "48": 0.2,
+  "name": "Butterfree :: Scale Hurricane",
+  "decks": 0
+ },
+ "351": {
+  "13": 1.0,
+  "name": "Maractus :: Corner",
+  "decks": 10
+ },
+ "352": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Magmortar :: Searing Flame",
+  "decks": 0
+ },
+ "355": {
+  "9": 0.3,
+  "38": 1.0,
+  "51": 1.0,
+  "48": 0.1,
+  "name": "N’s Darmanitan :: Back Draft",
+  "decks": 181
+ },
+ "356": {
+  "0": 1.0,
+  "1": 0.9,
+  "16": 1.0,
+  "70": 0.3333333333333333,
+  "name": "N’s Darmanitan :: Flamebody Cannon",
+  "decks": 181
+ },
+ "357": {
+  "58": 1.0,
+  "name": "Volcanion ex :: Scorching Cyclone",
+  "decks": 0
+ },
+ "359": {
+  "17": 1.0,
+  "name": "Lombre :: Aqua Slash",
+  "decks": 0
+ },
+ "362": {
+  "3": 1.0,
+  "9": 0.5,
+  "49": 1.0,
+  "54": 0.3333333333333333,
+  "name": "Wailord :: Hydro Pump",
+  "decks": 0
+ },
+ "363": {
+  "3": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "53": 1.0,
+  "54": 0.4166666666666667,
+  "name": "Iono’s Voltorb :: Voltaic Chain",
+  "decks": 32
+ },
+ "364": {
+  "15": 1.0,
+  "55": 0.3333333333333333,
+  "28": 1.0,
+  "56": 0.25,
+  "48": 0.3333333333333333,
+  "name": "Iono’s Electrode :: Thump-Thump Boom",
+  "decks": 0
+ },
+ "366": {
+  "12": 1.0,
+  "81": 1.0,
+  "name": "N’s Joltik :: Zapping Short",
+  "decks": 0
+ },
+ "368": {
+  "17": 1.0,
+  "name": "Iono’s Bellibolt ex :: Thunderous Bolt",
+  "decks": 32
+ },
+ "369": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Iono’s Wattrel :: Quick Attack",
+  "decks": 32
+ },
+ "371": {
+  "6": 1.0,
+  "9": 0.2,
+  "52": 1.0,
+  "name": "Lillie’s Clefairy ex :: Full Moon Rondo",
+  "decks": 7532
+ },
+ "372": {
+  "42": 1.0,
+  "name": "Banette :: Cursed Words",
+  "decks": 0
+ },
+ "379": {
+  "9": 1.5,
+  "40": 1.0,
+  "119": 1.0,
+  "name": "Metagross :: Conjoined Beams",
+  "decks": 0
+ },
+ "381": {
+  "83": 1.0,
+  "122": 0.16666666666666666,
+  "name": "N’s Sigilyph :: Victory Symbol",
+  "decks": 0
+ },
+ "382": {
+  "45": 1.0,
+  "name": "Lillie’s Cutiefly :: Hold Still",
+  "decks": 0
+ },
+ "384": {
+  "19": 1.0,
+  "53": 1.0,
+  "name": "Lillie’s Comfey :: Inviting Flowers",
+  "decks": 0
+ },
+ "385": {
+  "18": 1.0,
+  "80": 1.0,
+  "name": "Lillie’s Comfey :: Fade Out",
+  "decks": 0
+ },
+ "386": {
+  "19": 1.0,
+  "name": "Swinub :: Call for Family",
+  "decks": 0
+ },
+ "390": {
+  "9": 0.4,
+  "119": 1.0,
+  "name": "Mamoswine ex :: Rumbling March",
+  "decks": 0
+ },
+ "391": {
+  "16": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Larvitar :: Crunch",
+  "decks": 0
+ },
+ "392": {
+  "15": 1.0,
+  "55": 0.06666666666666667,
+  "name": "Pupitar :: Take Down",
+  "decks": 0
+ },
+ "393": {
+  "78": 1.0,
+  "69": 1.0,
+  "name": "Rockruff :: Dig It Up",
+  "decks": 0
+ },
+ "395": {
+  "4": 1.0,
+  "9": 0.4,
+  "51": 1.0,
+  "name": "Lycanroc :: Clamping Fangs",
+  "decks": 0
+ },
+ "396": {
+  "19": 1.0,
+  "name": "Hop’s Silicobra :: Turf Maker",
+  "decks": 0
+ },
+ "398": {
+  "13": 1.0,
+  "name": "Hop’s Sandaconda :: Rumble",
+  "decks": 0
+ },
+ "399": {
+  "59": 1.0,
+  "name": "Hop’s Sandaconda :: Break Ground",
+  "decks": 0
+ },
+ "400": {
+  "41": 1.0,
+  "name": "Tyranitar :: Cracking Stomp",
+  "decks": 0
+ },
+ "401": {
+  "79": 1.0,
+  "name": "N’s Purrloin :: Thieving Swipe",
+  "decks": 0
+ },
+ "403": {
+  "22": 1.0,
+  "53": 1.0,
+  "70": 0.3333333333333333,
+  "name": "N’s Zoroark ex :: Night Joker",
+  "decks": 283
+ },
+ "404": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.5,
+  "48": 0.03333333333333333,
+  "name": "N’s Klink :: Double Spin",
+  "decks": 0
+ },
+ "405": {
+  "12": 1.0,
+  "name": "N’s Klang :: Spinning Gears",
+  "decks": 0
+ },
+ "408": {
+  "8": 1.0,
+  "9": 1.2,
+  "56": 0.75,
+  "48": 0.4,
+  "name": "N’s Klinklang :: Triple Smash",
+  "decks": 0
+ },
+ "409": {
+  "19": 1.0,
+  "name": "Magearna :: Spike Draw",
+  "decks": 0
+ },
+ "410": {
+  "0": 1.0,
+  "1": 0.5,
+  "70": 0.3333333333333333,
+  "name": "Hop’s Corviknight :: Shoot Through",
+  "decks": 0
+ },
+ "411": {
+  "47": 1.0,
+  "name": "Hop’s Corviknight :: Steel Wing",
+  "decks": 0
+ },
+ "412": {
+  "0": 1.0,
+  "1": 0.3,
+  "70": 0.3333333333333333,
+  "name": "Hop’s Zacian ex :: Insta-Strike",
+  "decks": 0
+ },
+ "413": {
+  "17": 1.0,
+  "name": "Hop’s Zacian ex :: Brave Slash",
+  "decks": 0
+ },
+ "415": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Bagon :: Reckless Charge",
+  "decks": 0
+ },
+ "416": {
+  "47": 1.0,
+  "name": "Shelgon :: Guard Press",
+  "decks": 0
+ },
+ "418": {
+  "60": 1.0,
+  "48": 0.16666666666666666,
+  "name": "Salamence ex :: Wide Blast",
+  "decks": 0
+ },
+ "419": {
+  "16": 1.0,
+  "name": "Salamence ex :: Dragon Impact",
+  "decks": 0
+ },
+ "420": {
+  "4": 1.0,
+  "9": 0.2,
+  "49": 1.0,
+  "48": 0.06666666666666667,
+  "name": "N’s Reshiram :: Powerful Rage",
+  "decks": 283
+ },
+ "422": {
+  "15": 1.0,
+  "55": 0.26666666666666666,
+  "name": "Hop’s Snorlax :: Dynamic Press",
+  "decks": 766
+ },
+ "423": {
+  "18": 1.0,
+  "name": "Dunsparce :: Trading Places",
+  "decks": 87462
+ },
+ "425": {
+  "6": 1.0,
+  "9": 0.6,
+  "51": 1.0,
+  "48": 0.2,
+  "name": "Dudunsparce ex :: Tenacious Tail",
+  "decks": 1427
+ },
+ "426": {
+  "10": 1.0,
+  "name": "Dudunsparce ex :: Destructive Drill",
+  "decks": 1427
+ },
+ "427": {
+  "65": 0.2,
+  "name": "Hop’s Rookidee :: Intimidating Stare",
+  "decks": 0
+ },
+ "433": {
+  "23": 1.0,
+  "name": "Hop’s Cramorant :: Fickle Spitting",
+  "decks": 586
+ },
+ "434": {
+  "9": 0.7,
+  "11": 1.0,
+  "40": 1.0,
+  "120": 1.0,
+  "name": "Sandy Shocks :: Magnetic Burst",
+  "decks": 0
+ },
+ "436": {
+  "9": 1.0,
+  "34": 1.0,
+  "name": "Miraidon ex :: Repulsion Bolt",
+  "decks": 0
+ },
+ "437": {
+  "17": 1.0,
+  "name": "Miraidon ex :: Cyber Drive",
+  "decks": 0
+ },
+ "439": {
+  "15": 1.0,
+  "55": 0.16666666666666666,
+  "name": "Azumarill :: Double-Edge",
+  "decks": 1
+ },
+ "440": {
+  "65": 1.0,
+  "name": "Sylveon ex :: Magical Charm",
+  "decks": 0
+ },
+ "441": {
+  "132": 1.0,
+  "101": 1.0,
+  "85": 1.0,
+  "70": 0.6666666666666666,
+  "name": "Sylveon ex :: Angelite",
+  "decks": 0
+ },
+ "442": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Eevee :: Reckless Charge",
+  "decks": 10
+ },
+ "444": {
+  "9": 1.0,
+  "40": 1.0,
+  "119": 1.0,
+  "name": "Ho-Oh :: Shining Blaze",
+  "decks": 0
+ },
+ "446": {
+  "9": 0.2,
+  "38": 1.0,
+  "name": "Ceruledge ex :: Abyssal Flames",
+  "decks": 0
+ },
+ "447": {
+  "16": 1.0,
+  "name": "Ceruledge ex :: Raging Amethyst",
+  "decks": 0
+ },
+ "453": {
+  "17": 1.0,
+  "name": "Blaziken ex :: Smolder-sault",
+  "decks": 521
+ },
+ "457": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Pikachu ex :: Thunder",
+  "decks": 0
+ },
+ "458": {
+  "6": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "name": "Tapu Koko ex :: Linked Lightning",
+  "decks": 0
+ },
+ "461": {
+  "9": 1.0,
+  "31": 1.0,
+  "name": "XerneasEX :: Rising Horns",
+  "decks": 0
+ },
+ "462": {
+  "13": 1.0,
+  "name": "Dhelmise :: Bind Down",
+  "decks": 0
+ },
+ "464": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Riolu :: Quick Attack",
+  "decks": 59
+ },
+ "467": {
+  "19": 1.0,
+  "name": "Zacian ex :: Steel Armament",
+  "decks": 0
+ },
+ "468": {
+  "17": 1.0,
+  "name": "Zacian ex :: Slashing Strike",
+  "decks": 0
+ },
+ "469": {
+  "8": 1.0,
+  "16": 1.0,
+  "56": 0.25,
+  "51": 1.0,
+  "name": "LugiaEX :: Hyper Whirlpool",
+  "decks": 0
+ },
+ "471": {
+  "9": 1.0,
+  "32": 1.0,
+  "53": 1.0,
+  "name": "Ethan's Pinsir :: Rallying Horn",
+  "decks": 0
+ },
+ "472": {
+  "44": 1.0,
+  "name": "Yanma :: Whirlwind",
+  "decks": 0
+ },
+ "474": {
+  "58": 1.0,
+  "name": "Yanmega ex :: Jet Cyclone",
+  "decks": 0
+ },
+ "478": {
+  "19": 1.0,
+  "name": "Dwebble :: Ascension",
+  "decks": 31798
+ },
+ "479": {
+  "10": 1.0,
+  "name": "Crustle :: Superb Scissors",
+  "decks": 31798
+ },
+ "480": {
+  "45": 1.0,
+  "name": "Applin :: Mini Drain",
+  "decks": 0
+ },
+ "481": {
+  "43": 1.0,
+  "name": "Dipplin :: Energy Loop",
+  "decks": 0
+ },
+ "482": {
+  "23": 1.0,
+  "75": 1.0,
+  "84": 1.0,
+  "name": "Hydrapple :: Hydra Breath",
+  "decks": 0
+ },
+ "484": {
+  "19": 1.0,
+  "name": "Teal Mask Ogerpon :: Grass Kagura",
+  "decks": 0
+ },
+ "485": {
+  "17": 1.0,
+  "name": "Teal Mask Ogerpon :: Ogre’s Hammer",
+  "decks": 0
+ },
+ "486": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.5,
+  "48": 0.03333333333333333,
+  "name": "Ponyta :: Double Headbutt",
+  "decks": 0
+ },
+ "488": {
+  "16": 1.0,
+  "name": "Ethan's Cyndaquil :: Ember",
+  "decks": 98
+ },
+ "490": {
+  "9": 0.6,
+  "38": 1.0,
+  "53": 1.0,
+  "name": "Ethan's Typhlosion :: Buddy Blast",
+  "decks": 98
+ },
+ "493": {
+  "7": 1.0,
+  "9": 0.7,
+  "16": 1.0,
+  "48": 0.23333333333333334,
+  "name": "Ethan's Magcargo :: Lava Burst",
+  "decks": 0
+ },
+ "494": {
+  "45": 1.0,
+  "name": "Ethan's Ho-Oh ex :: Shining Feathers",
+  "decks": 0
+ },
+ "495": {
+  "19": 1.0,
+  "name": "Hearthflame Mask Ogerpon :: Fire Kagura",
+  "decks": 0
+ },
+ "496": {
+  "12": 1.0,
+  "name": "Hearthflame Mask Ogerpon :: Searing Flame",
+  "decks": 0
+ },
+ "498": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Misty's Staryu :: Bubble Beam",
+  "decks": 12
+ },
+ "499": {
+  "9": 0.8,
+  "40": 1.0,
+  "130": 1.0,
+  "name": "Misty's Starmie :: Abrupt Flash",
+  "decks": 0
+ },
+ "501": {
+  "9": 0.7,
+  "48": 0.23333333333333334,
+  "69": 1.0,
+  "name": "Misty's Gyarados :: Splashing Panic",
+  "decks": 0
+ },
+ "503": {
+  "19": 1.0,
+  "name": "Misty's Lapras :: Swim Together",
+  "decks": 0
+ },
+ "505": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Cynthia's Feebas :: Undulate",
+  "decks": 0
+ },
+ "506": {
+  "0": 1.0,
+  "1": 0.3,
+  "70": 0.6666666666666666,
+  "name": "Cynthia's Milotic :: Aqua Split",
+  "decks": 0
+ },
+ "509": {
+  "16": 1.0,
+  "name": "Floatzel :: Whirlpool",
+  "decks": 0
+ },
+ "510": {
+  "17": 1.0,
+  "name": "Floatzel :: Aqua Slash",
+  "decks": 0
+ },
+ "511": {
+  "4": 1.0,
+  "9": 0.1,
+  "49": 1.0,
+  "name": "Dondozo ex :: Avenging Billow",
+  "decks": 0
+ },
+ "512": {
+  "15": 1.0,
+  "55": 0.16666666666666666,
+  "90": 1.0,
+  "name": "Dondozo ex :: Dynamic Dive",
+  "decks": 0
+ },
+ "513": {
+  "19": 1.0,
+  "name": "Wellspring Mask Ogerpon :: Water Kagura",
+  "decks": 0
+ },
+ "514": {
+  "45": 1.0,
+  "name": "Wellspring Mask Ogerpon :: Bubble Drain",
+  "decks": 0
+ },
+ "516": {
+  "48": 0.16666666666666666,
+  "2": 1.0,
+  "70": 0.6666666666666666,
+  "name": "Electivire ex :: Dual Bolt",
+  "decks": 0
+ },
+ "517": {
+  "9": 1.0,
+  "40": 1.0,
+  "29": 1.0,
+  "name": "Electivire ex :: High-Voltage Press",
+  "decks": 0
+ },
+ "518": {
+  "19": 1.0,
+  "name": "Ethan's Pichu :: Zapping Draw",
+  "decks": 0
+ },
+ "522": {
+  "59": 1.0,
+  "name": "Manectric :: Flash Impact",
+  "decks": 0
+ },
+ "523": {
+  "42": 1.0,
+  "name": "Rotom :: Astonish",
+  "decks": 0
+ },
+ "524": {
+  "9": 0.3,
+  "48": 0.1,
+  "name": "Rotom :: Gadget Show",
+  "decks": 0
+ },
+ "526": {
+  "0": 1.0,
+  "1": 2.1,
+  "16": 1.0,
+  "48": 0.7,
+  "70": 0.3333333333333333,
+  "name": "Zeraora :: Thunder Raid",
+  "decks": 2
+ },
+ "527": {
+  "13": 1.0,
+  "name": "Ethan's Sudowoodo :: Impound",
+  "decks": 0
+ },
+ "528": {
+  "22": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "53": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Ethan's Sudowoodo :: Try to Imitate",
+  "decks": 0
+ },
+ "529": {
+  "11": 1.0,
+  "name": "Cynthia's Gible :: Rock Hurl",
+  "decks": 13940
+ },
+ "531": {
+  "19": 1.0,
+  "name": "Cynthia's Garchomp ex :: Corkscrew Dive",
+  "decks": 13940
+ },
+ "532": {
+  "16": 1.0,
+  "name": "Cynthia's Garchomp ex :: Draconic Buster",
+  "decks": 13940
+ },
+ "533": {
+  "8": 1.0,
+  "9": 0.4,
+  "56": 0.25,
+  "48": 0.13333333333333333,
+  "name": "Mudbray :: Running Charge",
+  "decks": 0
+ },
+ "535": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Arven's Toedscool :: Slight Intrusion",
+  "decks": 0
+ },
+ "536": {
+  "82": 1.0,
+  "name": "Arven's Toedscruel :: Pull",
+  "decks": 0
+ },
+ "537": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Arven's Toedscruel :: Reckless Charge",
+  "decks": 0
+ },
+ "538": {
+  "19": 1.0,
+  "name": "Cornerstone Mask Ogerpon :: Rock Kagura",
+  "decks": 0
+ },
+ "539": {
+  "41": 1.0,
+  "name": "Cornerstone Mask Ogerpon :: Mountain Ramming",
+  "decks": 0
+ },
+ "540": {
+  "4": 1.0,
+  "9": 0.1,
+  "11": 1.0,
+  "50": 1.0,
+  "53": 1.0,
+  "48": 0.03333333333333333,
+  "name": "Cynthia's Spiritomb :: Raging Curse",
+  "decks": 13090
+ },
+ "543": {
+  "9": 1.2,
+  "40": 1.0,
+  "126": 1.0,
+  "name": "Arven's Mabosstiff ex :: Vigorous Tackle",
+  "decks": 0
+ },
+ "544": {
+  "17": 1.0,
+  "name": "Arven's Mabosstiff ex :: Boss Headbutt",
+  "decks": 0
+ },
+ "546": {
+  "9": 0.5,
+  "40": 1.0,
+  "118": 1.0,
+  "name": "Tauros :: Clean Hit",
+  "decks": 0
+ },
+ "547": {
+  "81": 1.0,
+  "name": "Arven's Skwovet :: Gnaw Through",
+  "decks": 0
+ },
+ "551": {
+  "8": 1.0,
+  "9": 0.5,
+  "56": 0.25,
+  "name": "Breloom :: Damage Rush",
+  "decks": 0
+ },
+ "552": {
+  "45": 1.0,
+  "name": "Breloom :: Mega Drain",
+  "decks": 0
+ },
+ "553": {
+  "62": 1.0,
+  "name": "Mow Rotom :: Trimming Mower",
+  "decks": 0
+ },
+ "554": {
+  "9": 0.3,
+  "48": 0.1,
+  "name": "Mow Rotom :: Gadget Show",
+  "decks": 0
+ },
+ "557": {
+  "23": 1.0,
+  "75": 1.0,
+  "name": "Lurantis :: Petal Blade Dance",
+  "decks": 0
+ },
+ "558": {
+  "94": 1.0,
+  "name": "Team Rocket's Blipbug :: Searching Eyes",
+  "decks": 0
+ },
+ "559": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Team Rocket's Tarountula :: Take Down",
+  "decks": 14764
+ },
+ "560": {
+  "6": 1.0,
+  "9": 0.3,
+  "50": 1.0,
+  "53": 1.0,
+  "48": 0.1,
+  "name": "Team Rocket's Spidops :: Rocket Rush",
+  "decks": 14764
+ },
+ "562": {
+  "45": 1.0,
+  "name": "Dolliv :: Nutrients",
+  "decks": 7
+ },
+ "564": {
+  "11": 1.0,
+  "76": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Arboliva ex :: Oil Salvo",
+  "decks": 7
+ },
+ "565": {
+  "77": 1.0,
+  "name": "Arboliva ex :: Aroma Shot",
+  "decks": 7
+ },
+ "569": {
+  "9": 1.0,
+  "40": 1.0,
+  "117": 1.0,
+  "name": "Arcanine :: Punishing Fang",
+  "decks": 0
+ },
+ "570": {
+  "47": 1.0,
+  "name": "Team Rocket's Moltres ex :: Flame Screen",
+  "decks": 0
+ },
+ "571": {
+  "16": 1.0,
+  "53": 1.0,
+  "92": 1.0,
+  "name": "Team Rocket's Moltres ex :: Evil Incineration",
+  "decks": 0
+ },
+ "573": {
+  "12": 1.0,
+  "name": "Team Rocket's Houndoom :: Cruel Coal",
+  "decks": 0
+ },
+ "574": {
+  "16": 1.0,
+  "name": "Team Rocket's Houndoom :: Scorching Fire",
+  "decks": 0
+ },
+ "575": {
+  "19": 1.0,
+  "name": "Torchic :: Collect",
+  "decks": 207
+ },
+ "578": {
+  "8": 1.0,
+  "9": 0.4,
+  "56": 0.5,
+  "48": 0.13333333333333333,
+  "name": "Combusken :: Double Kick",
+  "decks": 207
+ },
+ "580": {
+  "0": 1.0,
+  "1": 1.2,
+  "16": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Blaziken :: Inferno Kick Flurry",
+  "decks": 203
+ },
+ "581": {
+  "12": 1.0,
+  "name": "Heat Rotom :: Singe",
+  "decks": 0
+ },
+ "582": {
+  "9": 0.3,
+  "48": 0.1,
+  "name": "Heat Rotom :: Gadget Show",
+  "decks": 0
+ },
+ "583": {
+  "9": 0.6,
+  "29": 1.0,
+  "53": 1.0,
+  "name": "Team Rocket's Articuno :: Dark Frost",
+  "decks": 23192
+ },
+ "584": {
+  "47": 1.0,
+  "name": "Clamperl :: Shell Press",
+  "decks": 0
+ },
+ "586": {
+  "3": 1.0,
+  "9": 0.3,
+  "57": 1.0,
+  "49": 1.0,
+  "54": 0.3333333333333333,
+  "48": 0.1,
+  "name": "Gorebyss :: Crescendo Wave",
+  "decks": 0
+ },
+ "590": {
+  "9": 1.2,
+  "40": 1.0,
+  "29": 1.0,
+  "name": "Abomasnow :: Frozen Wood",
+  "decks": 0
+ },
+ "591": {
+  "45": 1.0,
+  "name": "Wash Rotom :: Manual Wash",
+  "decks": 0
+ },
+ "592": {
+  "9": 0.3,
+  "48": 0.1,
+  "name": "Wash Rotom :: Gadget Show",
+  "decks": 0
+ },
+ "593": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Arrokuda :: Reckless Charge",
+  "decks": 0
+ },
+ "595": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Barraskewda :: Dive",
+  "decks": 0
+ },
+ "598": {
+  "9": 1.4,
+  "40": 1.0,
+  "62": 1.0,
+  "133": 1.0,
+  "name": "Cetitan ex :: Crushing Press",
+  "decks": 0
+ },
+ "599": {
+  "58": 1.0,
+  "name": "Team Rocket's Zapdos :: Jamming Wing",
+  "decks": 0
+ },
+ "600": {
+  "9": 0.6,
+  "29": 1.0,
+  "53": 1.0,
+  "name": "Team Rocket's Zapdos :: Wicked Thunder",
+  "decks": 0
+ },
+ "601": {
+  "19": 1.0,
+  "name": "Team Rocket's Mareep :: Procurement",
+  "decks": 0
+ },
+ "603": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Team Rocket's Flaaffy :: Thunder Shock",
+  "decks": 0
+ },
+ "605": {
+  "12": 1.0,
+  "name": "Team Rocket's Drowzee :: Hypnotic Ray",
+  "decks": 0
+ },
+ "607": {
+  "6": 1.0,
+  "11": 1.0,
+  "48": 0.26666666666666666,
+  "name": "Team Rocket's Hypno :: Bench Manipulation",
+  "decks": 0
+ },
+ "608": {
+  "7": 1.0,
+  "9": 0.6,
+  "16": 1.0,
+  "name": "Team Rocket's Mewtwo ex :: Erasure Ball",
+  "decks": 14764
+ },
+ "609": {
+  "21": 1.0,
+  "53": 1.0,
+  "name": "Team Rocket's Wobbuffet :: Rocket Mirror",
+  "decks": 3231
+ },
+ "611": {
+  "42": 1.0,
+  "name": "Team Rocket's Chingling :: Chiming Commotion",
+  "decks": 0
+ },
+ "612": {
+  "22": 1.0,
+  "53": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Team Rocket's Mimikyu :: Gemstone Mimicry",
+  "decks": 11725
+ },
+ "613": {
+  "93": 1.0,
+  "name": "Team Rocket's Dottler :: Disruptive Radar",
+  "decks": 0
+ },
+ "615": {
+  "3": 1.0,
+  "9": 0.4,
+  "51": 1.0,
+  "name": "Team Rocket's Orbeetle :: Psychic",
+  "decks": 0
+ },
+ "616": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Mankey :: Wild Kick",
+  "decks": 0
+ },
+ "617": {
+  "48": 0.1,
+  "82": 1.0,
+  "name": "Primeape :: Drag Off",
+  "decks": 0
+ },
+ "618": {
+  "17": 1.0,
+  "name": "Annihilape :: Impact Blow",
+  "decks": 0
+ },
+ "619": {
+  "41": 1.0,
+  "name": "Team Rocket's Larvitar :: Mountain Munch",
+  "decks": 0
+ },
+ "620": {
+  "19": 1.0,
+  "name": "Team Rocket's Pupitar :: Explosive Ascension",
+  "decks": 0
+ },
+ "621": {
+  "16": 1.0,
+  "name": "Team Rocket's Tyranitar :: Demolition Tackle",
+  "decks": 0
+ },
+ "625": {
+  "9": 0.7,
+  "33": 1.0,
+  "name": "Probopass :: Mountain Drop",
+  "decks": 0
+ },
+ "626": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Meditite :: Steady Punch",
+  "decks": 0
+ },
+ "627": {
+  "9": 1.2,
+  "40": 1.0,
+  "121": 1.0,
+  "name": "Medicham :: Harmonious Spirit Palm",
+  "decks": 0
+ },
+ "628": {
+  "57": 1.0,
+  "name": "Regirock ex :: Regi Charge",
+  "decks": 0
+ },
+ "629": {
+  "9": 1.4,
+  "40": 1.0,
+  "118": 1.0,
+  "name": "Regirock ex :: Giant Rock",
+  "decks": 0
+ },
+ "630": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Team Rocket's Ekans :: Drag Down",
+  "decks": 0
+ },
+ "632": {
+  "48": 0.1,
+  "name": "Team Rocket's Arbok :: Spinning Tail",
+  "decks": 0
+ },
+ "633": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Team Rocket's Nidoran♀ :: Surprise Attack",
+  "decks": 0
+ },
+ "634": {
+  "19": 1.0,
+  "70": 0.6666666666666666,
+  "name": "Team Rocket's Nidorina :: Dark Awakening",
+  "decks": 0
+ },
+ "636": {
+  "9": 1.2,
+  "40": 1.0,
+  "119": 1.0,
+  "name": "Team Rocket's Nidoqueen :: Love Impact",
+  "decks": 0
+ },
+ "641": {
+  "9": 0.6,
+  "34": 1.0,
+  "name": "Team Rocket's Nidorino :: Horn Rend",
+  "decks": 0
+ },
+ "642": {
+  "12": 1.0,
+  "111": 0.8,
+  "name": "Team Rocket's Nidoking ex :: Tainted Horn",
+  "decks": 0
+ },
+ "644": {
+  "12": 1.0,
+  "name": "Team Rocket's Zubat :: Poison Spray",
+  "decks": 0
+ },
+ "645": {
+  "12": 1.0,
+  "name": "Team Rocket's Golbat :: Confuse Ray",
+  "decks": 0
+ },
+ "646": {
+  "80": 1.0,
+  "name": "Team Rocket's Crobat ex :: Assassin’s Return",
+  "decks": 0
+ },
+ "647": {
+  "112": 1.0,
+  "92": 1.0,
+  "name": "Team Rocket's Grimer :: Corrosive Sludge",
+  "decks": 0
+ },
+ "648": {
+  "12": 1.0,
+  "13": 1.0,
+  "name": "Team Rocket's Muk :: Gooped Up",
+  "decks": 0
+ },
+ "649": {
+  "9": 1.0,
+  "48": 0.3333333333333333,
+  "name": "Team Rocket's Muk :: Hazardous Venom",
+  "decks": 0
+ },
+ "651": {
+  "9": 0.4,
+  "48": 0.13333333333333333,
+  "name": "Team Rocket's Weezing :: Explode Together Now",
+  "decks": 0
+ },
+ "652": {
+  "19": 1.0,
+  "name": "Team Rocket's Murkrow :: Deceit",
+  "decks": 3082
+ },
+ "653": {
+  "22": 1.0,
+  "53": 1.0,
+  "64": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Team Rocket's Murkrow :: Torment",
+  "decks": 3082
+ },
+ "655": {
+  "0": 1.0,
+  "1": 0.2,
+  "4": 1.0,
+  "48": 0.06666666666666667,
+  "70": 0.3333333333333333,
+  "name": "Team Rocket's Sneasel :: Strike the Sleeper",
+  "decks": 2
+ },
+ "656": {
+  "58": 1.0,
+  "name": "Forretress :: Iron Shake-Up",
+  "decks": 0
+ },
+ "657": {
+  "8": 1.0,
+  "9": 0.8,
+  "56": 1.0,
+  "48": 0.26666666666666666,
+  "name": "Forretress :: Hurricane of Needles",
+  "decks": 0
+ },
+ "658": {
+  "45": 1.0,
+  "114": 1.0,
+  "name": "Skarmory :: Roost",
+  "decks": 0
+ },
+ "660": {
+  "100": 1.0,
+  "name": "Zamazenta :: Strong Bash",
+  "decks": 0
+ },
+ "661": {
+  "12": 1.0,
+  "name": "Team Rocket's Rattata :: Dangerous Incisors",
+  "decks": 0
+ },
+ "662": {
+  "15": 1.0,
+  "55": 0.3,
+  "56": 0.5,
+  "name": "Team Rocket's Raticate :: Reckless Abandon",
+  "decks": 0
+ },
+ "663": {
+  "42": 1.0,
+  "name": "Team Rocket's Meowth :: Paw-cket Pilfer",
+  "decks": 0
+ },
+ "664": {
+  "8": 1.0,
+  "9": 0.2,
+  "56": 0.75,
+  "48": 0.06666666666666667,
+  "name": "Team Rocket's Meowth :: Fury Swipes",
+  "decks": 0
+ },
+ "665": {
+  "93": 1.0,
+  "99": 1.0,
+  "name": "Team Rocket's Persian ex :: Haughty Order",
+  "decks": 0
+ },
+ "666": {
+  "12": 1.0,
+  "name": "Team Rocket's Persian ex :: Cruel Slash",
+  "decks": 0
+ },
+ "668": {
+  "8": 1.0,
+  "9": 0.9,
+  "56": 0.5,
+  "48": 0.3,
+  "name": "Kangaskhan :: Dizzy Punch",
+  "decks": 0
+ },
+ "669": {
+  "42": 1.0,
+  "75": 1.0,
+  "name": "Team Rocket's Porygon :: Hacking",
+  "decks": 43
+ },
+ "670": {
+  "9": 0.2,
+  "38": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Team Rocket's Porygon2 :: R Command",
+  "decks": 43
+ },
+ "671": {
+  "9": 0.2,
+  "38": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Team Rocket's Porygon-Z :: R Command",
+  "decks": 2
+ },
+ "673": {
+  "19": 1.0,
+  "name": "Swellow :: Add On",
+  "decks": 0
+ },
+ "675": {
+  "44": 1.0,
+  "name": "Squawkabilly :: Push Down",
+  "decks": 0
+ },
+ "681": {
+  "19": 1.0,
+  "name": "Pansage :: Collect",
+  "decks": 0
+ },
+ "684": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Petilil :: Hide",
+  "decks": 0
+ },
+ "686": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Lilligant :: Bemusing Aroma",
+  "decks": 0
+ },
+ "688": {
+  "9": 1.0,
+  "40": 1.0,
+  "131": 1.0,
+  "name": "Maractus :: Lively Needles",
+  "decks": 0
+ },
+ "691": {
+  "12": 1.0,
+  "name": "Foongus :: Toxic Spore",
+  "decks": 0
+ },
+ "692": {
+  "9": 1.2,
+  "40": 1.0,
+  "115": 1.0,
+  "name": "Amoonguss :: Dangerous Reaction",
+  "decks": 0
+ },
+ "694": {
+  "23": 1.0,
+  "name": "Victini :: V-Force",
+  "decks": 0
+ },
+ "696": {
+  "12": 1.0,
+  "name": "Darmanitan :: Searing Flame",
+  "decks": 0
+ },
+ "697": {
+  "16": 1.0,
+  "name": "Darmanitan :: Smashing Headbutt",
+  "decks": 0
+ },
+ "698": {
+  "78": 1.0,
+  "69": 1.0,
+  "name": "Litwick :: Brighten and Burn",
+  "decks": 1
+ },
+ "699": {
+  "16": 1.0,
+  "name": "Lampent :: Fire Blast",
+  "decks": 2271
+ },
+ "700": {
+  "9": 1.0,
+  "38": 1.0,
+  "name": "Chandelure :: Incendiary Pillar",
+  "decks": 0
+ },
+ "701": {
+  "16": 1.0,
+  "name": "Chandelure :: Burn It All Up",
+  "decks": 0
+ },
+ "702": {
+  "81": 1.0,
+  "name": "Larvesta :: Peck Off",
+  "decks": 0
+ },
+ "704": {
+  "19": 1.0,
+  "name": "Panpour :: Collect",
+  "decks": 0
+ },
+ "707": {
+  "6": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Tympole :: Round",
+  "decks": 0
+ },
+ "708": {
+  "6": 1.0,
+  "9": 0.4,
+  "50": 1.0,
+  "48": 0.13333333333333333,
+  "name": "Palpitoad :: Round",
+  "decks": 0
+ },
+ "710": {
+  "6": 1.0,
+  "9": 0.7,
+  "50": 1.0,
+  "48": 0.23333333333333334,
+  "name": "Seismitoad :: Round",
+  "decks": 0
+ },
+ "712": {
+  "9": 0.3,
+  "38": 1.0,
+  "51": 1.0,
+  "48": 0.1,
+  "name": "Tirtouga :: Ancient Seaweed",
+  "decks": 0
+ },
+ "714": {
+  "13": 1.0,
+  "name": "Carracosta :: Big Bite",
+  "decks": 0
+ },
+ "716": {
+  "25": 1.0,
+  "name": "Cubchoo :: Snotted Up",
+  "decks": 4053
+ },
+ "717": {
+  "8": 1.0,
+  "9": 0.5,
+  "56": 0.25,
+  "48": 0.16666666666666666,
+  "name": "Beartic :: Continuous Headbutt",
+  "decks": 0
+ },
+ "718": {
+  "25": 1.0,
+  "name": "Beartic :: Sheer Cold",
+  "decks": 0
+ },
+ "719": {
+  "48": 0.06666666666666667,
+  "82": 1.0,
+  "name": "Cryogonal :: Drag Off",
+  "decks": 0
+ },
+ "722": {
+  "37": 1.0,
+  "60": 1.0,
+  "name": "Kyurem ex :: Blizzard Burst",
+  "decks": 0
+ },
+ "723": {
+  "19": 1.0,
+  "name": "Emolga :: Call for Family",
+  "decks": 0
+ },
+ "725": {
+  "45": 1.0,
+  "name": "Tynamo :: Hold Still",
+  "decks": 0
+ },
+ "727": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Eelektross :: Thunder Fang",
+  "decks": 0
+ },
+ "728": {
+  "8": 1.0,
+  "9": 1.0,
+  "56": 1.0,
+  "48": 0.3333333333333333,
+  "name": "Eelektross :: Buzz Flip",
+  "decks": 0
+ },
+ "729": {
+  "19": 1.0,
+  "name": "Thundurus :: Charge",
+  "decks": 0
+ },
+ "730": {
+  "16": 1.0,
+  "name": "Thundurus :: Disaster Volt",
+  "decks": 0
+ },
+ "732": {
+  "9": 0.5,
+  "15": 1.0,
+  "55": 0.1,
+  "37": 1.0,
+  "name": "Zekrom ex :: Voltage Burst",
+  "decks": 0
+ },
+ "733": {
+  "12": 1.0,
+  "45": 1.0,
+  "name": "Munna :: Rest",
+  "decks": 0
+ },
+ "735": {
+  "19": 1.0,
+  "name": "Musharna :: Dream Calling",
+  "decks": 0
+ },
+ "736": {
+  "12": 1.0,
+  "name": "Musharna :: Sleep Pulse",
+  "decks": 0
+ },
+ "738": {
+  "19": 1.0,
+  "name": "Duosion :: Cellular Evolution",
+  "decks": 0
+ },
+ "740": {
+  "6": 1.0,
+  "19": 1.0,
+  "50": 1.0,
+  "name": "Reuniclus :: Cellular Ascension",
+  "decks": 0
+ },
+ "741": {
+  "6": 1.0,
+  "9": 0.4,
+  "50": 1.0,
+  "name": "Reuniclus :: Evo-Lariat",
+  "decks": 0
+ },
+ "742": {
+  "58": 1.0,
+  "name": "Elgyem :: Slight Shift",
+  "decks": 13
+ },
+ "744": {
+  "45": 1.0,
+  "name": "Beheeyem :: Calm Mind",
+  "decks": 0
+ },
+ "745": {
+  "3": 1.0,
+  "9": 0.3,
+  "51": 1.0,
+  "name": "Beheeyem :: Psychic",
+  "decks": 0
+ },
+ "746": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Golett :: Best Punch",
+  "decks": 0
+ },
+ "747": {
+  "8": 1.0,
+  "9": 0.8,
+  "56": 0.5,
+  "48": 0.26666666666666666,
+  "name": "Golurk :: Double Smash",
+  "decks": 0
+ },
+ "749": {
+  "9": 0.8,
+  "53": 1.0,
+  "name": "Meloetta ex :: Echoed Voice",
+  "decks": 0
+ },
+ "752": {
+  "0": 1.0,
+  "1": 0.6,
+  "70": 0.3333333333333333,
+  "name": "Excadrill ex :: Piercing Drill",
+  "decks": 0
+ },
+ "753": {
+  "11": 1.0,
+  "name": "Excadrill ex :: Rock Tumble",
+  "decks": 0
+ },
+ "757": {
+  "41": 1.0,
+  "name": "Gurdurr :: Hammer Arm",
+  "decks": 0
+ },
+ "758": {
+  "8": 1.0,
+  "9": 0.5,
+  "56": 0.5,
+  "name": "Conkeldurr :: Swing Around",
+  "decks": 0
+ },
+ "759": {
+  "53": 1.0,
+  "name": "Throh :: Shoulder Throw",
+  "decks": 0
+ },
+ "760": {
+  "4": 1.0,
+  "9": 0.1,
+  "49": 1.0,
+  "48": 0.03333333333333333,
+  "name": "Dwebble :: Flail",
+  "decks": 0
+ },
+ "762": {
+  "9": 0.6,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Crustle :: Stone Edge",
+  "decks": 0
+ },
+ "763": {
+  "57": 1.0,
+  "name": "Landorus :: Abundant Harvest",
+  "decks": 0
+ },
+ "764": {
+  "59": 1.0,
+  "name": "Landorus :: Earthquake",
+  "decks": 0
+ },
+ "765": {
+  "12": 1.0,
+  "name": "Venipede :: Poison Spray",
+  "decks": 0
+ },
+ "766": {
+  "9": 0.6,
+  "40": 1.0,
+  "115": 1.0,
+  "name": "Whirlipede :: Venoshock",
+  "decks": 0
+ },
+ "767": {
+  "9": 0.9,
+  "40": 1.0,
+  "115": 1.0,
+  "name": "Scolipede :: Venoshock",
+  "decks": 0
+ },
+ "768": {
+  "42": 1.0,
+  "name": "Sandile :: Tighten Up",
+  "decks": 0
+ },
+ "769": {
+  "42": 1.0,
+  "name": "Krokorok :: Tighten Up",
+  "decks": 0
+ },
+ "770": {
+  "42": 1.0,
+  "name": "Krookodile :: Tighten Up",
+  "decks": 0
+ },
+ "771": {
+  "9": 1.2,
+  "40": 1.0,
+  "123": 1.0,
+  "name": "Krookodile :: Cursed Slug",
+  "decks": 0
+ },
+ "774": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Escavalier :: Wild Lances",
+  "decks": 0
+ },
+ "775": {
+  "13": 1.0,
+  "name": "Pawniard :: Corner",
+  "decks": 0
+ },
+ "777": {
+  "9": 0.6,
+  "34": 1.0,
+  "name": "Bisharp :: Finishing Blow",
+  "decks": 0
+ },
+ "778": {
+  "16": 1.0,
+  "name": "Cobalion :: Righteous Edge",
+  "decks": 0
+ },
+ "779": {
+  "9": 0.4,
+  "40": 1.0,
+  "124": 1.0,
+  "name": "Cobalion :: Metal Arms",
+  "decks": 0
+ },
+ "780": {
+  "47": 1.0,
+  "name": "Genesect ex :: Protect Charge",
+  "decks": 0
+ },
+ "781": {
+  "19": 1.0,
+  "name": "Axew :: Gather Strength",
+  "decks": 0
+ },
+ "783": {
+  "17": 1.0,
+  "name": "Fraxure :: Boundless Power",
+  "decks": 0
+ },
+ "784": {
+  "9": 0.8,
+  "40": 1.0,
+  "118": 1.0,
+  "name": "Haxorus :: Cross-Cut",
+  "decks": 0
+ },
+ "785": {
+  "118": 1.0,
+  "84": 1.0,
+  "name": "Haxorus :: Axe Blast",
+  "decks": 0
+ },
+ "786": {
+  "79": 1.0,
+  "name": "Pidove :: Scout",
+  "decks": 0
+ },
+ "788": {
+  "23": 1.0,
+  "24": 1.0,
+  "56": 0.25,
+  "name": "Tranquill :: Fly",
+  "decks": 0
+ },
+ "789": {
+  "19": 1.0,
+  "name": "Unfezant :: Add On",
+  "decks": 0
+ },
+ "790": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Unfezant :: Swift Flight",
+  "decks": 0
+ },
+ "791": {
+  "19": 1.0,
+  "name": "Audino :: Return",
+  "decks": 0
+ },
+ "792": {
+  "8": 1.0,
+  "9": 0.2,
+  "56": 0.5,
+  "48": 0.06666666666666667,
+  "name": "Minccino :: Tail Slap",
+  "decks": 0
+ },
+ "793": {
+  "6": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "name": "Cinccino :: Do the Wave",
+  "decks": 0
+ },
+ "796": {
+  "45": 1.0,
+  "name": "Leavanny :: Healing Wrapping",
+  "decks": 0
+ },
+ "797": {
+  "9": 0.4,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Leavanny :: X-Scissor",
+  "decks": 0
+ },
+ "798": {
+  "45": 1.0,
+  "name": "Cottonee :: Absorb",
+  "decks": 0
+ },
+ "799": {
+  "19": 1.0,
+  "name": "Whimsicott ex :: Energy Gift",
+  "decks": 0
+ },
+ "800": {
+  "9": 0.5,
+  "48": 0.16666666666666666,
+  "79": 1.0,
+  "name": "Whimsicott ex :: Wondrous Cotton",
+  "decks": 0
+ },
+ "802": {
+  "44": 1.0,
+  "name": "Sawsbuck :: Push Down",
+  "decks": 0
+ },
+ "805": {
+  "16": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Accelgor :: Acid Spray",
+  "decks": 0
+ },
+ "806": {
+  "97": 1.0,
+  "name": "Virizion :: Giga Drain",
+  "decks": 0
+ },
+ "807": {
+  "17": 1.0,
+  "name": "Virizion :: Emerald Blade",
+  "decks": 0
+ },
+ "813": {
+  "19": 1.0,
+  "name": "Pansear :: Collect",
+  "decks": 0
+ },
+ "816": {
+  "19": 1.0,
+  "name": "Heatmor :: Licking Catch",
+  "decks": 0
+ },
+ "819": {
+  "9": 0.5,
+  "16": 1.0,
+  "37": 1.0,
+  "name": "Reshiram ex :: Blazing Burst",
+  "decks": 0
+ },
+ "822": {
+  "3": 1.0,
+  "9": 0.3,
+  "49": 1.0,
+  "48": 0.1,
+  "name": "Dewott :: Energized Shell",
+  "decks": 0
+ },
+ "823": {
+  "3": 1.0,
+  "9": 0.5,
+  "49": 1.0,
+  "name": "Samurott :: Energized Slash",
+  "decks": 0
+ },
+ "825": {
+  "23": 1.0,
+  "name": "Basculin :: Bared Fangs",
+  "decks": 0
+ },
+ "826": {
+  "16": 1.0,
+  "name": "Ducklett :: Firefighting",
+  "decks": 0
+ },
+ "829": {
+  "16": 1.0,
+  "name": "Swanna :: Air Slash",
+  "decks": 0
+ },
+ "831": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Vanillite :: Ice Edge",
+  "decks": 0
+ },
+ "833": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Vanillish :: Ice Beam",
+  "decks": 0
+ },
+ "835": {
+  "8": 1.0,
+  "9": 0.9,
+  "12": 1.0,
+  "56": 0.5,
+  "48": 0.3,
+  "name": "Vanilluxe :: Double Freeze",
+  "decks": 0
+ },
+ "836": {
+  "9": 0.9,
+  "30": 1.0,
+  "name": "Keldeo ex :: Gale Thrust",
+  "decks": 0
+ },
+ "837": {
+  "10": 1.0,
+  "name": "Keldeo ex :: Sonic Edge",
+  "decks": 0
+ },
+ "841": {
+  "0": 1.0,
+  "1": 0.3,
+  "70": 0.3333333333333333,
+  "name": "Zebstrika :: Electrobullet",
+  "decks": 0
+ },
+ "842": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Joltik :: Surprise Attack",
+  "decks": 0
+ },
+ "843": {
+  "7": 1.0,
+  "9": 0.5,
+  "16": 1.0,
+  "48": 0.16666666666666666,
+  "name": "Galvantula :: Discharge",
+  "decks": 0
+ },
+ "844": {
+  "9": 0.2,
+  "29": 1.0,
+  "name": "Stunfisk :: Muddy Bolt",
+  "decks": 0
+ },
+ "847": {
+  "98": 1.0,
+  "name": "Swoobat :: Happy Return",
+  "decks": 0
+ },
+ "849": {
+  "47": 1.0,
+  "name": "Sigilyph :: Reflect",
+  "decks": 15
+ },
+ "850": {
+  "2": 1.0,
+  "11": 1.0,
+  "48": 0.23333333333333334,
+  "70": 0.3333333333333333,
+  "name": "Sigilyph :: Telekinesis",
+  "decks": 15
+ },
+ "851": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Yamask :: Focused Wish",
+  "decks": 0
+ },
+ "852": {
+  "21": 1.0,
+  "name": "Cofagrigus :: Extended Damagriiigus",
+  "decks": 0
+ },
+ "853": {
+  "12": 1.0,
+  "name": "Cofagrigus :: Perplex",
+  "decks": 0
+ },
+ "855": {
+  "93": 1.0,
+  "name": "Gothorita :: Fortunate Eye",
+  "decks": 0
+ },
+ "857": {
+  "9": 0.9,
+  "40": 1.0,
+  "123": 1.0,
+  "name": "Gothitelle :: Synchro Shot",
+  "decks": 0
+ },
+ "858": {
+  "14": 1.0,
+  "name": "Frillish :: Oceanic Gloom",
+  "decks": 75
+ },
+ "859": {
+  "9": 0.8,
+  "40": 1.0,
+  "29": 1.0,
+  "name": "Jellicent ex :: Power Press",
+  "decks": 1
+ },
+ "860": {
+  "24": 1.0,
+  "name": "Roggenrola :: Harden",
+  "decks": 0
+ },
+ "862": {
+  "9": 0.5,
+  "40": 1.0,
+  "117": 1.0,
+  "name": "Boldore :: Smack Down",
+  "decks": 0
+ },
+ "864": {
+  "4": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Gigalith :: Vengeful Cannon",
+  "decks": 0
+ },
+ "867": {
+  "11": 1.0,
+  "23": 1.0,
+  "name": "Sawk :: Rising Chop",
+  "decks": 0
+ },
+ "868": {
+  "8": 1.0,
+  "9": 0.3,
+  "56": 0.5,
+  "name": "Archen :: Acrobatics",
+  "decks": 0
+ },
+ "872": {
+  "11": 1.0,
+  "name": "Mienshao :: Smash Uppercut",
+  "decks": 0
+ },
+ "873": {
+  "9": 0.8,
+  "32": 1.0,
+  "name": "Terrakion :: Retaliate",
+  "decks": 1279
+ },
+ "875": {
+  "19": 1.0,
+  "name": "Purrloin :: Invite Evil",
+  "decks": 0
+ },
+ "876": {
+  "42": 1.0,
+  "name": "Liepard :: Knock Off",
+  "decks": 0
+ },
+ "879": {
+  "8": 1.0,
+  "9": 0.6,
+  "56": 0.25,
+  "48": 0.2,
+  "name": "Scrafty :: Ruffians Attack",
+  "decks": 0
+ },
+ "883": {
+  "12": 1.0,
+  "name": "Garbodor :: Gunk Shot",
+  "decks": 0
+ },
+ "884": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Zorua :: Take Down",
+  "decks": 0
+ },
+ "885": {
+  "6": 1.0,
+  "9": 0.3,
+  "51": 1.0,
+  "48": 0.1,
+  "name": "Zoroark :: Mind Jack",
+  "decks": 0
+ },
+ "886": {
+  "22": 1.0,
+  "53": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Zoroark :: Foul Play",
+  "decks": 0
+ },
+ "887": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Deino :: Body Slam",
+  "decks": 0
+ },
+ "889": {
+  "8": 1.0,
+  "9": 0.4,
+  "56": 0.5,
+  "48": 0.13333333333333333,
+  "name": "Zweilous :: Double Hit",
+  "decks": 0
+ },
+ "891": {
+  "13": 1.0,
+  "name": "Hydreigon ex :: Dark Bite",
+  "decks": 0
+ },
+ "894": {
+  "2": 1.0,
+  "3": 1.0,
+  "49": 1.0,
+  "48": 0.06666666666666667,
+  "70": 0.3333333333333333,
+  "name": "Ferrothorn :: Power Whip",
+  "decks": 0
+ },
+ "896": {
+  "47": 1.0,
+  "name": "Klink :: Hard Gears",
+  "decks": 0
+ },
+ "897": {
+  "47": 1.0,
+  "name": "Klang :: Hard Gears",
+  "decks": 0
+ },
+ "899": {
+  "9": 0.2,
+  "40": 1.0,
+  "119": 1.0,
+  "name": "Durant :: Bite Together",
+  "decks": 0
+ },
+ "901": {
+  "10": 1.0,
+  "name": "Druddigon :: Shred",
+  "decks": 0
+ },
+ "902": {
+  "9": 0.6,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Druddigon :: Ambush",
+  "decks": 0
+ },
+ "903": {
+  "19": 1.0,
+  "name": "Patrat :: Procurement",
+  "decks": 0
+ },
+ "905": {
+  "53": 1.0,
+  "name": "Watchog :: Focus Energy",
+  "decks": 0
+ },
+ "906": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Watchog :: Hyper Fang",
+  "decks": 0
+ },
+ "907": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Lillipup :: Play Rough",
+  "decks": 0
+ },
+ "908": {
+  "44": 1.0,
+  "name": "Herdier :: Roar",
+  "decks": 0
+ },
+ "910": {
+  "43": 1.0,
+  "56": 0.75,
+  "name": "Stoutland :: Odor Sleuth",
+  "decks": 0
+ },
+ "911": {
+  "9": 1.0,
+  "29": 1.0,
+  "name": "Stoutland :: Special Fang",
+  "decks": 0
+ },
+ "912": {
+  "9": 1.0,
+  "31": 1.0,
+  "name": "Bouffalant ex :: Gold Breaker",
+  "decks": 0
+ },
+ "915": {
+  "9": 0.4,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Braviary :: Aerial Ace",
+  "decks": 0
+ },
+ "917": {
+  "57": 1.0,
+  "name": "Tornadus :: Wrapped in Wind",
+  "decks": 0
+ },
+ "918": {
+  "58": 1.0,
+  "name": "Tornadus :: Hurricane",
+  "decks": 0
+ },
+ "919": {
+  "19": 1.0,
+  "53": 1.0,
+  "name": "Steven's Baltoy :: Summoning Sign",
+  "decks": 0
+ },
+ "921": {
+  "12": 1.0,
+  "name": "Steven's Claydol :: Eerie Light",
+  "decks": 0
+ },
+ "922": {
+  "16": 1.0,
+  "name": "Steven's Claydol :: Clay Blast",
+  "decks": 0
+ },
+ "925": {
+  "48": 0.16666666666666666,
+  "2": 1.0,
+  "70": 0.6666666666666666,
+  "name": "Steven's Skarmory :: Sonic Double",
+  "decks": 0
+ },
+ "927": {
+  "17": 1.0,
+  "name": "Steven's Metang :: Metal Slash",
+  "decks": 0
+ },
+ "929": {
+  "9": 0.4,
+  "31": 1.0,
+  "name": "Marnie's Purrloin :: Pointy Nails",
+  "decks": 0
+ },
+ "930": {
+  "9": 0.7,
+  "31": 1.0,
+  "name": "Marnie's Liepard :: Pointy Claws",
+  "decks": 0
+ },
+ "931": {
+  "16": 1.0,
+  "name": "Marnie's Scraggy :: Crunch",
+  "decks": 0
+ },
+ "933": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Marnie's Scrafty :: Wild Tackle",
+  "decks": 0
+ },
+ "934": {
+  "19": 1.0,
+  "name": "Marnie's Impidimp :: Filch",
+  "decks": 86454
+ },
+ "937": {
+  "0": 1.0,
+  "1": 0.3,
+  "70": 0.3333333333333333,
+  "name": "Marnie's Grimmsnarl ex :: Shadow Bullet",
+  "decks": 86454
+ },
+ "938": {
+  "3": 1.0,
+  "9": 0.4,
+  "49": 1.0,
+  "54": 0.6666666666666666,
+  "name": "Marnie's Morpeko :: Spiky Wheel",
+  "decks": 7281
+ },
+ "939": {
+  "13": 1.0,
+  "name": "Bulbasaur :: Bind Down",
+  "decks": 75
+ },
+ "941": {
+  "45": 1.0,
+  "name": "Mega Venusaur ex :: Jungle Dump",
+  "decks": 75
+ },
+ "942": {
+  "19": 1.0,
+  "name": "Exeggcute :: Jam-Packed",
+  "decks": 0
+ },
+ "943": {
+  "47": 1.0,
+  "name": "Exeggutor :: Guard Press",
+  "decks": 0
+ },
+ "944": {
+  "3": 1.0,
+  "9": 0.3,
+  "49": 1.0,
+  "54": 0.16666666666666666,
+  "name": "Exeggutor :: Stomping Wood",
+  "decks": 0
+ },
+ "945": {
+  "19": 1.0,
+  "name": "Celebi :: Traverse Time",
+  "decks": 313
+ },
+ "947": {
+  "45": 1.0,
+  "name": "Seedot :: Nap",
+  "decks": 0
+ },
+ "951": {
+  "28": 1.0,
+  "56": 0.25,
+  "85": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Shiftry :: Reversing Gust",
+  "decks": 0
+ },
+ "952": {
+  "12": 1.0,
+  "name": "Shiftry :: Perplex",
+  "decks": 0
+ },
+ "955": {
+  "102": 1.0,
+  "69": 1.0,
+  "name": "Ninetales :: Supernatural Shapeshifter",
+  "decks": 0
+ },
+ "957": {
+  "19": 1.0,
+  "name": "Numel :: Call for Family",
+  "decks": 0
+ },
+ "959": {
+  "9": 1.6,
+  "40": 1.0,
+  "115": 1.0,
+  "name": "Mega Camerupt ex :: Roasting Heat",
+  "decks": 0
+ },
+ "960": {
+  "16": 1.0,
+  "name": "Mega Camerupt ex :: Volcanic Meteor",
+  "decks": 0
+ },
+ "961": {
+  "12": 1.0,
+  "name": "Volcanion :: Singe",
+  "decks": 0
+ },
+ "962": {
+  "43": 1.0,
+  "name": "Volcanion :: Backfire",
+  "decks": 0
+ },
+ "963": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Scorbunny :: Wild Kick",
+  "decks": 0
+ },
+ "964": {
+  "2": 1.0,
+  "48": 0.13333333333333333,
+  "70": 0.3333333333333333,
+  "name": "Raboot :: Jumping Kick",
+  "decks": 0
+ },
+ "965": {
+  "19": 1.0,
+  "name": "Cinderace :: Turbo Flare",
+  "decks": 8929
+ },
+ "967": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Corphish :: Take Down",
+  "decks": 0
+ },
+ "971": {
+  "87": 1.0,
+  "name": "Sandslash :: Sand Attack",
+  "decks": 0
+ },
+ "973": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Onix :: Bind",
+  "decks": 0
+ },
+ "975": {
+  "8": 1.0,
+  "9": 0.3,
+  "56": 0.25,
+  "name": "Tyrogue :: Pow-Pow Punching",
+  "decks": 0
+ },
+ "978": {
+  "15": 1.0,
+  "55": 0.23333333333333334,
+  "name": "Hariyama :: Wild Press",
+  "decks": 1463
+ },
+ "980": {
+  "11": 1.0,
+  "23": 1.0,
+  "name": "Solrock :: Cosmic Beam",
+  "decks": 8524
+ },
+ "981": {
+  "17": 1.0,
+  "name": "Riolu :: Accelerating Stab",
+  "decks": 4412
+ },
+ "982": {
+  "26": 1.0,
+  "57": 1.0,
+  "name": "Mega Lucario ex :: Aura Jab",
+  "decks": 4471
+ },
+ "983": {
+  "17": 1.0,
+  "name": "Mega Lucario ex :: Mega Brave",
+  "decks": 4471
+ },
+ "985": {
+  "15": 1.0,
+  "55": 0.06666666666666667,
+  "name": "Toxicroak :: Reckless Charge",
+  "decks": 0
+ },
+ "986": {
+  "24": 1.0,
+  "name": "Marshadow :: Shadowy Side Kick",
+  "decks": 0
+ },
+ "987": {
+  "0": 1.0,
+  "1": 0.2,
+  "70": 0.3333333333333333,
+  "name": "Stonjourner :: Stony Kick",
+  "decks": 0
+ },
+ "988": {
+  "17": 1.0,
+  "name": "Stonjourner :: Boundless Power",
+  "decks": 0
+ },
+ "990": {
+  "11": 1.0,
+  "name": "Naclstack :: Rock Hurl",
+  "decks": 0
+ },
+ "993": {
+  "35": 1.0,
+  "name": "Crawdaunt :: Cutting Riposte",
+  "decks": 0
+ },
+ "994": {
+  "84": 1.0,
+  "name": "Mega Absol ex :: Terminal Period",
+  "decks": 0
+ },
+ "995": {
+  "79": 1.0,
+  "name": "Mega Absol ex :: Claw of Darkness",
+  "decks": 0
+ },
+ "996": {
+  "41": 1.0,
+  "name": "Spiritomb :: Mountain Breaker",
+  "decks": 0
+ },
+ "997": {
+  "13": 1.0,
+  "name": "Yveltal :: Clutch",
+  "decks": 9072
+ },
+ "1000": {
+  "19": 1.0,
+  "name": "Thievul :: Greedy Hunt",
+  "decks": 0
+ },
+ "1002": {
+  "12": 1.0,
+  "name": "Shroodle :: Poison Jab",
+  "decks": 0
+ },
+ "1003": {
+  "28": 1.0,
+  "56": 0.25,
+  "12": 1.0,
+  "name": "Grafaiai :: Miraculous Paint",
+  "decks": 0
+ },
+ "1004": {
+  "9": 2.0,
+  "40": 1.0,
+  "122": 1.0,
+  "name": "Steelix :: Welcoming Tail",
+  "decks": 0
+ },
+ "1006": {
+  "9": 0.8,
+  "37": 1.0,
+  "48": 0.26666666666666666,
+  "name": "Mega Mawile ex :: Gobble Down",
+  "decks": 0
+ },
+ "1007": {
+  "34": 1.0,
+  "name": "Mega Mawile ex :: Huge Bite",
+  "decks": 0
+ },
+ "1009": {
+  "71": 1.0,
+  "90": 1.0,
+  "name": "Dialga :: Chrono Burst",
+  "decks": 0
+ },
+ "1012": {
+  "3": 1.0,
+  "51": 1.0,
+  "name": "Tinkaton :: Windup Swing",
+  "decks": 0
+ },
+ "1013": {
+  "8": 1.0,
+  "19": 1.0,
+  "56": 0.25,
+  "name": "Gholdengo :: All-You-Can-Grab",
+  "decks": 0
+ },
+ "1015": {
+  "81": 1.0,
+  "name": "Spearow :: Pluck",
+  "decks": 0
+ },
+ "1016": {
+  "8": 1.0,
+  "9": 0.3,
+  "56": 1.25,
+  "48": 0.1,
+  "name": "Fearow :: Repeating Drill",
+  "decks": 0
+ },
+ "1017": {
+  "45": 1.0,
+  "56": 0.5,
+  "28": 1.0,
+  "name": "Miltank :: Bellyful of Milk",
+  "decks": 0
+ },
+ "1019": {
+  "19": 1.0,
+  "name": "Yungoos :: Collect",
+  "decks": 0
+ },
+ "1022": {
+  "12": 1.0,
+  "name": "Tangela :: Poison Powder",
+  "decks": 0
+ },
+ "1024": {
+  "45": 1.0,
+  "name": "Tangrowth :: Absorb",
+  "decks": 0
+ },
+ "1025": {
+  "9": 1.4,
+  "40": 1.0,
+  "29": 1.0,
+  "name": "Tangrowth :: Pumped-Up Whip",
+  "decks": 0
+ },
+ "1027": {
+  "44": 1.0,
+  "name": "Bayleef :: Push Down",
+  "decks": 149
+ },
+ "1031": {
+  "18": 1.0,
+  "name": "Ninjask :: U-turn",
+  "decks": 0
+ },
+ "1032": {
+  "9": 0.5,
+  "40": 1.0,
+  "33": 1.0,
+  "name": "Dhelmise :: Earthen Power",
+  "decks": 0
+ },
+ "1034": {
+  "12": 1.0,
+  "name": "Pyroar :: Searing Flame",
+  "decks": 0
+ },
+ "1037": {
+  "8": 1.0,
+  "16": 1.0,
+  "56": 0.5,
+  "51": 1.0,
+  "name": "Centiskorch :: Coiling Crush",
+  "decks": 0
+ },
+ "1039": {
+  "103": 1.0,
+  "62": 1.0,
+  "name": "Chi-Yu :: Scorching Earth",
+  "decks": 0
+ },
+ "1040": {
+  "19": 1.0,
+  "name": "Mantine :: Call for Family",
+  "decks": 0
+ },
+ "1042": {
+  "9": 0.2,
+  "38": 1.0,
+  "48": 0.06666666666666667,
+  "71": 1.0,
+  "name": "Kyogre :: Riptide",
+  "decks": 0
+ },
+ "1043": {
+  "16": 1.0,
+  "name": "Kyogre :: Swirling Waves",
+  "decks": 0
+ },
+ "1046": {
+  "9": 1.0,
+  "48": 0.3333333333333333,
+  "69": 1.0,
+  "name": "Mega Abomasnow ex :: Hammer-lanche",
+  "decks": 0
+ },
+ "1047": {
+  "47": 1.0,
+  "name": "Mega Abomasnow ex :: Frost Barrier",
+  "decks": 0
+ },
+ "1049": {
+  "16": 1.0,
+  "name": "Clawitzer :: Aqua Launcher",
+  "decks": 0
+ },
+ "1050": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Sobble :: Surprise Attack",
+  "decks": 0
+ },
+ "1051": {
+  "8": 1.0,
+  "9": 0.3,
+  "56": 0.5,
+  "48": 0.1,
+  "name": "Drizzile :: Double Stab",
+  "decks": 0
+ },
+ "1052": {
+  "104": 1.0,
+  "84": 1.0,
+  "name": "Inteleon :: Bring Down",
+  "decks": 0
+ },
+ "1053": {
+  "16": 1.0,
+  "name": "Inteleon :: Water Shot",
+  "decks": 0
+ },
+ "1054": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Snom :: Hide",
+  "decks": 0
+ },
+ "1055": {
+  "12": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Frosmoth :: Chilling Wings",
+  "decks": 0
+ },
+ "1056": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Eiscue :: Freezing Headbutt",
+  "decks": 0
+ },
+ "1059": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Magneton :: Thunder Shock",
+  "decks": 0
+ },
+ "1060": {
+  "9": 1.2,
+  "40": 1.0,
+  "130": 1.0,
+  "name": "Magnezone :: Upper Spark",
+  "decks": 0
+ },
+ "1061": {
+  "17": 1.0,
+  "name": "Magnezone :: Flashing Bolt",
+  "decks": 0
+ },
+ "1062": {
+  "9": 0.9,
+  "40": 1.0,
+  "120": 1.0,
+  "name": "Raikou :: Electro Fall",
+  "decks": 0
+ },
+ "1063": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Electrike :: Thunder Jolt",
+  "decks": 0
+ },
+ "1064": {
+  "24": 1.0,
+  "name": "Mega Manectric ex :: Flash Ray",
+  "decks": 0
+ },
+ "1065": {
+  "16": 1.0,
+  "90": 1.0,
+  "name": "Mega Manectric ex :: Riotous Blasting",
+  "decks": 0
+ },
+ "1066": {
+  "20": 1.0,
+  "39": 0.8,
+  "113": 1.0,
+  "name": "Pachirisu :: Electrified Incisors",
+  "decks": 0
+ },
+ "1067": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.5,
+  "48": 0.03333333333333333,
+  "name": "Helioptile :: Double Scratch",
+  "decks": 0
+ },
+ "1068": {
+  "12": 1.0,
+  "name": "Heliolisk :: Dazzle Blast",
+  "decks": 0
+ },
+ "1070": {
+  "18": 1.0,
+  "name": "Abra :: Teleportation Attack",
+  "decks": 74533
+ },
+ "1072": {
+  "5": 1.0,
+  "20": 1.0,
+  "39": 0.2,
+  "name": "Alakazam :: Powerful Hand",
+  "decks": 74547
+ },
+ "1073": {
+  "3": 1.0,
+  "9": 0.3,
+  "51": 1.0,
+  "name": "Jynx :: Psychic",
+  "decks": 0
+ },
+ "1074": {
+  "19": 1.0,
+  "name": "Ralts :: Collect",
+  "decks": 68
+ },
+ "1076": {
+  "19": 1.0,
+  "name": "Kirlia :: Call Sign",
+  "decks": 68
+ },
+ "1078": {
+  "6": 1.0,
+  "19": 1.0,
+  "50": 1.0,
+  "name": "Mega Gardevoir ex :: Overflowing Wishes",
+  "decks": 68
+ },
+ "1079": {
+  "3": 1.0,
+  "9": 0.5,
+  "50": 1.0,
+  "54": 0.5,
+  "48": 0.16666666666666666,
+  "name": "Mega Gardevoir ex :: Mega Symphonia",
+  "decks": 68
+ },
+ "1080": {
+  "4": 1.0,
+  "9": 0.2,
+  "51": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Shedinja :: Damage Beat",
+  "decks": 0
+ },
+ "1081": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.75,
+  "48": 0.03333333333333333,
+  "name": "Spoink :: Triple Spin",
+  "decks": 0
+ },
+ "1083": {
+  "19": 1.0,
+  "name": "Xerneas :: Geo Gate",
+  "decks": 0
+ },
+ "1084": {
+  "17": 1.0,
+  "name": "Xerneas :: Bright Horns",
+  "decks": 0
+ },
+ "1086": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Greavard :: Take Down",
+  "decks": 0
+ },
+ "1087": {
+  "8": 1.0,
+  "42": 1.0,
+  "56": 0.25,
+  "51": 1.0,
+  "name": "Houndstone :: Horrifying Bite",
+  "decks": 0
+ },
+ "1089": {
+  "18": 1.0,
+  "name": "Mega Latias ex :: Strafe",
+  "decks": 0
+ },
+ "1090": {
+  "16": 1.0,
+  "name": "Mega Latias ex :: Illusory Impulse",
+  "decks": 0
+ },
+ "1092": {
+  "8": 1.0,
+  "9": 0.5,
+  "56": 0.25,
+  "name": "Mega Kangaskhan ex :: Rapid-Fire Combo",
+  "decks": 33922
+ },
+ "1093": {
+  "19": 1.0,
+  "name": "Delibird :: Quick Gift",
+  "decks": 0
+ },
+ "1095": {
+  "65": 0.2,
+  "name": "Buneary :: Charm",
+  "decks": 0
+ },
+ "1097": {
+  "0": 1.0,
+  "1": 0.5,
+  "48": 0.16666666666666666,
+  "70": 0.3333333333333333,
+  "name": "Lopunny :: Dashing Kick",
+  "decks": 0
+ },
+ "1102": {
+  "9": 1.0,
+  "40": 1.0,
+  "56": 0.5,
+  "28": 1.0,
+  "name": "Bewear :: Hyper Lariat",
+  "decks": 0
+ },
+ "1105": {
+  "9": 0.9,
+  "34": 1.0,
+  "name": "Granbull :: Finishing Blow",
+  "decks": 0
+ },
+ "1106": {
+  "19": 1.0,
+  "name": "Cresselia :: Swelling Light",
+  "decks": 0
+ },
+ "1108": {
+  "45": 1.0,
+  "name": "Meloetta :: Soothing Melody",
+  "decks": 0
+ },
+ "1110": {
+  "7": 1.0,
+  "9": 1.2,
+  "48": 0.4,
+  "name": "Mega Diancie ex :: Garland Ray",
+  "decks": 0
+ },
+ "1111": {
+  "19": 1.0,
+  "name": "Mimikyu :: Call for Family",
+  "decks": 0
+ },
+ "1113": {
+  "45": 1.0,
+  "name": "Milcery :: Draining Kiss",
+  "decks": 0
+ },
+ "1114": {
+  "6": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Alcremie :: Sweet Circle",
+  "decks": 0
+ },
+ "1117": {
+  "58": 1.0,
+  "name": "Mega Gengar ex :: Void Gale",
+  "decks": 1
+ },
+ "1118": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Murkrow :: Ambush",
+  "decks": 0
+ },
+ "1120": {
+  "2": 1.0,
+  "16": 1.0,
+  "48": 0.4,
+  "70": 0.3333333333333333,
+  "name": "Honchkrow :: Sniping Feathers",
+  "decks": 0
+ },
+ "1121": {
+  "9": 0.7,
+  "40": 1.0,
+  "119": 1.0,
+  "name": "Sableye :: Cocky Claw",
+  "decks": 0
+ },
+ "1122": {
+  "19": 1.0,
+  "name": "Absol :: Allure",
+  "decks": 0
+ },
+ "1124": {
+  "62": 1.0,
+  "name": "Eternatus :: Shatter",
+  "decks": 0
+ },
+ "1125": {
+  "17": 1.0,
+  "56": 0.25,
+  "name": "Eternatus :: Power Rush",
+  "decks": 0
+ },
+ "1127": {
+  "60": 1.0,
+  "name": "Gloom :: Disperse Drool",
+  "decks": 0
+ },
+ "1128": {
+  "12": 1.0,
+  "name": "Vileplume :: Pollen Bomb",
+  "decks": 0
+ },
+ "1129": {
+  "9": 1.2,
+  "40": 1.0,
+  "131": 1.0,
+  "name": "Vileplume :: Lively Flower",
+  "decks": 0
+ },
+ "1130": {
+  "105": 1.0,
+  "name": "Mega Heracross ex :: Juggernaut Horn",
+  "decks": 0
+ },
+ "1131": {
+  "41": 1.0,
+  "name": "Mega Heracross ex :: Mountain Ramming",
+  "decks": 0
+ },
+ "1133": {
+  "45": 1.0,
+  "name": "Lombre :: Mega Drain",
+  "decks": 0
+ },
+ "1135": {
+  "2": 1.0,
+  "3": 1.0,
+  "49": 1.0,
+  "54": 0.16666666666666666,
+  "48": 0.06666666666666667,
+  "70": 0.3333333333333333,
+  "name": "Genesect :: Bug’s Cannon",
+  "decks": 0
+ },
+ "1137": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.75,
+  "48": 0.03333333333333333,
+  "name": "Nymble :: Flail Around",
+  "decks": 0
+ },
+ "1139": {
+  "80": 1.0,
+  "name": "Lokix :: Jumping Shot",
+  "decks": 0
+ },
+ "1142": {
+  "7": 1.0,
+  "9": 0.9,
+  "48": 0.3,
+  "name": "Mega Charizard X ex :: Inferno X",
+  "decks": 0
+ },
+ "1143": {
+  "9": 0.9,
+  "31": 1.0,
+  "name": "Moltres :: Fighting Wings",
+  "decks": 1638
+ },
+ "1144": {
+  "3": 1.0,
+  "9": 0.2,
+  "49": 1.0,
+  "54": 0.25,
+  "name": "Darumaka :: Blaze Ball",
+  "decks": 0
+ },
+ "1145": {
+  "3": 1.0,
+  "9": 0.4,
+  "49": 1.0,
+  "54": 0.25,
+  "name": "Darmanitan :: Blaze Ball",
+  "decks": 0
+ },
+ "1147": {
+  "15": 1.0,
+  "55": 0.2,
+  "name": "Reshiram :: Burning Flare",
+  "decks": 0
+ },
+ "1149": {
+  "19": 1.0,
+  "name": "Charcadet :: Gather Strength",
+  "decks": 0
+ },
+ "1151": {
+  "23": 1.0,
+  "75": 1.0,
+  "name": "Ceruledge :: Infernal Slash",
+  "decks": 0
+ },
+ "1152": {
+  "45": 1.0,
+  "name": "Seel :: Bubble Drain",
+  "decks": 0
+ },
+ "1153": {
+  "8": 1.0,
+  "9": 0.7,
+  "56": 0.5,
+  "48": 0.23333333333333334,
+  "name": "Dewgong :: Slam",
+  "decks": 0
+ },
+ "1156": {
+  "9": 0.3,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Piloswine :: Rising Lunge",
+  "decks": 0
+ },
+ "1158": {
+  "9": 1.2,
+  "33": 1.0,
+  "62": 1.0,
+  "name": "Mamoswine :: Wreck",
+  "decks": 0
+ },
+ "1159": {
+  "16": 1.0,
+  "name": "Mamoswine :: Blizzard Edge",
+  "decks": 0
+ },
+ "1160": {
+  "9": 0.9,
+  "40": 1.0,
+  "120": 1.0,
+  "name": "Suicune :: Crystal Fall",
+  "decks": 0
+ },
+ "1161": {
+  "19": 1.0,
+  "name": "Piplup :: Call for Support",
+  "decks": 0
+ },
+ "1164": {
+  "0": 1.0,
+  "1": 0.7,
+  "48": 0.23333333333333334,
+  "70": 0.3333333333333333,
+  "name": "Prinplup :: Targeted Dive",
+  "decks": 0
+ },
+ "1165": {
+  "16": 1.0,
+  "name": "Rotom ex :: Thunderbolt",
+  "decks": 0
+ },
+ "1166": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Yamper :: Play Rough",
+  "decks": 0
+ },
+ "1167": {
+  "9": 0.7,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Boltund :: Electric Run",
+  "decks": 0
+ },
+ "1168": {
+  "65": 0.3,
+  "name": "Pawmi :: Growl",
+  "decks": 0
+ },
+ "1171": {
+  "15": 1.0,
+  "name": "Pawmot :: Voltaic Fist",
+  "decks": 0
+ },
+ "1173": {
+  "19": 1.0,
+  "name": "Mismagius ex :: Hexa-Magic",
+  "decks": 0
+ },
+ "1174": {
+  "19": 1.0,
+  "name": "Cottonee :: Collect",
+  "decks": 0
+ },
+ "1175": {
+  "45": 1.0,
+  "name": "Whimsicott :: Healing Fluff",
+  "decks": 0
+ },
+ "1176": {
+  "18": 1.0,
+  "name": "Whimsicott :: U-turn",
+  "decks": 0
+ },
+ "1177": {
+  "9": 0.9,
+  "40": 1.0,
+  "122": 0.5,
+  "name": "Zacian :: Limit Break",
+  "decks": 0
+ },
+ "1178": {
+  "20": 1.0,
+  "39": 0.1,
+  "name": "Bramblin :: Sneaky Placement",
+  "decks": 1079
+ },
+ "1180": {
+  "9": 0.4,
+  "48": 0.13333333333333333,
+  "name": "Paldean Tauros :: Raging Charge",
+  "decks": 0
+ },
+ "1181": {
+  "15": 1.0,
+  "55": 0.06666666666666667,
+  "name": "Paldean Tauros :: Double-Edge",
+  "decks": 0
+ },
+ "1182": {
+  "12": 1.0,
+  "name": "Gligar :: Poison Jab",
+  "decks": 0
+ },
+ "1183": {
+  "12": 1.0,
+  "13": 1.0,
+  "name": "Gliscor :: Poison Ring",
+  "decks": 0
+ },
+ "1184": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.5,
+  "48": 0.03333333333333333,
+  "name": "Trapinch :: Double Headbutt",
+  "decks": 0
+ },
+ "1189": {
+  "9": 1.7,
+  "40": 1.0,
+  "53": 1.0,
+  "128": 0.16666666666666666,
+  "name": "Weavile :: Retaliatory Claw",
+  "decks": 0
+ },
+ "1191": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Carvanha :: Reckless Charge",
+  "decks": 17
+ },
+ "1192": {
+  "19": 1.0,
+  "name": "Mega Sharpedo ex :: Greedy Fang",
+  "decks": 17
+ },
+ "1193": {
+  "9": 1.5,
+  "35": 1.0,
+  "name": "Mega Sharpedo ex :: Hungry Jaws",
+  "decks": 17
+ },
+ "1199": {
+  "9": 1.6,
+  "32": 1.0,
+  "name": "Krookodile :: Vengeful Fang",
+  "decks": 0
+ },
+ "1201": {
+  "19": 1.0,
+  "name": "Toxel :: Call for Family",
+  "decks": 17
+ },
+ "1204": {
+  "47": 1.0,
+  "name": "Empoleon ex :: Iron Feathers",
+  "decks": 0
+ },
+ "1205": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Bronzor :: Iron Defense",
+  "decks": 0
+ },
+ "1207": {
+  "19": 1.0,
+  "name": "Bronzong :: Triple Draw",
+  "decks": 0
+ },
+ "1208": {
+  "9": 0.4,
+  "48": 0.13333333333333333,
+  "name": "Bronzong :: Tool Drop",
+  "decks": 0
+ },
+ "1209": {
+  "19": 1.0,
+  "name": "Togedemaru :: Find a Friend",
+  "decks": 0
+ },
+ "1211": {
+  "16": 1.0,
+  "name": "Duraludon :: Hyper Beam",
+  "decks": 0
+ },
+ "1212": {
+  "24": 1.0,
+  "name": "Archaludon :: Coated Attack",
+  "decks": 433
+ },
+ "1213": {
+  "8": 1.0,
+  "9": 0.2,
+  "56": 0.25,
+  "48": 0.06666666666666667,
+  "name": "Jigglypuff :: Ball Roll",
+  "decks": 0
+ },
+ "1214": {
+  "6": 1.0,
+  "9": 0.4,
+  "50": 1.0,
+  "48": 0.13333333333333333,
+  "name": "Wigglytuff :: Round",
+  "decks": 0
+ },
+ "1216": {
+  "42": 1.0,
+  "name": "Aipom :: Astonish",
+  "decks": 0
+ },
+ "1218": {
+  "16": 1.0,
+  "48": 0.2,
+  "name": "Ambipom :: Dual Tail",
+  "decks": 0
+ },
+ "1219": {
+  "26": 1.0,
+  "56": 0.75,
+  "57": 1.0,
+  "name": "Smeargle :: Energizing Sketch",
+  "decks": 0
+ },
+ "1221": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Zigzagoon :: Surprise Attack",
+  "decks": 0
+ },
+ "1223": {
+  "18": 1.0,
+  "name": "Buneary :: Run Around",
+  "decks": 3182
+ },
+ "1225": {
+  "9": 1.7,
+  "30": 1.0,
+  "name": "Mega Lopunny ex :: Gale Thrust",
+  "decks": 3182
+ },
+ "1226": {
+  "10": 1.0,
+  "name": "Mega Lopunny ex :: Spiky Hopper",
+  "decks": 3182
+ },
+ "1229": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Beautifly :: Stun Spore",
+  "decks": 0
+ },
+ "1230": {
+  "9": 0.8,
+  "48": 0.26666666666666666,
+  "79": 1.0,
+  "name": "Beautifly :: Energy Straw",
+  "decks": 0
+ },
+ "1231": {
+  "18": 1.0,
+  "name": "Cascoon :: Trading Places",
+  "decks": 0
+ },
+ "1232": {
+  "12": 1.0,
+  "name": "Dustox :: Twilight Poison",
+  "decks": 0
+ },
+ "1233": {
+  "9": 0.9,
+  "40": 1.0,
+  "120": 1.0,
+  "name": "Entei :: Flare Fall",
+  "decks": 0
+ },
+ "1235": {
+  "23": 1.0,
+  "name": "Camerupt :: Roasting Burn",
+  "decks": 0
+ },
+ "1236": {
+  "16": 1.0,
+  "name": "Camerupt :: Power Stomp",
+  "decks": 0
+ },
+ "1238": {
+  "3": 1.0,
+  "9": 0.2,
+  "49": 1.0,
+  "54": 0.3333333333333333,
+  "name": "Golduck :: Hydro Pump",
+  "decks": 0
+ },
+ "1240": {
+  "9": 0.5,
+  "36": 1.0,
+  "51": 1.0,
+  "48": 0.16666666666666666,
+  "name": "Mega Froslass ex :: Resentful Refrain",
+  "decks": 2646
+ },
+ "1241": {
+  "12": 1.0,
+  "name": "Mega Froslass ex :: Absolute Snow",
+  "decks": 2646
+ },
+ "1242": {
+  "19": 1.0,
+  "name": "N's Vanillite :: Call for Family",
+  "decks": 0
+ },
+ "1245": {
+  "25": 1.0,
+  "name": "N's Vanillish :: Sheer Cold",
+  "decks": 0
+ },
+ "1246": {
+  "106": 1.0,
+  "name": "N's Vanilluxe :: Snow Coating",
+  "decks": 0
+ },
+ "1247": {
+  "60": 1.0,
+  "name": "N's Vanilluxe :: Blizzard",
+  "decks": 0
+ },
+ "1249": {
+  "58": 1.0,
+  "name": "Frosmoth :: Cold Cyclone",
+  "decks": 0
+ },
+ "1250": {
+  "0": 1.0,
+  "1": 0.2,
+  "70": 0.3333333333333333,
+  "name": "Glastrier :: Ice Shot",
+  "decks": 0
+ },
+ "1251": {
+  "17": 1.0,
+  "name": "Glastrier :: Frosty Typhoon",
+  "decks": 0
+ },
+ "1252": {
+  "48": 0.2,
+  "name": "Mega Eelektross ex :: Split Bomb",
+  "decks": 0
+ },
+ "1253": {
+  "16": 1.0,
+  "name": "Mega Eelektross ex :: Disaster Shock",
+  "decks": 0
+ },
+ "1254": {
+  "13": 1.0,
+  "66": 1.0,
+  "name": "Stunfisk :: Pouncing Trap",
+  "decks": 120
+ },
+ "1256": {
+  "3": 1.0,
+  "8": 1.0,
+  "9": 0.7,
+  "56": 0.25,
+  "49": 1.0,
+  "48": 0.23333333333333334,
+  "name": "Heliolisk :: Powerful Bolt",
+  "decks": 0
+ },
+ "1257": {
+  "19": 1.0,
+  "name": "Tapu Koko :: Fast Flight",
+  "decks": 0
+ },
+ "1258": {
+  "16": 1.0,
+  "name": "Tapu Koko :: Thunder Blast",
+  "decks": 0
+ },
+ "1259": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Team Rocket's Exeggcute :: Focused Wish",
+  "decks": 0
+ },
+ "1260": {
+  "56": 0.75,
+  "84": 1.0,
+  "name": "Team Rocket's Exeggutor :: Tri Kinesis",
+  "decks": 0
+ },
+ "1261": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Team Rocket's Exeggutor :: Double-Edge",
+  "decks": 0
+ },
+ "1262": {
+  "19": 1.0,
+  "name": "Misdreavus :: Ascension",
+  "decks": 0
+ },
+ "1263": {
+  "20": 1.0,
+  "39": 0.6,
+  "115": 1.0,
+  "name": "Mismagius :: Assassin’s Magic",
+  "decks": 0
+ },
+ "1264": {
+  "19": 1.0,
+  "name": "Rotom :: Roto Call",
+  "decks": 0
+ },
+ "1265": {
+  "9": 0.3,
+  "48": 0.1,
+  "name": "Rotom :: Gadget Show",
+  "decks": 0
+ },
+ "1266": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Hop's Phantump :: Splashing Dodge",
+  "decks": 765
+ },
+ "1267": {
+  "9": 1.0,
+  "32": 1.0,
+  "53": 1.0,
+  "name": "Hop's Trevenant :: Horrifying Revenge",
+  "decks": 765
+ },
+ "1268": {
+  "13": 1.0,
+  "name": "Hop's Trevenant :: Corner",
+  "decks": 765
+ },
+ "1270": {
+  "16": 1.0,
+  "20": 1.0,
+  "39": 1.2,
+  "name": "Spectrier :: Phantasmal Barrage",
+  "decks": 55
+ },
+ "1271": {
+  "8": 1.0,
+  "41": 1.0,
+  "56": 0.25,
+  "51": 1.0,
+  "name": "Team Rocket's Diglett :: Relentless Burrowing",
+  "decks": 0
+ },
+ "1273": {
+  "19": 1.0,
+  "name": "Meditite :: Collect",
+  "decks": 0
+ },
+ "1275": {
+  "23": 1.0,
+  "name": "Medicham :: Seventh Kick",
+  "decks": 0
+ },
+ "1276": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Pancham :: Reckless Charge",
+  "decks": 0
+ },
+ "1277": {
+  "9": 1.4,
+  "33": 1.0,
+  "62": 1.0,
+  "name": "Mega Hawlucha ex :: Somersault Dive",
+  "decks": 0
+ },
+ "1279": {
+  "47": 1.0,
+  "name": "Carkol :: Guard Press",
+  "decks": 0
+ },
+ "1281": {
+  "2": 1.0,
+  "23": 1.0,
+  "38": 1.0,
+  "51": 1.0,
+  "48": 0.4666666666666667,
+  "70": 0.3333333333333333,
+  "name": "Coalossal :: Tar Cannon",
+  "decks": 0
+ },
+ "1282": {
+  "16": 1.0,
+  "name": "Coalossal :: Bulky Bump",
+  "decks": 0
+ },
+ "1284": {
+  "9": 0.6,
+  "37": 1.0,
+  "name": "Okidogi :: Settle the Score",
+  "decks": 0
+ },
+ "1285": {
+  "7": 1.0,
+  "9": 0.6,
+  "48": 0.2,
+  "name": "Team Rocket's Honchkrow :: Rocket Feathers",
+  "decks": 43
+ },
+ "1290": {
+  "4": 1.0,
+  "9": 0.7,
+  "51": 1.0,
+  "48": 0.23333333333333334,
+  "name": "Galarian Obstagoon :: Scarring Shout",
+  "decks": 0
+ },
+ "1291": {
+  "16": 1.0,
+  "name": "Galarian Obstagoon :: Punk Smash",
+  "decks": 0
+ },
+ "1292": {
+  "42": 1.0,
+  "name": "Scraggy :: Knock Off",
+  "decks": 0
+ },
+ "1293": {
+  "41": 1.0,
+  "42": 1.0,
+  "name": "Mega Scrafty ex :: Outlaw Leg",
+  "decks": 0
+ },
+ "1295": {
+  "9": 1.2,
+  "40": 1.0,
+  "127": 1.0,
+  "name": "Pangoro :: Master’s Punch",
+  "decks": 0
+ },
+ "1296": {
+  "9": 0.5,
+  "53": 1.0,
+  "name": "Pecharunt :: Mochi Rush",
+  "decks": 0
+ },
+ "1297": {
+  "44": 1.0,
+  "name": "Pawniard :: Push Down",
+  "decks": 0
+ },
+ "1298": {
+  "19": 1.0,
+  "name": "Bisharp :: Rapid Draw",
+  "decks": 0
+ },
+ "1299": {
+  "15": 1.0,
+  "55": 0.16666666666666666,
+  "name": "Kingambit :: Double-Edged Slash",
+  "decks": 0
+ },
+ "1302": {
+  "16": 1.0,
+  "name": "Mega Dragonite ex :: Ryuno Glide",
+  "decks": 0
+ },
+ "1303": {
+  "9": 0.9,
+  "30": 1.0,
+  "name": "Rayquaza :: Breakthrough Assault",
+  "decks": 0
+ },
+ "1305": {
+  "10": 1.0,
+  "name": "N's Zekrom :: Shred",
+  "decks": 283
+ },
+ "1306": {
+  "17": 1.0,
+  "name": "N's Zekrom :: Rampaging Thunder",
+  "decks": 283
+ },
+ "1307": {
+  "19": 1.0,
+  "name": "Noibat :: Knickknack Carrying",
+  "decks": 0
+ },
+ "1309": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Noivern :: Agility",
+  "decks": 0
+ },
+ "1310": {
+  "9": 0.7,
+  "40": 1.0,
+  "124": 1.0,
+  "name": "Noivern :: Enhanced Blade",
+  "decks": 0
+ },
+ "1311": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Erika's Oddish :: Reckless Charge",
+  "decks": 0
+ },
+ "1312": {
+  "12": 1.0,
+  "name": "Erika's Gloom :: Poison Spray",
+  "decks": 0
+ },
+ "1313": {
+  "12": 1.0,
+  "name": "Erika's Vileplume ex :: Bloom Powder",
+  "decks": 0
+ },
+ "1316": {
+  "17": 1.0,
+  "name": "Erika's Weepinbell :: Leafy Cyclone",
+  "decks": 0
+ },
+ "1317": {
+  "6": 1.0,
+  "9": 0.4,
+  "50": 1.0,
+  "48": 0.13333333333333333,
+  "name": "Erika's Victreebel :: Flower Garden Rondo",
+  "decks": 0
+ },
+ "1319": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Erika's Tangela :: Bind",
+  "decks": 0
+ },
+ "1321": {
+  "17": 1.0,
+  "name": "Scyther :: Slashing Strike",
+  "decks": 0
+ },
+ "1322": {
+  "65": 0.2,
+  "name": "Chikorita :: Growl",
+  "decks": 70
+ },
+ "1325": {
+  "3": 1.0,
+  "9": 0.5,
+  "49": 1.0,
+  "54": 0.16666666666666666,
+  "name": "Mega Meganium ex :: Giant Bouquet",
+  "decks": 2
+ },
+ "1326": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Tapu Bulu :: Wood Hammer",
+  "decks": 76
+ },
+ "1327": {
+  "24": 1.0,
+  "name": "Dipplin :: Coated Attack",
+  "decks": 0
+ },
+ "1328": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.75,
+  "48": 0.03333333333333333,
+  "name": "Sprigatito :: Tons of Treading",
+  "decks": 0
+ },
+ "1329": {
+  "9": 0.3,
+  "28": 1.0,
+  "45": 1.0,
+  "56": 0.25,
+  "name": "Floragato :: Magical Leaf",
+  "decks": 0
+ },
+ "1330": {
+  "9": 0.9,
+  "31": 1.0,
+  "name": "Meowscarada :: Rising Bloom",
+  "decks": 0
+ },
+ "1334": {
+  "2": 1.0,
+  "16": 1.0,
+  "48": 0.9333333333333333,
+  "70": 0.3333333333333333,
+  "name": "Mega Charizard Y ex :: Explosion Y",
+  "decks": 0
+ },
+ "1335": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Magmar :: Searing Flame",
+  "decks": 0
+ },
+ "1337": {
+  "12": 1.0,
+  "name": "Pignite :: Super Singe",
+  "decks": 0
+ },
+ "1338": {
+  "15": 1.0,
+  "55": 0.2,
+  "name": "Mega Emboar ex :: Crimson Blast",
+  "decks": 0
+ },
+ "1341": {
+  "59": 1.0,
+  "name": "Centiskorch :: Billowing Heat Wave",
+  "decks": 0
+ },
+ "1343": {
+  "12": 1.0,
+  "name": "Fuecoco :: Heat Burn",
+  "decks": 0
+ },
+ "1344": {
+  "9": 0.5,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Crocalor :: Heat Breath",
+  "decks": 0
+ },
+ "1345": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Totodile :: Slight Intrusion",
+  "decks": 0
+ },
+ "1346": {
+  "16": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Croconaw :: Crunch",
+  "decks": 0
+ },
+ "1347": {
+  "9": 2.0,
+  "34": 1.0,
+  "name": "Mega Feraligatr ex :: Mortal Crunch",
+  "decks": 0
+ },
+ "1348": {
+  "4": 1.0,
+  "9": 0.2,
+  "51": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Glalie :: Damage Beat",
+  "decks": 0
+ },
+ "1349": {
+  "16": 1.0,
+  "name": "Glalie :: Crazy Headbutt",
+  "decks": 0
+ },
+ "1350": {
+  "12": 1.0,
+  "name": "Spheal :: Powder Snow",
+  "decks": 248
+ },
+ "1353": {
+  "67": 1.0,
+  "name": "Walrein :: Frigid Fangs",
+  "decks": 248
+ },
+ "1354": {
+  "15": 1.0,
+  "55": 0.16666666666666666,
+  "name": "Walrein :: Megaton Fall",
+  "decks": 248
+ },
+ "1355": {
+  "57": 1.0,
+  "name": "Regice ex :: Regi Charge",
+  "decks": 0
+ },
+ "1356": {
+  "12": 1.0,
+  "16": 1.0,
+  "name": "Regice ex :: Ice Prison",
+  "decks": 0
+ },
+ "1359": {
+  "2": 1.0,
+  "16": 1.0,
+  "48": 0.4,
+  "70": 0.3333333333333333,
+  "name": "Cramorant :: Spit Shot",
+  "decks": 0
+ },
+ "1360": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Quaxly :: Aerial Ace",
+  "decks": 0
+ },
+ "1363": {
+  "9": 0.5,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Raichu :: Quick Blow",
+  "decks": 0
+ },
+ "1364": {
+  "16": 1.0,
+  "name": "Raichu :: Strong Volt",
+  "decks": 0
+ },
+ "1366": {
+  "8": 1.0,
+  "9": 1.0,
+  "56": 0.25,
+  "name": "Voltorb ex :: Hundred-Hitting Ball",
+  "decks": 0
+ },
+ "1367": {
+  "4": 1.0,
+  "9": 0.1,
+  "51": 1.0,
+  "name": "Zapdos :: Follow-Up Bolt",
+  "decks": 0
+ },
+ "1369": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Zapdos :: Thunder Wave",
+  "decks": 0
+ },
+ "1370": {
+  "16": 1.0,
+  "name": "Zapdos :: Thunderbolt",
+  "decks": 0
+ },
+ "1371": {
+  "79": 1.0,
+  "name": "Luxray ex :: Piercing Gaze",
+  "decks": 0
+ },
+ "1372": {
+  "16": 1.0,
+  "name": "Luxray ex :: Volt Strike",
+  "decks": 0
+ },
+ "1373": {
+  "19": 1.0,
+  "name": "Helioptile :: Collect",
+  "decks": 0
+ },
+ "1375": {
+  "6": 1.0,
+  "9": 0.2,
+  "51": 1.0,
+  "name": "Zeraora :: Combat Thunder",
+  "decks": 0
+ },
+ "1377": {
+  "9": 1.2,
+  "31": 1.0,
+  "name": "Miraidon ex :: Hadron Spark",
+  "decks": 1476
+ },
+ "1378": {
+  "22": 1.0,
+  "53": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Clefable :: Metronome",
+  "decks": 0
+ },
+ "1381": {
+  "45": 1.0,
+  "name": "Togetic :: Draining Kiss",
+  "decks": 0
+ },
+ "1382": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Marill :: Hide",
+  "decks": 1
+ },
+ "1384": {
+  "3": 1.0,
+  "9": 0.4,
+  "49": 1.0,
+  "54": 0.5,
+  "name": "Azumarill ex :: Energized Balloon",
+  "decks": 0
+ },
+ "1386": {
+  "6": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Beheeyem :: Cosmic Beatdown",
+  "decks": 0
+ },
+ "1390": {
+  "19": 1.0,
+  "name": "Fidough :: Pleasant Aroma",
+  "decks": 0
+ },
+ "1392": {
+  "12": 1.0,
+  "name": "Dachsbun ex :: Wonder Shine",
+  "decks": 0
+ },
+ "1393": {
+  "107": 1.0,
+  "108": 1.0,
+  "name": "Scream Tail ex :: Scream",
+  "decks": 0
+ },
+ "1394": {
+  "16": 1.0,
+  "name": "Scream Tail ex :: Crunch",
+  "decks": 0
+ },
+ "1395": {
+  "3": 1.0,
+  "9": 0.3,
+  "49": 1.0,
+  "48": 0.1,
+  "name": "Fezandipiti :: Energy Feather",
+  "decks": 8
+ },
+ "1396": {
+  "23": 1.0,
+  "123": 1.0,
+  "name": "Iron Boulder :: Adjusted Horn",
+  "decks": 8
+ },
+ "1397": {
+  "19": 1.0,
+  "89": 1.0,
+  "name": "Hitmontop :: Spin and Draw",
+  "decks": 1
+ },
+ "1400": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Groudon :: Megaton Fall",
+  "decks": 0
+ },
+ "1402": {
+  "13": 1.0,
+  "name": "Stunfisk ex :: Big Bite",
+  "decks": 0
+ },
+ "1403": {
+  "9": 1.0,
+  "35": 1.0,
+  "name": "Stunfisk ex :: Flopping Trap",
+  "decks": 0
+ },
+ "1404": {
+  "9": 1.0,
+  "40": 1.0,
+  "122": 0.3333333333333333,
+  "name": "Carbink :: Counter Jewel",
+  "decks": 0
+ },
+ "1407": {
+  "6": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Passimian :: Coordinated Throwing",
+  "decks": 2305
+ },
+ "1408": {
+  "24": 1.0,
+  "119": 1.0,
+  "name": "Koraidon ex :: Tera",
+  "decks": 4
+ },
+ "1409": {
+  "9": 1.2,
+  "32": 1.0,
+  "name": "Koraidon ex :: Orichalcum Fang",
+  "decks": 4
+ },
+ "1410": {
+  "12": 1.0,
+  "name": "Venipede :: Spit Poison",
+  "decks": 0
+ },
+ "1412": {
+  "12": 1.0,
+  "13": 1.0,
+  "name": "Whirlipede :: Poison Ring",
+  "decks": 0
+ },
+ "1414": {
+  "88": 1.0,
+  "name": "Scolipede :: Dastardly Jab",
+  "decks": 0
+ },
+ "1417": {
+  "2": 1.0,
+  "48": 0.16666666666666666,
+  "70": 0.3333333333333333,
+  "name": "Mandibuzz ex :: Bone Shot",
+  "decks": 0
+ },
+ "1418": {
+  "42": 1.0,
+  "name": "Mandibuzz ex :: Vulture Claw",
+  "decks": 0
+ },
+ "1419": {
+  "19": 1.0,
+  "name": "Hoopa :: Filch",
+  "decks": 0
+ },
+ "1420": {
+  "17": 1.0,
+  "name": "Hoopa :: Knuckle Impact",
+  "decks": 0
+ },
+ "1421": {
+  "12": 1.0,
+  "name": "Brute Bonnet :: Poison Spray",
+  "decks": 0
+ },
+ "1422": {
+  "4": 1.0,
+  "9": 0.5,
+  "51": 1.0,
+  "name": "Brute Bonnet :: Relentless Punches",
+  "decks": 0
+ },
+ "1423": {
+  "19": 1.0,
+  "name": "Mawile :: Call for Family",
+  "decks": 0
+ },
+ "1425": {
+  "57": 1.0,
+  "name": "Registeel ex :: Regi Charge",
+  "decks": 0
+ },
+ "1426": {
+  "47": 1.0,
+  "name": "Registeel ex :: Protecting Steel",
+  "decks": 0
+ },
+ "1427": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Bronzor :: Shield Attack",
+  "decks": 0
+ },
+ "1428": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Togedemaru ex :: Stun Needle",
+  "decks": 0
+ },
+ "1429": {
+  "9": 0.8,
+  "40": 1.0,
+  "132": 1.0,
+  "name": "Togedemaru ex :: Spiky Rolling",
+  "decks": 0
+ },
+ "1433": {
+  "16": 1.0,
+  "name": "Duraludon :: Duralubeam",
+  "decks": 0
+ },
+ "1434": {
+  "13": 1.0,
+  "name": "Orthworm ex :: Rock Tomb",
+  "decks": 0
+ },
+ "1435": {
+  "69": 1.0,
+  "name": "Fraxure :: Dragon Pulse",
+  "decks": 0
+ },
+ "1436": {
+  "84": 1.0,
+  "name": "Haxorus :: Bring Down the Axe",
+  "decks": 0
+ },
+ "1437": {
+  "69": 1.0,
+  "name": "Haxorus :: Dragon Pulse",
+  "decks": 0
+ },
+ "1438": {
+  "9": 0.2,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Larry's Dunsparce :: Rising Lunge",
+  "decks": 0
+ },
+ "1439": {
+  "3": 1.0,
+  "8": 1.0,
+  "9": 0.8,
+  "56": 0.25,
+  "49": 1.0,
+  "48": 0.26666666666666666,
+  "name": "Larry's Dudunsparce ex :: Work Rush",
+  "decks": 0
+ },
+ "1440": {
+  "45": 1.0,
+  "114": 1.0,
+  "name": "Slakoth :: Take It Easy",
+  "decks": 0
+ },
+ "1444": {
+  "3": 1.0,
+  "9": 0.4,
+  "51": 1.0,
+  "48": 0.13333333333333333,
+  "name": "Delcatty :: Energy Crush",
+  "decks": 0
+ },
+ "1445": {
+  "19": 1.0,
+  "name": "Zangoose ex :: Spike Draw",
+  "decks": 0
+ },
+ "1446": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Zangoose ex :: Wild Scissors",
+  "decks": 0
+ },
+ "1447": {
+  "19": 1.0,
+  "name": "Larry's Starly :: Minor Errand-Running",
+  "decks": 0
+ },
+ "1451": {
+  "9": 1.0,
+  "40": 1.0,
+  "116": 1.0,
+  "name": "Larry's Staraptor :: Facade",
+  "decks": 0
+ },
+ "1452": {
+  "0": 1.0,
+  "1": 0.5,
+  "16": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Larry's Staraptor :: Feathery Strike",
+  "decks": 0
+ },
+ "1453": {
+  "8": 1.0,
+  "19": 1.0,
+  "56": 0.75,
+  "name": "Mega Audino ex :: Kaleidowaltz",
+  "decks": 0
+ },
+ "1454": {
+  "3": 1.0,
+  "9": 0.8,
+  "51": 1.0,
+  "name": "Mega Audino ex :: Ear Force",
+  "decks": 0
+ },
+ "1455": {
+  "9": 0.8,
+  "34": 1.0,
+  "name": "Larry's Rufflet :: Peck the Wound",
+  "decks": 0
+ },
+ "1456": {
+  "13": 1.0,
+  "name": "Larry's Braviary :: Clutch",
+  "decks": 0
+ },
+ "1457": {
+  "15": 1.0,
+  "55": 0.1,
+  "name": "Larry's Braviary :: Brave Bird",
+  "decks": 0
+ },
+ "1458": {
+  "12": 1.0,
+  "19": 1.0,
+  "name": "Larry's Komala :: Dozing Draw",
+  "decks": 0
+ },
+ "1460": {
+  "17": 1.0,
+  "name": "Drampa :: Dragon Strike",
+  "decks": 0
+ },
+ "1461": {
+  "13": 1.0,
+  "name": "Spinarak :: Gooey Thread",
+  "decks": 0
+ },
+ "1462": {
+  "12": 1.0,
+  "13": 1.0,
+  "name": "Ariados :: Poison Ring",
+  "decks": 0
+ },
+ "1463": {
+  "19": 1.0,
+  "name": "Shaymin :: Send Flowers",
+  "decks": 0
+ },
+ "1465": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Snivy :: Reckless Charge",
+  "decks": 0
+ },
+ "1467": {
+  "6": 1.0,
+  "9": 0.2,
+  "50": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Serperior :: Regal Command",
+  "decks": 0
+ },
+ "1468": {
+  "9": 1.5,
+  "38": 1.0,
+  "name": "Serperior :: Solar Coiling",
+  "decks": 0
+ },
+ "1470": {
+  "24": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Spewpa :: Hide",
+  "decks": 0
+ },
+ "1471": {
+  "9": 0.6,
+  "33": 1.0,
+  "name": "Vivillon :: Blow Through",
+  "decks": 0
+ },
+ "1472": {
+  "19": 1.0,
+  "name": "Rowlet :: Find a Friend",
+  "decks": 0
+ },
+ "1475": {
+  "2": 1.0,
+  "16": 1.0,
+  "48": 0.3,
+  "70": 0.3333333333333333,
+  "name": "Dartrix :: Feather Shot",
+  "decks": 0
+ },
+ "1476": {
+  "16": 1.0,
+  "name": "Decidueye ex :: Crushing Arrow",
+  "decks": 0
+ },
+ "1480": {
+  "19": 1.0,
+  "name": "Salazzle ex :: Nasty Plot",
+  "decks": 0
+ },
+ "1481": {
+  "12": 1.0,
+  "18": 1.0,
+  "name": "Salazzle ex :: Dire Nails",
+  "decks": 0
+ },
+ "1482": {
+  "9": 0.8,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Turtonator :: Heat Breath",
+  "decks": 0
+ },
+ "1487": {
+  "0": 1.0,
+  "1": 0.5,
+  "70": 0.3333333333333333,
+  "name": "Mega Starmie ex :: Jetting Blow",
+  "decks": 9945
+ },
+ "1488": {
+  "10": 1.0,
+  "11": 1.0,
+  "name": "Mega Starmie ex :: Nebula Beam",
+  "decks": 9945
+ },
+ "1489": {
+  "12": 1.0,
+  "name": "Amaura :: Icy Wind",
+  "decks": 0
+ },
+ "1490": {
+  "25": 1.0,
+  "name": "Aurorus :: Freezing Chill",
+  "decks": 0
+ },
+ "1492": {
+  "3": 1.0,
+  "8": 1.0,
+  "9": 0.9,
+  "56": 0.25,
+  "49": 1.0,
+  "54": 0.3333333333333333,
+  "48": 0.3,
+  "name": "Volcanion :: Powerful Steam",
+  "decks": 0
+ },
+ "1493": {
+  "8": 1.0,
+  "9": 0.1,
+  "56": 0.5,
+  "48": 0.03333333333333333,
+  "name": "Shinx :: Double Scratch",
+  "decks": 0
+ },
+ "1495": {
+  "9": 0.7,
+  "37": 1.0,
+  "48": 0.23333333333333334,
+  "name": "Luxray :: Incessant Onslaught",
+  "decks": 0
+ },
+ "1496": {
+  "16": 1.0,
+  "name": "Luxray :: Strong Volt",
+  "decks": 0
+ },
+ "1497": {
+  "110": 1.0,
+  "name": "Dedenne :: Tail Generator",
+  "decks": 0
+ },
+ "1498": {
+  "12": 1.0,
+  "28": 1.0,
+  "56": 0.25,
+  "name": "Dedenne :: Thunder Shock",
+  "decks": 0
+ },
+ "1499": {
+  "82": 1.0,
+  "name": "Clefairy :: Follow Me",
+  "decks": 0
+ },
+ "1501": {
+  "7": 1.0,
+  "9": 0.4,
+  "75": 1.0,
+  "name": "Mega Clefable ex :: Shooting Moons",
+  "decks": 0
+ },
+ "1502": {
+  "7": 1.0,
+  "9": 0.6,
+  "48": 0.2,
+  "75": 1.0,
+  "name": "Mawile :: Double Eater",
+  "decks": 0
+ },
+ "1503": {
+  "45": 1.0,
+  "name": "Espurr :: Nap",
+  "decks": 0
+ },
+ "1505": {
+  "12": 1.0,
+  "name": "Meowstic :: Perplex",
+  "decks": 0
+ },
+ "1506": {
+  "3": 1.0,
+  "9": 0.3,
+  "51": 1.0,
+  "name": "Meowstic :: Psychic",
+  "decks": 0
+ },
+ "1507": {
+  "45": 1.0,
+  "name": "Spritzee :: Sweet Scent",
+  "decks": 0
+ },
+ "1509": {
+  "45": 1.0,
+  "name": "Aromatisse :: Draining Kiss",
+  "decks": 0
+ },
+ "1512": {
+  "16": 1.0,
+  "name": "Probopass :: Obliterating Nose",
+  "decks": 0
+ },
+ "1513": {
+  "87": 1.0,
+  "name": "Hippopotas :: Sand Attack",
+  "decks": 0
+ },
+ "1515": {
+  "41": 1.0,
+  "72": 1.0,
+  "name": "Hippowdon :: Twister Spewing",
+  "decks": 0
+ },
+ "1517": {
+  "11": 1.0,
+  "name": "Landorus :: Rock Tumble",
+  "decks": 0
+ },
+ "1518": {
+  "43": 1.0,
+  "name": "Landorus :: Screw Knuckle",
+  "decks": 0
+ },
+ "1519": {
+  "19": 1.0,
+  "name": "Binacle :: Double Draw",
+  "decks": 4053
+ },
+ "1522": {
+  "4": 1.0,
+  "9": 0.2,
+  "49": 1.0,
+  "48": 0.06666666666666667,
+  "name": "Tyrunt :: Get Angry",
+  "decks": 0
+ },
+ "1523": {
+  "8": 1.0,
+  "41": 1.0,
+  "56": 0.25,
+  "51": 1.0,
+  "name": "Tyrantrum :: Wreak Havoc",
+  "decks": 0
+ },
+ "1524": {
+  "9": 0.6,
+  "40": 1.0,
+  "127": 1.0,
+  "name": "Hawlucha :: Vengeful Kick",
+  "decks": 0
+ },
+ "1525": {
+  "47": 1.0,
+  "name": "Mega Zygarde ex :: Gaia Wave",
+  "decks": 0
+ },
+ "1526": {
+  "28": 1.0,
+  "56": 0.25,
+  "48": 0.5,
+  "name": "Mega Zygarde ex :: Nullifying Zero",
+  "decks": 0
+ },
+ "1527": {
+  "23": 1.0,
+  "56": 0.25,
+  "name": "Gastly :: Surprise Attack",
+  "decks": 1
+ },
+ "1528": {
+  "20": 1.0,
+  "39": 0.3,
+  "name": "Haunter :: Haunt",
+  "decks": 0
+ },
+ "1529": {
+  "6": 1.0,
+  "9": 0.3,
+  "51": 1.0,
+  "name": "Gengar :: Mind Jack",
+  "decks": 0
+ },
+ "1530": {
+  "12": 1.0,
+  "name": "Skorupi :: Poison Jab",
+  "decks": 0
+ },
+ "1532": {
+  "12": 1.0,
+  "15": 1.0,
+  "55": 0.23333333333333334,
+  "name": "Drapion :: Hazardous Tail",
+  "decks": 0
+ },
+ "1533": {
+  "109": 0.16666666666666666,
+  "84": 1.0,
+  "name": "Yveltal ex :: Soul Destroyer",
+  "decks": 0
+ },
+ "1534": {
+  "17": 1.0,
+  "name": "Yveltal ex :: Dark Strike",
+  "decks": 0
+ },
+ "1535": {
+  "18": 1.0,
+  "name": "Chien-Pao :: Strafe",
+  "decks": 0
+ },
+ "1536": {
+  "9": 0.8,
+  "31": 1.0,
+  "name": "Chien-Pao :: Rising Blade",
+  "decks": 0
+ },
+ "1537": {
+  "2": 1.0,
+  "48": 0.7333333333333333,
+  "71": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Mega Skarmory ex :: Sonic Ripper",
+  "decks": 0
+ },
+ "1539": {
+  "9": 0.6,
+  "48": 0.2,
+  "name": "Doublade :: Weaponized Swords",
+  "decks": 0
+ },
+ "1541": {
+  "17": 1.0,
+  "name": "Aegislash :: Metal Slash",
+  "decks": 0
+ },
+ "1542": {
+  "22": 1.0,
+  "53": 1.0,
+  "64": 1.0,
+  "70": 0.3333333333333333,
+  "name": "Klefki :: Memory Lock",
+  "decks": 3
+ },
+ "1543": {
+  "15": 1.0,
+  "55": 0.03333333333333333,
+  "name": "Rattata :: Take Down",
+  "decks": 0
+ },
+ "1544": {
+  "81": 1.0,
+  "name": "Raticate :: Scrape Off",
+  "decks": 0
+ },
+ "1545": {
+  "4": 1.0,
+  "9": 0.4,
+  "50": 1.0,
+  "48": 0.13333333333333333,
+  "name": "Raticate :: Retaliatory Incisors",
+  "decks": 0
+ },
+ "1546": {
+  "18": 1.0,
+  "80": 1.0,
+  "name": "Meowth ex :: Tuck Tail",
+  "decks": 14420
+ },
+ "1547": {
+  "8": 1.0,
+  "19": 1.0,
+  "56": 0.25,
+  "name": "Snorlax :: Gormandizer",
+  "decks": 0
+ },
+ "1548": {
+  "12": 1.0,
+  "name": "Snorlax :: Collapse",
+  "decks": 0
+ },
+ "1550": {
+  "59": 1.0,
+  "name": "Diggersby :: Earthquake",
+  "decks": 0
+ },
+ "1552": {
+  "19": 1.0,
+  "name": "Fletchling :: Chirp",
+  "decks": 0
+ },
+ "1554": {
+  "42": 1.0,
+  "name": "Furfrou :: Hand Trim",
+  "decks": 0
+ },
+ "1556": {
+  "16": 1.0,
+  "name": "Core Memory :: Geobuster",
+  "decks": 0
+ }
+}

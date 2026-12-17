@@ -1,0 +1,217 @@
+{
+"_meta": {
+"learner": "marnies_grimmsnarl_ex_main",
+"keys": 22,
+"recorded": 3398,
+"unresolved": 0,
+"no_owner": 7683,
+"note": "enemy-board damage per ability use; emax is the max single-target UNCAPPED reading, emax_lb the max lower bound from a KO'd target"
+},
+"66": {
+"name": "Dudunsparce",
+"n": 87747,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"112": {
+"name": "Munkidori",
+"n": 38313,
+"nz": 38313,
+"emax": 30,
+"emax_lb": 30,
+"ko": 2563,
+"tot_max": 30
+},
+"140": {
+"name": "Fezandipiti ex",
+"n": 4330,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"401": {
+"name": "Team Rocket's Spidops",
+"n": 19323,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"380": {
+"name": "Cynthia's Gabite",
+"n": 14202,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"756": {
+"name": "Mega Kangaskhan ex",
+"n": 58888,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"120": {
+"name": "Drakloak",
+"n": 54357,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"132": {
+"name": "Dusclops",
+"n": 5064,
+"nz": 5064,
+"emax": 50,
+"emax_lb": 50,
+"ko": 612,
+"tot_max": 50
+},
+"96": {
+"name": "Teal Mask Ogerpon ex",
+"n": 76897,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"675": {
+"name": "Lunatone",
+"n": 21495,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"1052": {
+"name": "Barbaracle",
+"n": 5551,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"174": {
+"name": "Fan Rotom",
+"n": 1790,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"98": {
+"name": "Chandelure",
+"n": 17720,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"90": {
+"name": "Thwackey",
+"n": 19652,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"326": {
+"name": "Blaziken ex",
+"n": 1710,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"133": {
+"name": "Dusknoir",
+"n": 603,
+"nz": 603,
+"emax": 130,
+"emax_lb": 130,
+"ko": 320,
+"tot_max": 130
+},
+"293": {
+"name": "N\u2019s Zoroark ex",
+"n": 14760,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"652": {
+"name": "Mega Venusaur ex",
+"n": 5318,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"353": {
+"name": "Ethan's Quilava",
+"n": 5841,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"834": {
+"name": "Toxtricity",
+"n": 4963,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"271": {
+"name": "Iono\u2019s Kilowattrel",
+"n": 3256,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"269": {
+"name": "Iono\u2019s Bellibolt ex",
+"n": 9761,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+},
+"150": {
+"name": "Hydrapple ex",
+"n": 520,
+"nz": 0,
+"emax": 0,
+"emax_lb": 0,
+"ko": 0,
+"tot_max": 0
+}
+}

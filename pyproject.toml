@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ptcg-rl"
+version = "0.88.0"
+description = "Transformer + PPO league agent for the Kaggle Pokemon TCG AI Battle"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"ptcg_rl.encoding" = ["assets/*.json"]
+"ptcg_rl.rl" = ["config/*.json"]

@@ -1,0 +1,7 @@
+torch>=2.2
+numpy
+matplotlib
+pillow
+imageio
+imageio-ffmpeg
+playwright   # tools/record_viewer.py and tools/build_brain_gif.py drive the hosted visualizer

@@ -1,0 +1,20 @@
+date,model,opponent,win_rate_pct,games,note
+2026-07-21,Garchomp self-play RL,field avg (19 opponents),72.4,9500,mirror-only RL overfit; BC alone averaged 78.1
+2026-07-24,Garchomp crossplay gxp_1705,Kangaskhan v1 BC,90.2,500,crossplay beats mirror self-play
+2026-08-05,Grimmsnarl v75 crossplay + KL anchor,its BC (mirror),55.8,500,plain PPO had dropped to 56% vs the pool
+2026-08-07,v79 BC with history word (leak),v75 BC,1.3,1500,"85.8% val acc, label leak"
+2026-08-07,v79 BC without history word,v75 BC,57.5,1500,leak removed
+2026-08-08,v80 BC,v75 BC,55.6,1500,active capability flags
+2026-08-08,v81 BC (deck token),v75 BC,58.6,1500,deck-tracking token
+2026-08-08,v81 BC (deck token),v80 BC,58.2,1500,direct
+2026-08-10,v83 BC (dropout fork),v82 BC,51.1,1500,capacity/regularisation: no gain
+2026-08-10,v84 BC (attack energy),v82 BC,50.6,1500,no gain
+2026-08-10,v85 BC (history as flags),v82 BC,47.4,1500,regression
+2026-08-14,v86y BC (lookahead),v85 BC,51.4,500,parity
+2026-08-14,v86y league (scrambled opponents),its BC start,25.2,500,poisoned field made it worse
+2026-08-15,v88 BC (88 decks),v86y BC,50.4,500,parity
+2026-08-15,v88 league ckpt5 (~60 rounds),its BC start,57.7,1500,first league that clearly improved
+2026-08-16,v88 league ckpt11,its BC start,59.3,1500,
+2026-08-16,v88 league shxp_150,its BC start,58.8,1500,plateau
+2026-08-15,"v88 league, lookahead on","same weights, lookahead zeroed",62.3,1500,lookahead worth ~12 points
+2026-08-16,v89 BC (FETCH_STATIC),v88 BC,49.8,500,tie

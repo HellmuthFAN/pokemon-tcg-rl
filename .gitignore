@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.zip
+/cg/
+/runs/
+/data/
+/submission/
+*_boards/
+.venv/
