@@ -22,7 +22,7 @@ This is the story of the bot, in the order it happened: what we tried, what brok
 We were four: **Riyan, Krishna, Arnav and Arihan** (team Phil_Hellmuth).
 
 None of us knew deep RL when we started, and none of us knew deep learning to this depth either. We learnt
-it as we went, and we still pulled it off in the end.
+it as we went, and we still pulled it off in the end, so don't judge too hard.
 
 | | |
 |---|---|
@@ -32,12 +32,8 @@ it as we went, and we still pulled it off in the end.
 | **Arihan** | the league |
 
 **Everybody did everything.** The boxes above are just for fun (I (Riyan) have to ragebait the team at
-this point). We all worked very hard till the end to get our submission in:
-
-- missing classes and all;
-- sleeping like 2–3 hours a night for the last 15 days or so.
-
-Sad it had to end this way T_T
+this point). We all worked very hard till the end to get our submission in, missing classes and all, and sleeping like
+2–3 hours a night for the last 15 days or so. Sad it had to end this way T_T
 
 <sub>PS from Riyan: managing the team was very hard ;)</sub>
 
