@@ -25,6 +25,12 @@ Left: the game in the PTCG visualizer. Right: what the network computed at every
 
 <table align="center">
 <tr>
+<td colspan="2" align="center" valign="top">
+<h3><a href="#how-we-built-it">★ How we built it</a></h3>
+<sub>From a basic Abra deck and self-play to a league-trained bot, in eight chapters</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="#watch-it-play">▶ Watch it play</a></h3>
 <sub>Two full games in the PTCG visualizer</sub>
@@ -77,6 +83,69 @@ Left: the game in the PTCG visualizer. Right: what the network computed at every
 </table>
 
 <br>
+<br>
+
+---
+
+<br>
+
+## How we built it
+
+<img src="results/figures/story_timeline.png" width="100%" alt="The eight chapters of the project">
+
+<br>
+<br>
+
+**1 · The Abra deck.** We started with the most basic deck that had plenty of strong players' games, trained a
+copy-bot on the replays we shortlisted from Kaggle, and let it play itself.
+
+**2 · Hop's deck.** Same recipe with Hop's Snorlax. Very aggressive, but it threw away leads and ran out of cards.
+
+**3 · Crossplay.** Self-play was overfitting: the bot only ever met itself. We switched to training against
+copy-bots of the top decks of the best ladder players, and it got much better and far less overfitted.
+
+**4 · Features.** Our encoder and decoder were nearly blind, so we added everything relevant: card meanings,
+a deck tracker, engine lookahead (**[the encoder / decoder architecture](docs/architecture.md)**).
+
+**5 · Tweaks.** Attention layers, d_model, and a long list of coefficients. Some helped, some hurt; we kept the winners.
+
+**6 · History.** We tried giving the bot a memory of what the opponent had played. It didn't work.
+
+**7 · League crossplay.** The biggest step: round after round against the meta, with Elo ratings for every
+opponent, opponents that train too, and more games against whoever beats us.
+
+**8 · The final bot.** Heuristics where the bot still failed, and a search that finds the move that ends the
+game: **Marnie's Grimmsnarl ex, v88, with fixed heuristics**.
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Trained on**
+
+- a laptop with an **RTX 4060**
+- rented **vast.ai** GPUs (RTX 3090, up to 64 cores) for the long league runs
+- Kaggle notebooks, at the very start
+
+</td>
+<td width="50%" valign="top">
+
+**Inspired by**
+
+- DeepMind's **AlphaZero**: policy + value network, self-play
+- OpenAI Five (**Dota 2**): TD(λ) / GAE, learning-rate and entropy annealing, KL-controlled PPO
+- DeepMind's **AlphaStar**: a league of opponents that keep learning
+
+</td>
+</tr>
+</table>
+
+<br>
+
+#### [→ Read the full story, chapter by chapter](docs/story.md)
+
 <br>
 
 ---
@@ -344,7 +413,7 @@ The terms you'll meet most often:
 ## Repository layout
 
 ```
-├── docs/                      architecture · semantics & lookahead · training · training curves
+├── docs/                      story · architecture · semantics & lookahead · training · training curves
 │                              input evolution · engineering · hand belief · meta · lessons · glossary
 ├── src/ptcg_rl/
 │   ├── model.py               the transformer, [VALUE] token, ReZero decoder (v88)

@@ -23,7 +23,7 @@ plt.rcParams.update({'figure.facecolor': SURF, 'axes.facecolor': SURF, 'savefig.
                      'text.color': TXT, 'font.size': 11, 'axes.titlesize': 14, 'axes.titleweight': 'bold',
                      'axes.titlelocation': 'left', 'axes.grid': True, 'grid.color': GRID, 'grid.linewidth': 0.8,
                      'axes.spines.top': False, 'axes.spines.right': False, 'legend.frameon': False,
-                     'legend.labelcolor': TXT})
+                     'legend.labelcolor': TXT, 'axes.axisbelow': True})
 
 
 def rows(name): return list(csv.DictReader(open(os.path.join(DATA, name), encoding='utf-8')))
@@ -135,3 +135,57 @@ ax.legend(handles=[Patch(color=S2, label='our deck'), Patch(color=S1, label='oth
           loc='lower right', fontsize=10)
 ax.set_title('Most-played decks on the ladder, Jul 11 - Aug 1')
 save(fig, 'meta_top_decks.png')
+
+
+# 6. the story: self-play overfit vs crossplay
+sp = rows('selfplay_vs_crossplay.csv')
+fig, (a1, a2) = plt.subplots(1, 2, figsize=(12, 3.9), gridspec_kw={'width_ratios': [1, 1.5]}, sharey=True)
+left = sp[:2]
+a1.bar([0, 1], [float(r['win_rate_pct']) for r in left], color=[S1, S2], width=0.55)
+a1.set_xticks([0, 1], ['copy-bot\n(no RL)', '+ self-play RL'])
+for i, r in enumerate(left):
+    a1.text(i, float(r['win_rate_pct']) + 2, f"{float(r['win_rate_pct']):.1f}%", ha='center', fontsize=11, color=TXT)
+a1.set_title('Self-play made it worse', fontsize=13)
+a1.text(0.5, -0.30, 'Garchomp, average vs the meta copy-bots', transform=a1.transAxes, ha='center', fontsize=9.5, color=TXT2)
+right = sp[2:]
+a2.bar(range(len(right)), [float(r['win_rate_pct']) for r in right], color=S3, width=0.6)
+a2.set_xticks(range(len(right)), [r['opponent'].replace(' copy-bot', '').replace(' v1', '') for r in right])
+for i, r in enumerate(right):
+    a2.text(i, float(r['win_rate_pct']) + 2, f"{float(r['win_rate_pct']):.0f}%", ha='center', fontsize=11, color=TXT)
+a2.set_title('Crossplay: trained against the meta, beats the meta', fontsize=13)
+a2.text(0.5, -0.30, 'Garchomp crossplay (1,705 rounds) vs each copy-bot, 500 games each', transform=a2.transAxes,
+        ha='center', fontsize=9.5, color=TXT2)
+for a in (a1, a2):
+    a.axhline(50, color=TXT2, lw=1, ls='--'); a.set_ylim(0, 100); a.yaxis.set_major_formatter(pct); a.grid(axis='x', visible=False)
+fig.tight_layout(w_pad=3)
+save(fig, 'story_selfplay_vs_crossplay.png')
+
+# 7. the story timeline (not data: a map of the chapters)
+from matplotlib.patches import FancyBboxPatch
+CH = [
+    ('1', 'Abra deck', 'self-play', 'copy-bot from Kaggle replays,\nthen self-play on top', S1),
+    ('2', "Hop's deck", 'self-play', 'same recipe,\nsecond deck', S1),
+    ('3', 'Crossplay', 'vs top decks', 'self-play overfit; play the\nmeta copy-bots instead', S3),
+    ('4', 'Features', 'encoder + decoder', 'deck tracker, card meanings,\nlookahead: +12 pts', S3),
+    ('5', 'Tweaks', 'attention, d_model, coefs', 'kept what won games,\ndropped what tied', S1),
+    ('6', 'History', "opponent's past moves", "didn't work:\n86% accuracy, 1% wins", S2),
+    ('7', 'League', 'Elo crossplay', 'opponents train too;\nElo decides who we play', S3),
+    ('8', 'Final bot', 'heuristics + search', 'Grimmsnarl v88\n+ fixed heuristics', '#f2a600'),
+]
+fig, ax = plt.subplots(figsize=(16, 5.6)); ax.set_xlim(0, 16); ax.set_ylim(0, 5.6); ax.axis('off')
+W_, H_ = 3.5, 2.15
+pos = [(0.3 + k * 3.95, 3.05) for k in range(4)] + [(0.3 + (3 - k) * 3.95, 0.35) for k in range(4)]
+for k, ((num, t1, t2, body, col), (x, y)) in enumerate(zip(CH, pos)):
+    ax.add_patch(FancyBboxPatch((x, y), W_, H_, boxstyle='round,pad=0.02,rounding_size=0.18', fc='#18202f', ec=col, lw=2))
+    ax.text(x + 0.18, y + H_ - 0.32, num, fontsize=20, fontweight='bold', color=col, va='center')
+    ax.text(x + 0.62, y + H_ - 0.28, t1, fontsize=14, fontweight='bold', color=TXT, va='center')
+    ax.text(x + 0.62, y + H_ - 0.62, t2, fontsize=10.5, color=TXT2, va='center')
+    ax.text(x + 0.2, y + 0.62, body, fontsize=10.5, color=TXT, va='center', linespacing=1.4)
+arrow = dict(arrowstyle='-|>', color=TXT2, lw=1.6, mutation_scale=16)
+for k in range(3):
+    ax.annotate('', xy=(pos[k + 1][0] - 0.05, 4.12), xytext=(pos[k][0] + W_ + 0.05, 4.12), arrowprops=arrow)
+ax.annotate('', xy=(pos[4][0] + W_ / 2, 2.55), xytext=(pos[3][0] + W_ / 2, 3.0),
+            arrowprops=dict(arrowstyle='-|>', color=TXT2, lw=1.6, mutation_scale=16))
+for k in range(4, 7):
+    ax.annotate('', xy=(pos[k + 1][0] + W_ + 0.05, 1.42), xytext=(pos[k][0] - 0.05, 1.42), arrowprops=arrow)
+save(fig, 'story_timeline.png')
