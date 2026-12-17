@@ -10,8 +10,8 @@ ladder replays ──► per-deck copy-bots (BC) ──► crossplay PPO ──�
 
 Code: [`src/ptcg_rl/bc/extract.py`](../src/ptcg_rl/bc/extract.py), [`src/ptcg_rl/bc/train.py`](../src/ptcg_rl/bc/train.py).
 
-- **Data:** Kaggle's daily episode dumps (32 days, 306k episode-sides). Every game is classified by deck,
-  joined to the leaderboard by team, and filtered to pilots rated ≥1100 where the deck has enough games.
+- **Data:** Kaggle's daily episode dumps (32 days, 306k episode-sides). Every game is classified by deck
+  and filtered to strong pilots (ladder rating ≥1100) where the deck has enough games.
 - **Pairs:** for every decision of the filtered side: `(board words, legal move words, the move the pilot made, game outcome)`.
   v88 extracted **4.34M** pairs across 88 deck clusters; the learner's own deck (Marnie's Grimmsnarl ex) alone
   has ~1M pairs from 12,045 games.

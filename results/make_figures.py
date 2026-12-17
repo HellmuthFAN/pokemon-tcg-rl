@@ -32,18 +32,6 @@ def save(fig, name):
 pct = FuncFormatter(lambda v, _: f'{v:.0f}%')
 
 
-# 1. leaderboard climb (rank, lower is better)
-lb = rows('leaderboard.csv')
-fig, ax = plt.subplots(figsize=(8, 3.6))
-x = list(range(len(lb))); rk = [int(r['rank']) for r in lb]
-ax.plot(x, rk, color=S1, lw=2, marker='o', ms=8, mec=SURF, mew=2)
-ax.invert_yaxis(); ax.set_xticks(x, [r['date'][5:] for r in lb]); ax.set_ylabel('public leaderboard rank')
-for i, r in enumerate(lb):
-    ax.annotate(f"#{int(r['rank']):,} of {int(r['teams']):,}\nscore {float(r['score']):.0f}", (i, rk[i]),
-                textcoords='offset points', xytext=(48, 6) if i == 0 else (0, -30), ha='center', fontsize=10, color=TXT)
-ax.set_ylim(3500, -300); ax.set_title('Team Phil_Hellmuth on the Kaggle ladder (2026)')
-save(fig, 'leaderboard_climb.png')
-
 # 2. the two v88 leagues: win rate vs training pool (line) + eval vs its own start (dots)
 fig, axes = plt.subplots(1, 2, figsize=(12, 4.2), sharey=True)
 for ax, (name, title) in zip(axes, (('league_v88_thwackey', 'Thwackey / Dipplin league'),
@@ -98,12 +86,12 @@ cols = [S2 if 'Grimmsnarl' in r['archetype'] else S1 for r in m]
 ax.barh(range(len(m)), [int(r['games']) for r in m], color=cols, height=0.62)
 ax.set_yticks(range(len(m)), [r['archetype'] for r in m])
 for i, r in enumerate(m):
-    ax.text(int(r['games']) + 600, i, f"{int(r['games']):,}  ·  WR {r['win_rate_pct']}%  ·  best {r['best_team_rating']}",
+    ax.text(int(r['games']) + 600, i, f"{int(r['games']):,}  ·  WR {r['win_rate_pct']}%",
             va='center', fontsize=9.5, color=TXT)
 ax.set_xlim(0, 90000); ax.grid(axis='y', visible=False); ax.set_xlabel('games on the ladder (episode-sides)')
 ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f'{v / 1000:.0f}k'))
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=S2, label='our deck'), Patch(color=S1, label='other archetypes')],
           loc='lower right', fontsize=10)
-ax.set_title('Most-played decks on the ladder, Jul 11 - Aug 1 (306k sides scanned over 32 days)')
+ax.set_title('Most-played decks on the ladder, Jul 11 - Aug 1')
 save(fig, 'meta_top_decks.png')

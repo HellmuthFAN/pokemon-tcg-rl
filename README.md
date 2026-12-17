@@ -5,7 +5,7 @@
 **A transformer that plays the Pokémon Trading Card Game,
 trained by imitation, then by PPO in a league of 88 decks.**
 
-Kaggle *Pokémon TCG AI Battle* (2026) · team **Phil_Hellmuth**: rank **#3,045 → #155** of 6,568
+Kaggle *Pokémon TCG AI Battle* (2026) · team **Phil_Hellmuth**
 
 ![Inside the bot's head](assets/gifs/bot_brain_v88_vs_teal_ogerpon.gif)
 
@@ -25,7 +25,7 @@ Every number is re-run from the real checkpoint.*
 - [How an opponent's attack reaches the hidden vector](#how-an-opponents-attack-reaches-the-hidden-vector)
 - [Training](#training)
 - [Results](#results)
-- [The decks on the leaderboard](#the-decks-on-the-leaderboard)
+- [The decks on the ladder](#the-decks-on-the-ladder)
 - [Repository layout](#repository-layout)
 - [Run it](#run-it)
 
@@ -109,8 +109,6 @@ Details: [docs/training.md](docs/training.md) · [docs/input-evolution.md](docs/
 
 ## Results
 
-![Leaderboard](results/figures/leaderboard_climb.png)
-
 ![League curves](results/figures/league_v88_curves.png)
 
 ![Head-to-head](results/figures/headtohead.png)
@@ -126,7 +124,7 @@ Details: [docs/training.md](docs/training.md) · [docs/input-evolution.md](docs/
 What moved the needle and what didn't: [docs/lessons.md](docs/lessons.md). Every figure regenerates from
 [`results/data/`](results/data/) with `python results/make_figures.py`.
 
-## The decks on the leaderboard
+## The decks on the ladder
 
 ![Most-played decks](results/figures/meta_top_decks.png)
 
