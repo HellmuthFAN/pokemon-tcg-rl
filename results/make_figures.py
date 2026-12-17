@@ -82,17 +82,17 @@ save(fig, 'critic_explained_variance.png')
 # 4b. one 2x2 training-curve sheet per model (only runs whose model identity is verified)
 MODELS = [
     ('garchomp_v9_crossplay', "Garchomp v9 crossplay  ·  Cynthia's Garchomp ex  ·  Jul 27  ·  654 rounds",
-     'value token + decoder self-attention  ·  result: 84.2% vs 4 meta copy-bots at round 650'),
+     'value token + decoder self-attention  ·  result: 84.2% vs 4 meta BC-trained bots at round 650'),
     ('garchomp_v10_crossplay', "Garchomp v10 crossplay  ·  Cynthia's Garchomp ex  ·  Jul 28-29  ·  1,180 rounds",
-     'opponents train too  ·  result: 79.4% vs the Grimmsnarl v3 copy-bot at round 445'),
+     'opponents train too  ·  result: 79.4% vs the Grimmsnarl v3 BC-trained bot at round 445'),
     ('grimmsnarl_v11_crossplay', "Grimmsnarl v11 crossplay  ·  Marnie's Grimmsnarl ex  ·  Aug 1  ·  200 rounds",
-     'new move (action) features  ·  result: 90.4% vs the Garchomp copy-bot'),
+     'new move (action) features  ·  result: 90.4% vs the Garchomp BC-trained bot'),
     ('grimmsnarl_v12_crossplay', "Grimmsnarl v12 crossplay  ·  Marnie's Grimmsnarl ex  ·  Aug 1  ·  200 rounds",
-     'new board features + loss reweighting  ·  result: 77.2% vs the Garchomp copy-bot'),
+     'new board features + loss reweighting  ·  result: 77.2% vs the Garchomp BC-trained bot'),
     ('thwackey_v88_league', 'v88 Thwackey / Dipplin league  ·  Aug 16-17  ·  239 rounds (two sessions)',
-     'v88 league recipe  ·  result: 57% -> 77% vs its own starting copy-bot over the first 110 rounds'),
+     'v88 league recipe  ·  result: 57% -> 77% vs its own starting BC-trained bot over the first 110 rounds'),
     ('mega_lucario_v88_league', 'v88 Mega Lucario league  ·  Aug 16  ·  92 rounds',
-     'v88 league recipe  ·  result: 58% -> 68% vs its own starting copy-bot'),
+     'v88 league recipe  ·  result: 58% -> 68% vs its own starting BC-trained bot'),
 ]
 PANELS = [('policy_loss', 'Policy loss (PPO clip objective)', None),
           ('value_loss', 'Value loss (critic MSE)', None),
@@ -142,18 +142,18 @@ sp = rows('selfplay_vs_crossplay.csv')
 fig, (a1, a2) = plt.subplots(1, 2, figsize=(12, 3.9), gridspec_kw={'width_ratios': [1, 1.5]}, sharey=True)
 left = sp[:2]
 a1.bar([0, 1], [float(r['win_rate_pct']) for r in left], color=[S1, S2], width=0.55)
-a1.set_xticks([0, 1], ['copy-bot\n(no RL)', '+ self-play RL'])
+a1.set_xticks([0, 1], ['BC-trained\n(no RL)', '+ self-play RL'])
 for i, r in enumerate(left):
     a1.text(i, float(r['win_rate_pct']) + 2, f"{float(r['win_rate_pct']):.1f}%", ha='center', fontsize=11, color=TXT)
 a1.set_title('Self-play made it worse', fontsize=13)
-a1.text(0.5, -0.30, 'Garchomp, average vs the meta copy-bots', transform=a1.transAxes, ha='center', fontsize=9.5, color=TXT2)
+a1.text(0.5, -0.30, 'Garchomp, average vs the meta BC-trained bots', transform=a1.transAxes, ha='center', fontsize=9.5, color=TXT2)
 right = sp[2:]
 a2.bar(range(len(right)), [float(r['win_rate_pct']) for r in right], color=S3, width=0.6)
-a2.set_xticks(range(len(right)), [r['opponent'].replace(' copy-bot', '').replace(' v1', '') for r in right])
+a2.set_xticks(range(len(right)), [r['opponent'].replace(' BC-trained bot', '').replace(' v1', '') for r in right])
 for i, r in enumerate(right):
     a2.text(i, float(r['win_rate_pct']) + 2, f"{float(r['win_rate_pct']):.0f}%", ha='center', fontsize=11, color=TXT)
 a2.set_title('Crossplay: trained against the meta, beats the meta', fontsize=13)
-a2.text(0.5, -0.30, 'Garchomp crossplay (1,705 rounds) vs each copy-bot, 500 games each', transform=a2.transAxes,
+a2.text(0.5, -0.30, 'Garchomp crossplay (1,705 rounds) vs each BC-trained bot, 500 games each', transform=a2.transAxes,
         ha='center', fontsize=9.5, color=TXT2)
 for a in (a1, a2):
     a.axhline(50, color=TXT2, lw=1, ls='--'); a.set_ylim(0, 100); a.yaxis.set_major_formatter(pct); a.grid(axis='x', visible=False)
@@ -163,9 +163,9 @@ save(fig, 'story_selfplay_vs_crossplay.png')
 # 7. the story timeline (not data: a map of the chapters)
 from matplotlib.patches import FancyBboxPatch
 CH = [
-    ('1', 'Abra deck', 'self-play', 'copy-bot from Kaggle replays,\nthen self-play on top', S1),
+    ('1', 'Abra deck', 'self-play', 'BC-trained on Kaggle replays,\nthen self-play on top', S1),
     ('2', "Hop's deck", 'self-play', 'same recipe,\nsecond deck', S1),
-    ('3', 'Crossplay', 'vs top decks', 'self-play overfit; play the\nmeta copy-bots instead', S3),
+    ('3', 'Crossplay', 'vs top decks', 'self-play overfit; play the\nmeta BC-trained bots instead', S3),
     ('4', 'Features', 'encoder + decoder', 'deck tracker, card meanings,\nlookahead: +12 pts', S3),
     ('5', 'Tweaks', 'attention, d_model, coefs', 'kept what won games,\ndropped what tied', S1),
     ('6', 'History', "opponent's past moves", "didn't work:\n86% accuracy, 1% wins", S2),

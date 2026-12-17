@@ -39,17 +39,45 @@ the numbers for a card game:
 
 <br>
 
+## Before chapter 1 · the Kaggle starter notebook
+
+Kaggle shipped a sample notebook: an AlphaZero-style bot (a small transformer with a policy and a value head,
+plus MCTS) that plays one deck against itself. Our very first runs were that notebook, stretched:
+
+- self-play over a **pool of real decks** weighted by how often they were played, instead of one mirror;
+- an estimator that **fills in the opponent's hidden cards** from real decklists, so the search had something realistic to search;
+- **warm-start and resume**, so a 24-hour run could survive Kaggle's 12-hour notebook limit.
+
+It taught us how the engine and Kaggle's notebooks work, and gave us our first trained models.
+
+<br>
+
+**[⌨ Code from this chapter →](../history/00_kaggle_start/)**
+
+<br>
+
+---
+
+<br>
+
 ## 1 · The Abra deck, and our first self-play
 
 We started with the most basic thing that could work. We pulled the **Abra / Alakazam deck**, because it had
-plenty of games from strong players, shortlisted its replays from Kaggle, and trained a **copy-bot** (behaviour
+plenty of games from strong players, shortlisted its replays from Kaggle, and built a **BC-trained bot** (behaviour
 cloning: learn to pick the move the human picked).
 
 Then we let it **play against itself** to improve.
 
-What we learned: the copy-bot was a real starting point, but self-play only polished what it already did.
+What we learned: the BC-trained bot was a real starting point, but self-play only polished what it already did.
 After three PPO runs the move-scoring head had changed a lot, yet only **140 of 22,000** card-feature rows had
 moved. Playing only its own deck, it never had a reason to learn about anyone else's cards.
+
+One thing from this chapter lasted: the Abra PPO trainer (with static card features on every Pokémon) became the
+template that the later Garchomp self-play and crossplay trainers were generated from.
+
+<br>
+
+**[⌨ Code from this chapter →](../history/01_abra_selfplay/)**
 
 <br>
 
@@ -59,13 +87,17 @@ moved. Playing only its own deck, it never had a reason to learn about anyone el
 
 ## 2 · Hop's deck, same recipe
 
-We repeated it with **Hop's Snorlax / Trevenant**: copy-bot from the replays, then self-play (with tree search
+We repeated it with **Hop's Snorlax / Trevenant**: BC-trained bot from the replays, then self-play (with tree search
 on top at this stage).
 
 The bot developed a personality: very aggressive. It started attacking on turn 2 and never skipped an attack
 it could make. But when we compared its games with a teammate's bot, a third of its losses came from
 **throwing away a lead of 2+ prizes**, and a fifth from **running out of cards**. It could hit, but it couldn't
 plan.
+
+<br>
+
+**[⌨ Code from this chapter →](../history/02_hops_selfplay/)**
 
 <br>
 
@@ -76,7 +108,7 @@ plan.
 ## 3 · Self-play was overfitting, so we switched to crossplay
 
 The numbers made it obvious. A Garchomp bot trained by self-play went from 63% to 80% **against its own
-starting point**, and then did *worse* against the real meta than the plain copy-bot it started from:
+starting point**, and then did *worse* against the real meta than the plain BC-trained bot it started from:
 
 <br>
 
@@ -85,9 +117,13 @@ starting point**, and then did *worse* against the real meta than the plain copy
 <br>
 <br>
 
-It had only ever met itself. So we switched to **crossplay**: we trained copy-bots for **the top decks of the
+It had only ever met itself. So we switched to **crossplay**: we BC-trained bots for **the top decks of the
 best ladder players**, then trained our bot against all of them. The crossplay Garchomp beat five meta decks
 between 61% and 90%, and it was far less overfitted.
+
+<br>
+
+**[⌨ Code from this chapter →](../history/03_crossplay/)**
 
 <br>
 
@@ -127,6 +163,10 @@ The bot improved again.
 
 <br>
 
+**[⌨ Code from this chapter →](../history/04_features/)**
+
+<br>
+
 ---
 
 <br>
@@ -137,12 +177,12 @@ Then came a long stretch of experiments, each one tested by playing hundreds of 
 
 - **Attention layers.** A learned `[VALUE]` token that reads the board, and self-attention between candidate
   moves so they can compare themselves. That one mattered: switching it off later cost 36 points of win rate.
-- **Model size.** We swept d_model 32 / 64 / 128 on the Abra copy-bot (64 and 128 within half a point of each
+- **Model size.** We swept d_model 32 / 64 / 128 on the Abra BC-trained bot (64 and 128 within half a point of each
   other; the final model uses 128). Wider feed-forward layers, more layers and dropout went **7 for 7 ties**:
   size was never the bottleneck.
 - **Coefficients.** Logit scale, value-loss weight, label smoothing, learning rate, entropy, KL anchor,
   rollout temperature. Some helped (a KL anchor plus a lower rollout temperature stopped PPO from wrecking
-  the copy-bot: without them it dropped from 78% to 56%), and some hurt (a sharper logit scale imitated better
+  the BC-trained bot: without them it dropped from 78% to 56%), and some hurt (a sharper logit scale imitated better
   and *lost* 2 to 1).
 
 The bot got better with some changes and worse with others, so we kept the winners and moved on.
@@ -155,6 +195,10 @@ The bot got better with some changes and worse with others, so we kept the winne
 <br>
 
 **[→ Every version, v5 to v89, and what it was worth](input-evolution.md)**
+
+<br>
+
+**[⌨ Code from this chapter →](../history/05_tweaks/)**
 
 <br>
 
@@ -178,6 +222,10 @@ We kept the lesson rather than the feature: imitation accuracy is not playing st
 
 <br>
 
+**[⌨ Code from this chapter →](../history/06_history_memory/)**
+
+<br>
+
 ---
 
 <br>
@@ -186,7 +234,7 @@ We kept the lesson rather than the feature: imitation accuracy is not playing st
 
 The best addition to the bot was **league crossplay**:
 
-1. Our bot plays round after round of games against the copy-bots of the meta decks, plus copies of itself.
+1. Our bot plays round after round of games against the BC-trained bots of the meta decks, plus copies of itself.
 2. Every opponent gets an **Elo rating** from those results.
 3. The opponents **train too**, every 25 rounds, and snapshots of our own bot join the pool.
 4. **Elo decides the schedule**: the higher an opponent's Elo (the more it beats us), the more games we play
@@ -204,6 +252,14 @@ The final Grimmsnarl league reached **59.3%** against its own starting point; th
 better too. The orange dots, games against the bot's own starting weights, are the real progress.
 
 **[→ Training curves for each model](training-curves.md)**
+
+The long league runs needed more than a laptop. We moved game collection onto the GPU: worker processes play
+the games and a single GPU thread answers all their move requests in batches. That made 2,000 games run about
+2.2× faster, and it let the league run on rented vast.ai boxes.
+
+<br>
+
+**[⌨ Code from this chapter →](../history/07_league/)**
 
 <br>
 
@@ -237,6 +293,31 @@ That's the final bot: **Marnie's Grimmsnarl ex, v88, with the fixed heuristics**
 <td align="center"><h3><a href="../assets/videos/final_bot_vs_cynthias_garchomp_ex.mp4">▶ vs Cynthia's Garchomp ex</a></h3></td>
 </tr>
 </table>
+
+<br>
+
+<br>
+
+---
+
+<br>
+
+## Side quests
+
+Not everything we built ended up in the final bot:
+
+- **A search version of the final bot.** The same v88 network used as the guide inside a Monte-Carlo tree
+  search over several guesses of the hidden cards, with a time bank for Kaggle's 600-second limit. With the
+  network this confident, the tree mostly re-confirmed its first choice, so the heuristic version stayed our main bot.
+- **A hand-written Nidoking bot.** No neural network at all, only scored rules. It beat 11 of 14 meta decks
+  82–97% of the time and lost to Grimmsnarl 98% of the time: the deck was simply too slow.
+- **A better critic from Monte-Carlo rollouts.** The idea: replay positions many times to the end and train the
+  value head on the outcomes. We fixed 16 bugs in the labelling code; the run was set up for a rented box, and
+  that code isn't part of this repo.
+
+<br>
+
+**[⌨ Code from this chapter →](../history/08_final/)**
 
 <br>
 

@@ -81,13 +81,13 @@ Raw tables: [`results/data/meta_2026-07-11_08-01.csv`](../results/data/meta_2026
 ## What the scans changed in the project
 
 - **Our deck was the most-played deck on the ladder.** Marnie's Grimmsnarl ex was the #1 archetype in both
-  windows, so the mirror matters as much as any other matchup: self-play and a Grimmsnarl copy-bot always sat in
+  windows, so the mirror matters as much as any other matchup: self-play and a Grimmsnarl BC-trained bot always sat in
   the training pool.
 - **An archetype name hides several decks.** Clustering exact lists by card overlap showed, for example, that
   "Mega Kangaskhan ex" is three different decks (a Crustle wall, a toolbox list and a third build, 43+ cards
-  apart), while the Grimmsnarl variants are mostly 1-3 card swaps. Copy-bots were therefore trained per
+  apart), while the Grimmsnarl variants are mostly 1-3 card swaps. BC-trained bots were therefore trained per
   **cluster** (lists within 3 swaps of each other): 70 clusters in v75, 88 in v88.
-- **A higher rating floor made copy-bots worse**, not better: Grimmsnarl v3 trained on pilots rated ≥1050 / ≥1100 /
+- **A higher rating floor made BC-trained bots worse**, not better: Grimmsnarl v3 trained on pilots rated ≥1050 / ≥1100 /
   ≥1150 reached 77.4% / 76.3% / 75.3% imitation accuracy, because the stricter floors keep 5x less data from a
   handful of pilots. The fleet uses ≥1100 only where a cluster has enough games.
 - **The decks we lost to are small but sharp.** Teal Mask Ogerpon ex is only 0.7% of games (Jul 11 - Aug 1) but wins 59.1% of them;

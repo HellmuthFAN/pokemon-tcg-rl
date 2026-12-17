@@ -1,8 +1,8 @@
 model,opponent,win_rate_pct,games,note
-Garchomp copy-bot (no RL),average over 18 meta copy-bots,78.1,9000,the imitation starting point
-Garchomp + self-play RL (3679 rounds),average over 19 meta copy-bots,72.4,9500,beat its own start 80% but only ever met itself
-Garchomp crossplay gxp_1705,Kangaskhan v1 copy-bot,90.2,500,
-Garchomp crossplay gxp_1705,Mewtwo v1 copy-bot,81.2,500,
-Garchomp crossplay gxp_1705,Grimmsnarl v1 copy-bot,73.4,500,
-Garchomp crossplay gxp_1705,Shaymin v1 copy-bot,70.4,500,
-Garchomp crossplay gxp_1705,Alakazam v1 copy-bot,61.0,500,
+Garchomp BC-trained bot (no RL),average over 18 meta BC-trained bots,78.1,9000,the imitation starting point
+Garchomp + self-play RL (3679 rounds),average over 19 meta BC-trained bots,72.4,9500,beat its own start 80% but only ever met itself
+Garchomp crossplay gxp_1705,Kangaskhan v1 BC-trained bot,90.2,500,
+Garchomp crossplay gxp_1705,Mewtwo v1 BC-trained bot,81.2,500,
+Garchomp crossplay gxp_1705,Grimmsnarl v1 BC-trained bot,73.4,500,
+Garchomp crossplay gxp_1705,Shaymin v1 BC-trained bot,70.4,500,
+Garchomp crossplay gxp_1705,Alakazam v1 BC-trained bot,61.0,500,

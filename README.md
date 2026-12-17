@@ -53,7 +53,7 @@ Left: the game in the PTCG visualizer. Right: what the network computed at every
 <tr>
 <td valign="top">
 <h3><a href="#training">↻ Training</a></h3>
-<sub>Copy-bots → crossplay → league PPO</sub>
+<sub>BC-trained bots → crossplay → league PPO</sub>
 </td>
 <td valign="top">
 <h3><a href="#training-curves">〜 Training curves</a></h3>
@@ -97,12 +97,12 @@ Left: the game in the PTCG visualizer. Right: what the network computed at every
 <br>
 
 **1 · The Abra deck.** We started with the most basic deck that had plenty of strong players' games, trained a
-copy-bot on the replays we shortlisted from Kaggle, and let it play itself.
+BC-trained bot on the replays we shortlisted from Kaggle, and let it play itself.
 
 **2 · Hop's deck.** Same recipe with Hop's Snorlax. Very aggressive, but it threw away leads and ran out of cards.
 
 **3 · Crossplay.** Self-play was overfitting: the bot only ever met itself. We switched to training against
-copy-bots of the top decks of the best ladder players, and it got much better and far less overfitted.
+BC-trained bots of the top decks of the best ladder players, and it got much better and far less overfitted.
 
 **4 · Features.** Our encoder and decoder were nearly blind, so we added everything relevant: card meanings,
 a deck tracker, engine lookahead (**[the encoder / decoder architecture](docs/architecture.md)**).
@@ -144,7 +144,7 @@ game: **Marnie's Grimmsnarl ex, v88, with fixed heuristics**.
 
 <br>
 
-#### [→ Read the full story, chapter by chapter](docs/story.md)
+#### [→ Read the full story, chapter by chapter](docs/story.md) &nbsp;·&nbsp; [⌨ The code behind each chapter](history/)
 
 <br>
 
@@ -154,7 +154,7 @@ game: **Marnie's Grimmsnarl ex, v88, with fixed heuristics**.
 
 ## Watch it play
 
-The final submission (v88 transformer + rule masks, piloting **Marnie's Grimmsnarl ex**) against copy-bots
+The final submission (v88 transformer + rule masks, piloting **Marnie's Grimmsnarl ex**) against BC-trained bots
 of two meta decks, recorded in the hosted PTCG visualizer.
 
 <br>
@@ -280,13 +280,13 @@ rows like `scales_per_energy`.
 ## Training
 
 ```
-ladder replays ─► 88 copy-bots (BC) ─► crossplay PPO ─► league PPO
+ladder replays ─► 88 BC-trained bots ─► crossplay PPO ─► league PPO
                                                      (learner + 87 training opponents)
 ```
 
 <br>
 
-**Imitation.** 4.34M (board, legal moves, pilot's move) pairs from strong ladder pilots, one copy-bot per deck cluster.
+**Imitation.** 4.34M (board, legal moves, pilot's move) pairs from strong ladder pilots, one BC-trained bot per deck cluster.
 
 **Crossplay → league.** PPO-clip + exact KL, GAE, Elo-weighted matchmaking, opponents that train too,
 zero-sum prize shaping.
@@ -343,7 +343,7 @@ Also on the curves page: the **v88 Mega Lucario league**, **Grimmsnarl v11** and
 
 | Highlight | Measured |
 |---|---|
-| Deck-tracking token (v81) | **58.6%** vs the previous copy-bot (1,500 games) |
+| Deck-tracking token (v81) | **58.6%** vs the previous BC-trained bot (1,500 games) |
 | Engine lookahead (v86 – v88) | worth **+12 points** for the same weights |
 | v88 Grimmsnarl league | **59.3%** vs its own start (1,500 games) |
 | v88 Thwackey league | **57% → 77%** vs its own start over 110 rounds |
@@ -389,13 +389,13 @@ The terms you'll meet most often:
 
 | Term | Meaning |
 |---|---|
-| **Copy-bot (BC)** | A model trained to copy the moves strong ladder pilots made with one deck. |
+| **BC-trained bot** | A model trained to copy the moves strong ladder pilots made with one deck. |
 | **Word / token** | One vector the transformer reads: 25 for the board, one per legal move. |
 | **`[VALUE]` token** | A learned extra word that reads the board and feeds the value head. |
 | **Value head / critic** | Predicts how good the position is for us (positive = winning). |
 | **Policy head** | One score per legal move; softmax turns scores into probabilities. |
 | **Lookahead** | Playing a move in a throwaway copy of the game and recording what changed. |
-| **Crossplay / league** | PPO against other decks' copy-bots; in a league those opponents train too. |
+| **Crossplay / league** | PPO against other decks' BC-trained bots; in a league those opponents train too. |
 | **Head-to-head** | Two models play 500 – 1,500 games, top move only, seats alternating. |
 | **Eval vs start** | The learner against a frozen copy of its own starting weights. |
 | **Explained variance** | How much of the game's outcome the critic explains (1 = perfect). |
@@ -425,6 +425,7 @@ The terms you'll meet most often:
 │   ├── heuristics.py          the rule masks
 │   └── tools/                 parity_check · arena · instrument_game · recompute_ladder
 │                              build_brain_gif · explainer_gifs · record_viewer · eff_damage_harvest
+├── history/                   the training scripts behind each chapter of the story (Jun 16 – Aug 20, verbatim)
 ├── results/                   data/ · data/brain/ · data/training_curves/ · make_figures.py · figures/
 └── assets/                    gifs/ · videos/ · replays/ · architecture.svg
 ```
@@ -453,7 +454,7 @@ export PYTHONPATH=src:/path/to/kaggle_bundle      # the folder holding cg/
 PTCG_AGENT_DIR=/path/to/kaggle_bundle PTCG_DATA_DIR=/path/to/data python -m ptcg_rl.tools.parity_check
 ```
 
-**Play the final bot against any v88 copy-bot** and save a replay for the visualizer:
+**Play the final bot against any v88 BC-trained bot** and save a replay for the visualizer:
 
 ```bash
 python src/ptcg_rl/tools/arena.py dragapult_ex_main

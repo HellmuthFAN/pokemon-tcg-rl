@@ -29,11 +29,11 @@ Faint line: each round. Solid line: 10-round mean.
 
 ## v88 Thwackey / Dipplin league
 
-*August 16-17 · 239 rounds over two sessions · learner: Thwackey/Dipplin copy-bot warm start, 68-opponent pool*
+*August 16-17 · 239 rounds over two sessions · learner: Thwackey/Dipplin BC-trained bot warm start, 68-opponent pool*
 
 ![Thwackey v88 league curves](../results/figures/curves_thwackey_v88_league.png)
 
-- **Result:** 57% → 77% against its own starting copy-bot over the first 110 rounds (1,000-game evals every 10 rounds).
+- **Result:** 57% → 77% against its own starting BC-trained bot over the first 110 rounds (1,000-game evals every 10 rounds).
 - The critic learns fast (explained variance 0.1 → 0.6 in ~10 rounds) and keeps improving slowly to ~0.7.
 - Value loss rises over the first ~25 rounds, then falls steadily.
 
@@ -45,11 +45,11 @@ Faint line: each round. Solid line: 10-round mean.
 
 ## v88 Mega Lucario league
 
-*August 16 · 92 rounds · learner: Mega Lucario copy-bot warm start*
+*August 16 · 92 rounds · learner: Mega Lucario BC-trained bot warm start*
 
 ![Mega Lucario v88 league curves](../results/figures/curves_mega_lucario_v88_league.png)
 
-- **Result:** 58% → 68% against its own starting copy-bot.
+- **Result:** 58% → 68% against its own starting BC-trained bot.
 - This run's log has no gradient-norm column, so that panel is empty rather than filled from another run.
 - The critic settles at ~0.55 explained variance, lower than Thwackey's ~0.7.
 
@@ -65,7 +65,7 @@ Faint line: each round. Solid line: 10-round mean.
 
 ![Grimmsnarl v11 crossplay curves](../results/figures/curves_grimmsnarl_v11_crossplay.png)
 
-- **Result:** 90.4% against the Garchomp copy-bot.
+- **Result:** 90.4% against the Garchomp BC-trained bot.
 - v11 taught the move words what Supporters and Trainers do and made identical-looking targets
   distinguishable. It was the better **player** of the two August 1 runs.
 
@@ -81,7 +81,7 @@ Faint line: each round. Solid line: 10-round mean.
 
 ![Grimmsnarl v12 crossplay curves](../results/figures/curves_grimmsnarl_v12_crossplay.png)
 
-- **Result:** 77.2% against the Garchomp copy-bot.
+- **Result:** 77.2% against the Garchomp BC-trained bot.
 - Same setup as v11, but it changed how the **board** is described and up-weighted losing positions in the
   value loss. It was the better-calibrated **critic** but the weaker player, which is why v11's features were
   kept and the reweighting was dropped.
@@ -98,7 +98,7 @@ Faint line: each round. Solid line: 10-round mean.
 
 ![Garchomp v10 crossplay curves](../results/figures/curves_garchomp_v10_crossplay.png)
 
-- **Result:** 79.4% against the Grimmsnarl v3 copy-bot at round 445.
+- **Result:** 79.4% against the Grimmsnarl v3 BC-trained bot at round 445.
 - The longest run in the project: explained variance reaches ~0.75 and stays there.
 
 <br>
@@ -113,7 +113,7 @@ Faint line: each round. Solid line: 10-round mean.
 
 ![Garchomp v9 crossplay curves](../results/figures/curves_garchomp_v9_crossplay.png)
 
-- **Result:** 84.2% against four meta copy-bots (Lucario, Dragapult, Kangaskhan, Ogerpon) at round 650.
+- **Result:** 84.2% against four meta BC-trained bots (Lucario, Dragapult, Kangaskhan, Ogerpon) at round 650.
 
 <br>
 

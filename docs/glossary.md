@@ -15,7 +15,7 @@ Terms used across this repository, grouped by topic.
 | **Active** | The Pokémon currently in front. Only the Active attacks and is attacked directly. |
 | **Archetype** | A family of decks built around the same main Pokémon (e.g. "Marnie's Grimmsnarl ex"). One archetype can hide several quite different lists. |
 | **Bench** | Pokémon waiting behind the Active: normally up to 5 (the encoder has 8 slots, for effects that raise the limit). |
-| **Deck cluster** | Decklists within 3 card swaps of each other, grouped so one copy-bot can learn from all of them. |
+| **Deck cluster** | Decklists within 3 card swaps of each other, grouped so one BC-trained bot can learn from all of them. |
 | **Episode-side** | One player's side of one ladder game. A game between two decks counts once for each deck. |
 | **ex / Mega ex** | Stronger Pokémon that give up 2 (ex) or 3 (Mega ex) prize cards when knocked out. |
 | **KO (knock out)** | Reducing a Pokémon's HP to 0. The attacker's player takes prize cards. |
@@ -66,14 +66,14 @@ Terms used across this repository, grouped by topic.
 
 | Term | Meaning |
 |---|---|
-| **BC (behaviour cloning) / copy-bot** | A model trained to copy the moves strong ladder pilots made with one deck. |
-| **Imitation accuracy / val acc** | How often the copy-bot picks the pilot's actual move on held-out games. Not the same as playing strength. |
+| **BC (behaviour cloning) / BC-trained bot** | A model trained to copy the moves strong ladder pilots made with one deck. |
+| **Imitation accuracy / val acc** | How often the BC-trained bot picks the pilot's actual move on held-out games. Not the same as playing strength. |
 | **PPO** | Proximal Policy Optimisation: the RL algorithm. Small, clipped policy updates from the bot's own games. |
 | **GAE** | Generalised Advantage Estimation: turns rewards and critic values into "how much better than expected" per move. |
-| **KL anchor / KL penalty** | A term that keeps the new policy close to a reference (the copy-bot or the previous policy). |
+| **KL anchor / KL penalty** | A term that keeps the new policy close to a reference (the BC-trained bot or the previous policy). |
 | **Rollout temperature** | Divides scores before sampling moves in training games. Lower = closer to argmax. |
 | **Self-play** | The learner plays copies of itself. |
-| **Crossplay** | The learner plays a fixed pool of other decks' copy-bots. |
+| **Crossplay** | The learner plays a fixed pool of other decks' BC-trained bots. |
 | **League** | Crossplay where the opponents train too, matched by Elo, plus a share of self-play and archived past learners. |
 | **Elo-weighted matchmaking** | Opponents that beat the learner more get more games (with a floor and a cap). |
 | **Round** | One cycle of: play ~2,250 games → one PPO update. |
@@ -87,7 +87,7 @@ Terms used across this repository, grouped by topic.
 |---|---|
 | **Head-to-head (h2h)** | Two models play 500-1,500 games, both taking their top move, seats alternating. ±4.4 points at 500 games, ±2.5 at 1,500. |
 | **Eval vs start** | The learner against a frozen copy of its own starting weights: the drift-free progress signal of a league. |
-| **Gauntlet** | The learner against six frozen copy-bots of meta decks. |
+| **Gauntlet** | The learner against six frozen BC-trained bots of meta decks. |
 | **Win rate vs pool** | Win rate against the training opponents. It drifts because the opponents are learning too, so it isn't a progress curve. |
 | **Explained variance** | 1 − Var(return − prediction) / Var(return). How much of the outcome the critic explains (1 = perfect). |
 | **AUC** | How well the critic ranks won positions above lost ones (1 = perfect, 0.5 = random). |

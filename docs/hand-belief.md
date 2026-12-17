@@ -32,7 +32,7 @@ The final model tracks the hidden information it *can* deduce about its own side
 - **which cards must be prized**: once the deck has been searched, any missing card is face-down in the
   prizes (the deduced prize multiset is reset at every game start);
 
-Adding this token was the single best copy-bot change of the project: **58.6%** against v75 and 58.2%
+Adding this token was the single best BC-trained bot change of the project: **58.6%** against v75 and 58.2%
 against v80 over 1,500 games each.
 
 The opponent's hand stays unmodelled. Inside the engine's search the opponent's hand is filled with

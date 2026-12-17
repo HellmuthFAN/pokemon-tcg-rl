@@ -72,7 +72,7 @@ facts (an ability) was measured to be ~7x louder than "End turn", which blurred 
 
 Each decoder layer runs **cross-attention** (a move looks up the board words it needs) → **self-attention**
 (moves look at each other: "is there something better than this?") → FFN. The self-attention branch is
-ReZero-gated (`res = res + res_scale * attn(res)`, `res_scale` starts at 0) so a copy-bot checkpoint trained
+ReZero-gated (`res = res + res_scale * attn(res)`, `res_scale` starts at 0) so a BC-trained bot checkpoint trained
 without it loads as an exact identity and learns how much to use it. In v79, zeroing those two gates
 dropped head-to-head win rate from 57.5% to 21.8%.
 
@@ -101,4 +101,4 @@ disabled. In the brain GIFs a rule-changed move is tagged `PLAYED (rule)`.
 
 Treating the board as a set of tokens gives one network for every deck: a slot is a slot whether it holds
 Grimmsnarl or Gardevoir, and a move is a move whether it is an attack or a supporter. The same architecture
-and layout trained 88 per-deck copy-bots (the opponent pool) and the league learner.
+and layout trained 88 per-deck BC-trained bots (the opponent pool) and the league learner.

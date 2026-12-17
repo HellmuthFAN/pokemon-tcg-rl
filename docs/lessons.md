@@ -10,7 +10,7 @@ What moved the needle and what didn't, by measured effect.
 
 | | Effect |
 |---|---|
-| Cloning top pilots, **one copy-bot per deck cluster** | the base of everything: 99.8% vs random, and the 88-deck opponent pool |
+| Cloning top pilots, **one BC-trained bot per deck cluster** | the base of everything: 99.8% vs random, and the 88-deck opponent pool |
 | **Crossplay instead of self-play** | self-play bots overfit to their own deck; crossplay Garchomp beat 4 meta decks 61-90% |
 | **Deck-tracking token** | +8.6 points head-to-head over the previous best |
 | **Measured lookahead** (effective damage, simulated abilities) | +12 points for the same weights |
@@ -22,7 +22,7 @@ What moved the needle and what didn't, by measured effect.
 | | Result |
 |---|---|
 | Bigger models (wider FFN, 6+6 layers, dropout) | 7 forks, 7 ties |
-| Higher rating floor for imitation data | each step up made the copy-bot worse (less data, fewer pilots) |
+| Higher rating floor for imitation data | each step up made the BC-trained bot worse (less data, fewer pilots) |
 | History as a separate word | leaked the label (v79) or lost outright (v75); flags on the Pokémon were safe but no stronger |
 | MCTS on top of the policy | an MCTS match between the round-5 and round-1385 Garchomp checkpoints came out 49-51 after 28.7 hours; in the final search submission the policy prior was effectively one-hot, so the tree mostly re-confirmed the argmax |
 | Hand-tuned heuristic bot (Nidoking) | 82-97% vs 11 decks, 1.6% vs Grimmsnarl: the deck was too slow, and no weight tuning fixed it |
