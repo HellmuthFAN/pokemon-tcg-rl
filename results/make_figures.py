@@ -67,10 +67,10 @@ save(fig, 'headtohead.png')
 
 # 4. critic quality across runs
 fig, ax = plt.subplots(figsize=(9, 3.8))
-for name, lab, col in (('crossplay_garchomp_v10.csv', 'Garchomp v10 crossplay (Jul)', S3),
-                       ('league_v88_thwackey.csv', 'v88 Thwackey league (Aug)', S1),
-                       ('league_v88_mega_lucario.csv', 'v88 Mega Lucario league (Aug)', S2)):
-    c = [r for r in rows(name) if r.get('session', '1') == '1']; xs = [int(r['round']) for r in c]
+for name, lab, col in (('garchomp_v10_crossplay', 'Garchomp v10 crossplay (Jul)', S3),
+                       ('thwackey_v88_league', 'v88 Thwackey league (Aug)', S1),
+                       ('mega_lucario_v88_league', 'v88 Mega Lucario league (Aug)', S2)):
+    c = rows(os.path.join('training_curves', name + '.csv')); xs = [int(r['round']) for r in c]
     ys_ = [float(r['explained_variance']) for r in c]
     k = 9; sm = [sum(ys_[max(0, i - k):i + 1]) / len(ys_[max(0, i - k):i + 1]) for i in range(len(ys_))]
     ax.plot(xs, sm, color=col, lw=2, label=lab)
@@ -78,6 +78,46 @@ ax.set_ylim(0, 1); ax.set_xlabel('round'); ax.set_ylabel('explained variance (10
 ax.set_title("Critic quality: how much of the game's outcome the value head explains")
 ax.legend(loc='lower right', fontsize=10)
 save(fig, 'critic_explained_variance.png')
+
+# 4b. one 2x2 training-curve sheet per model (only runs whose model identity is verified)
+MODELS = [
+    ('garchomp_v9_crossplay', "Garchomp v9 crossplay  ·  Cynthia's Garchomp ex  ·  Jul 27  ·  654 rounds",
+     'value token + decoder self-attention  ·  result: 84.2% vs 4 meta copy-bots at round 650'),
+    ('garchomp_v10_crossplay', "Garchomp v10 crossplay  ·  Cynthia's Garchomp ex  ·  Jul 28-29  ·  1,180 rounds",
+     'opponents train too  ·  result: 79.4% vs the Grimmsnarl v3 copy-bot at round 445'),
+    ('grimmsnarl_v11_crossplay', "Grimmsnarl v11 crossplay  ·  Marnie's Grimmsnarl ex  ·  Aug 1  ·  200 rounds",
+     'new move (action) features  ·  result: 90.4% vs the Garchomp copy-bot'),
+    ('grimmsnarl_v12_crossplay', "Grimmsnarl v12 crossplay  ·  Marnie's Grimmsnarl ex  ·  Aug 1  ·  200 rounds",
+     'new board features + loss reweighting  ·  result: 77.2% vs the Garchomp copy-bot'),
+    ('thwackey_v88_league', 'v88 Thwackey / Dipplin league  ·  Aug 16-17  ·  239 rounds (two sessions)',
+     'v88 league recipe  ·  result: 57% -> 77% vs its own starting copy-bot over the first 110 rounds'),
+    ('mega_lucario_v88_league', 'v88 Mega Lucario league  ·  Aug 16  ·  92 rounds',
+     'v88 league recipe  ·  result: 58% -> 68% vs its own starting copy-bot'),
+]
+PANELS = [('policy_loss', 'Policy loss (PPO clip objective)', None),
+          ('value_loss', 'Value loss (critic MSE)', None),
+          ('grad_norm', 'Gradient norm (before clipping)', None),
+          ('explained_variance', 'Explained variance (critic)', (0, 1))]
+for name, title, sub in MODELS:
+    c = rows(os.path.join('training_curves', name + '.csv'))
+    fig, axes = plt.subplots(2, 2, figsize=(11, 6.4))
+    for ax, (col, lab, ylim) in zip(axes.flat, PANELS):
+        pts = [(int(r['round']), float(r[col])) for r in c if r[col] not in ('', None)]
+        ax.set_title(lab, fontsize=12)
+        if not pts:
+            ax.text(0.5, 0.5, 'not logged for this run', ha='center', va='center', color=TXT2,
+                    transform=ax.transAxes, fontsize=11)
+            ax.set_xticks([]); ax.set_yticks([]); continue
+        xs, ys_ = zip(*pts); k = 9
+        sm = [sum(ys_[max(0, i - k):i + 1]) / len(ys_[max(0, i - k):i + 1]) for i in range(len(ys_))]
+        ax.plot(xs, ys_, color=S1, lw=1, alpha=0.35)
+        ax.plot(xs, sm, color=S1, lw=2)
+        if ylim: ax.set_ylim(*ylim)
+        ax.set_xlabel('round', fontsize=10)
+    fig.suptitle(title, x=0.01, ha='left', fontsize=14, fontweight='bold', color=TXT, y=1.03)
+    fig.text(0.01, 0.975, sub + '   (faint: per round, solid: 10-round mean)', ha='left', fontsize=10.5, color=TXT2)
+    fig.tight_layout(h_pad=2.2)
+    save(fig, f'curves_{name}.png')
 
 # 5. the meta: top archetypes, Jul 11 - Aug 1
 m = rows('meta_2026-07-11_08-01.csv')[:12][::-1]

@@ -1,3 +1,7 @@
+#### [← Back to README](../README.md) &nbsp;·&nbsp; [Glossary →](glossary.md)
+
+<br>
+
 # Card meanings and lookahead: how an opponent's attack reaches our hidden vector
 
 ![How an opponent's attack reaches our hidden vector](../assets/gifs/opponent_attacks_to_hidden_vector.gif)

@@ -1,3 +1,7 @@
+#### [← Back to README](../README.md) &nbsp;·&nbsp; [Glossary →](glossary.md)
+
+<br>
+
 # The decks on the ladder
 
 Every ladder game in the Kaggle daily episode dumps was classified by deck (both sides).

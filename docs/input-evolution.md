@@ -1,3 +1,7 @@
+#### [← Back to README](../README.md) &nbsp;·&nbsp; [Glossary →](glossary.md)
+
+<br>
+
 # Input evolution: v5 → v89
 
 Every version changed **what the network can see**, in order to fix a specific blind spot. Each one was

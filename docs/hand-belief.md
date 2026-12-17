@@ -1,3 +1,7 @@
+#### [← Back to README](../README.md) &nbsp;·&nbsp; [Glossary →](glossary.md)
+
+<br>
+
 # Hand and deck belief
 
 Pokémon TCG is a hidden-information game: we don't see the opponent's hand, either deck's order, or our own

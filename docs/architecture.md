@@ -1,3 +1,7 @@
+#### [← Back to README](../README.md) &nbsp;·&nbsp; [Glossary →](glossary.md)
+
+<br>
+
 # Architecture
 
 ![How the model thinks](../assets/gifs/how_the_model_thinks.gif)
