@@ -31,7 +31,9 @@ it as we went, and we still pulled it off in the end.
 | **Arnav** | all the training and all the parameters. We depended on him completely; he even borrowed a GPU from his college to train on |
 | **Arihan** | the league |
 
-Everybody worked very hard on this.
+**Everybody did everything.** The boxes above are just for fun (Riyan just has to ragebait the rest of the
+team at this point). We all worked very hard till the end, missing classes and all, to get our submission
+in. Sad it had to end this way T_T
 
 <sub>PS from Riyan: managing the team was very hard ;)</sub>
 
@@ -324,7 +326,7 @@ That's the final bot: **Marnie's Grimmsnarl ex, v88, with the fixed heuristics**
 
 <br>
 
-<img src="../assets/gifs/bot_brain_v88_vs_teal_ogerpon.gif" width="100%" alt="The final bot">
+<img src="../assets/gifs/bot_brain_v88_vs_mewtwo.gif" width="100%" alt="The final bot">
 
 <br>
 <br>
@@ -405,7 +407,7 @@ We learnt a lot. Maybe next time there's a good competition, we'll do well (and 
 We got **disqualified** at the end. We had another account that we used for testing, and Kaggle allows only
 one account per person. We honestly didn't know that was a rule.
 
-For reference, we would have placed in the **top 30**. But it's fine.
+For reference, Kaggle let our bot run on the ladder for 2 days, and it was in the **top 30**. But it's fine.
 
 So many sleepless nights, and in the end we had to face the consequences. Still, we had so much fun. We don't
 regret taking part in the competition (we obviously regret getting DQ'd).

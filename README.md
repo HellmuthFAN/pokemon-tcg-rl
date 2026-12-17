@@ -11,9 +11,9 @@ Kaggle *Pokémon TCG AI Battle* (2026) · team **Phil_Hellmuth**
 
 <br>
 
-<img src="assets/gifs/bot_brain_v88_vs_teal_ogerpon.gif" width="100%" alt="Inside the bot's head">
+<img src="assets/gifs/bot_brain_v88_vs_mewtwo.gif" width="100%" alt="Inside the bot's head">
 
-<sub><i>The final bot beating Teal Mask Ogerpon ex, one of its hardest matchups, 6 prizes to 5.<br>
+<sub><i>The final bot beating Team Rocket's Mewtwo ex, one of the most-played decks on the ladder, on turn 9, taking all 6 prizes to 4.<br>
 Left: the game in the PTCG visualizer. Right: what the network computed at every decision, re-run from the real checkpoint.</i></sub>
 
 </div>
@@ -504,7 +504,11 @@ We were four: **Riyan, Krishna, Arnav and Arihan**, team Phil_Hellmuth
 
 <br>
 
-Everybody worked very hard on it. None of us knew deep RL, and none of us knew deep learning to this depth
+**Everybody did everything.** The boxes above are just for fun (Riyan just has to ragebait the rest of the
+team at this point). We all worked very hard till the end, missing classes and all, to get our submission
+in. Sad it had to end this way T_T
+
+None of us knew deep RL, and none of us knew deep learning to this depth
 either, but we still pulled it off in the end.
 
 <sub>PS from Riyan: managing the team was very hard ;)</sub>
@@ -512,8 +516,8 @@ either, but we still pulled it off in the end.
 <br>
 
 **How it ended.** We got disqualified. We had another account we used for testing, and Kaggle allows one
-account per person; we honestly didn't know that was a rule. For reference, we would have placed in the
-top 30, but it's fine.
+account per person; we honestly didn't know that was a rule. For reference, Kaggle let our bot run on the
+ladder for 2 days, and it was in the top 30. But it's fine.
 
 So many sleepless nights, and in the end we had to face the consequences. Still, we had so much fun, and we
 don't regret taking part (we obviously regret getting DQ'd). We learnt a lot, and maybe next time there's a
